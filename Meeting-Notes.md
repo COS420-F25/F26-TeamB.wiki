@@ -1,5 +1,5 @@
 # Meeting Notes & Post-Meeting Updates:
-_Here are F26-TeamB's meeting notes and Post-Meeting Updates. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
+_Here are Team Blackbox's meeting notes and Post-Meeting Updates. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
 
 ***
 
