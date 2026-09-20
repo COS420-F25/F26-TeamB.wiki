@@ -1,4 +1,4 @@
-# Welcome to the F26-TeamB wiki!
+# Welcome to the Team Blackbox's wiki!
 On this Wiki page, you'll find F26-TeamB project documentation, including notes, policies, scheduling, etc. (see Page navigation (left)).
 Below is the team's scheduling and meeting information. This page will be updated as schedules or other information changes.
 ## Team Schedule:
