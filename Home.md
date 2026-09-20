@@ -5,7 +5,7 @@ Below is the team's scheduling and meeting information. This page will be update
 | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
 |--------|--------|---------|-----------|----------|--------|----------|
 |Flex Time| | | | | | |
-|12:00 - 1:00PM| | | |1:00pm - 2:00PM| | |
+|12:00 - 1:00PM| | | 10:00pm | | 1:00pm - 2:00PM | 10:00pm |
 
 ## Meetings Breakdown:
 ### Synchronous Meeting Structure: (T~45m)
