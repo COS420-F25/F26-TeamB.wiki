@@ -1,4 +1,4 @@
-Here are F26-TeamB's policies. Some information may be redacted for privacy reasons. Information will be updated as the team moves communication platforms and other necessary changes.
+Here are Team Blackbox's policies. Some information may be redacted for privacy reasons. Information will be updated as the team moves communication platforms and other necessary changes.
 
 ***
 
