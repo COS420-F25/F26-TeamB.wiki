@@ -35,3 +35,8 @@ Here are F26-TeamB's policies. Some information may be redacted for privacy reas
 * Members should bring **any** task hold-ups (i.e. issue, obstacle, frustration, confusion) to the team or an appropriate teammember to help address it as soon as possible.
 * When available, members should proactively take open tasks or check with the team rather than wait for a task to be assigned.
 * If tasks feel too large or the workload feels uneven, members should raise concern immediately.
+
+# Development Guidelines
+* All merges and pull requests must be reviewed by at least **two** developers before being completed (Copilot or any other AI does **not** count). Developer rank does not change the number of reviews required.
+* AI generated code blocks/snippets **must** be noted as such for further review by the team.
+* Issues must be resolved whenever a pull request with said fix/feature is merged. If the issue is not resolved within 24 hours, the issue will be escalated.
