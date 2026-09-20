@@ -1,5 +1,8 @@
 # Meeting Agendas:
 _Here are F26-TeamB's meeting agendas. Some information is redacted for privacy reasons._
+
+***
+
 # Upcoming [Sprint Planning] Meeting Agenda 9/18/26
 Please make sure to at least briefly review the Group's Initial Assignment: "Design Your Team" _[link redacted]_ - if you haven't already - prior to the meeting. We'll be reviewing it and starting to do it / fill it out. 
 * Briefly review roles' requirements _[link redacted]_ (double check that you're 100% for the role you initially chose).
