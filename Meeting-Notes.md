@@ -1,5 +1,5 @@
 # Meeting Notes & Post-Meeting Updates:
-_Here are Team BlackBox's meeting notes and Post-Meeting Updates. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
+_Here are Team BlackBox's Meeting Notes and Post-Meeting Updates. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
 
 ***
 
@@ -55,10 +55,10 @@ Followed up on Discord [temporarily used for communication].
 ***
 
 # [Retrospective] Meeting Notes 9/20/26
-**Meeting time:** approx. 54mins.
-**Attendance:** All members attended. _[Redacted]_ showed up late due to technical issues.
-**Meeting Topic:** Reviewing Deliverables
-**Meeting Objectives:**
+**Meeting time:** approx. 54mins.<br>
+**Attendance:** All members attended. _[Redacted]_ showed up late due to technical issues.<br>
+**Meeting Topic:** Reviewing Deliverables<br>
+**Meeting Objectives:**<br>
 * Recording assignee’s
 * Review scheduling
 * Review policies
