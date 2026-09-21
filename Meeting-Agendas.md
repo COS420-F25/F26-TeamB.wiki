@@ -1,5 +1,5 @@
 # Meeting Agendas:
-_Here are Team Blackbox's meeting agendas. Some information is redacted for privacy reasons._
+_Here are Team BlackBox's meeting agendas. Some information is redacted for privacy reasons._
 
 ***
 
