@@ -1,5 +1,5 @@
 # Welcome to the Team BlackBox's wiki!
-On this Wiki page, you'll find Team BlackBox project documentation, including notes, policies, scheduling, etc. (see Page navigation (left)).
+On this Wiki page, you'll find Team BlackBox project documentation, including notes, policies, scheduling, etc. (see Page Navigation (left)).
 Below is the team's scheduling and meeting information. This page will be updated as schedules or other information changes.
 ## Team Schedule:
 | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
@@ -19,8 +19,8 @@ Below is the team's scheduling and meeting information. This page will be update
 - Task Management (~15m)
 - Overflow time (~15m)
 ## Meeting Information:
-* Synchronous meetings take place via Zoom, unless stated otherwise. 
-* Asynchronous Scrum status [check-in] updates are biweekly updates submitted anytime before the deadline on their applicable day. See [Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for proper turn in.
+* Synchronous meetings are virtual "in-person" meetings take place via Zoom, unless stated otherwise. 
+* Asynchronous Scrum status updates are biweekly check-ins submitted anytime up the deadline on their applicable day. See [Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for submission guidelines.
 * Flex times / overflow block outs are used for additional meeting time.
 * All meetings and deadlines are scheduled via Goggle Calendar Events.
 * Meeting notes will be posted in the [Meeting Notes Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes) within 48 hours post meetings held and archived via Google Docs _[link redacted]_ within 24 hours.
