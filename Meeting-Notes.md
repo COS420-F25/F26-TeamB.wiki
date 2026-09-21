@@ -1,5 +1,5 @@
 # Meeting Notes & Post-Meeting Updates:
-_Here are Team Blackbox's meeting notes and Post-Meeting Updates. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
+_Here are Team BlackBox's meeting notes and Post-Meeting Updates. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
 
 ***
 
@@ -54,3 +54,74 @@ Followed up on Discord [temporarily used for communication].
 
 ***
 
+# [Retrospective] Meeting Notes 9/20/26
+**Meeting time:** approx. 54mins.
+**Attendance:** All members attended. _[Redacted]_ showed up late due to technical issues.
+**Meeting Topic:** Reviewing Deliverables
+**Meeting Objectives:**
+* Recording assignee’s
+* Review scheduling
+* Review policies
+* Finalize deliverables
+## Events:
+### Meeting Recording Assignee’s:
+* Assigned Co-PM as video recorder & manager.
+* Assigned PM as notetaker & transcript manager (Co-PM as backup).
+### General:
+* Chose team name.
+* Ensured team had access to [GitHub Repo](https://github.com/COS420-F25/F26-TeamB).
+* Assigned Developer Lead and Co-Lead.
+### Scheduling:
+* Changed "start of the week" day from Fridays to Sundays going forward.
+* Team updated their availability to attempt for a Monday or Tuesday Retrospective Meeting.
+* Agreed on Scrum status update deadlines.
+### Deliverables Review:
+* Confirmed Team Repo [link](https://github.com/COS420-F25/F26-TeamB) to submit.
+* Reviewed and agreed on [policies](https://github.com/COS420-F25/F26-TeamB/wiki/Policies).
+* Reviewed Problem Statements and assigned action (see Next Steps).
+## Discussions:
+* Discussed how team felt about the amount of information given in agendas, updates, etc. and current assignment's workload share.
+* Went over assignment rule for requesting in writing to add anything non-brief to the agenda to PM / Co-PM and leaving time-consuming collaboration for post-meeting.
+* Discussed missing information and cleared up confusion with former meeting's absentee.
+## Next Steps:
+* Co-Dev. Lead to handle Mission Statement after final feedback and revision.
+* Problem Statements drafts to be revised after team feedback then sent to Dr. Greg for feedback and final revision.
+* Request meeting with Dr. Greg to discuss confusion in scheduling.
+* Finish up updates to GitHub Wiki pages. 
+* Turn in assignment.
+
+# Post-Meeting Update 1 9/20/26
+* Broken up into parts in order to get the important info out.
+* Both the second meeting recording and transcript are posted to the Google Drive _[link redacted]_.
+## Deliverables:
+### Problem Statement Feedback:
+* Dr. Greg suggested all looked good except the blank space in Problem Statement #2.
+* There are a couple comments remaining on the assignment doc. Please handle and/or "resolve" (check mark) those comments before we turn in (don't turn in just yet (see below)).
+## Policies:
+* Dr. Greg reviewed our policies and gave feedback which some changes will be updated and announced soon.
+
+# Post-Meeting Update 2 9/20/26
+* We only need one person to turn in the assignment as stated in the Discord group chat.
+* Team assignment has been submitted.
+## Scheduling:
+* Fridays kept as Retrospective Meeting (end of week/Sprint).
+* See new updated team schedule either on the [ReadMe](<https://github.com/COS420-F25/F26-TeamB/blob/main/README.md#team-schedule>) or the table in [Home](<https://github.com/COS420-F25/F26-TeamB/wiki>). (Do not fear flex time / overflow times. These are to cover some times where some may be able to show up. More time can be viewed for unscheduled meet-ups in availability _[link redacted]_.)
+* Description and breakdown of "Synchronous Meetings" and "Asynchronous Scrum status updates" are listed in [Home](<https://github.com/COS420-F25/F26-TeamB/wiki>).
+* Bi-weekly Scrum status update deadlines have been scheduled via Google Calendar Events and sent out via email. Ignore this weeks' Scrum updates unless stated otherwise (the second Scrum meeting may still be needed depending on upcoming classes).
+* Scrum status update submission [Guidelines](<https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines>) created.
+## Deliverables:
+* Mission Statement completed & posted to the [GitHub ReadMe](https://github.com/COS420-F25/F26-TeamB/blob/main/README.md). 
+* Problem Statements are now finalized for turn-in & posted to the [GitHub ReadMe](https://github.com/COS420-F25/F26-TeamB/blob/main/README.md). 
+### [Policies](<https://github.com/COS420-F25/F26-TeamB/wiki/Policies#policies>) Changes:
+* Condensed and made all policies (except Development) more cohesive. If at any point a member disagrees and feels change in needed in policy, there is no issue with discussion/updating.
+* Adjusted wording for "Notifications set up on Discord are expected to be set up." in [Communications Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#communication-policy).
+* Added ping / "@/everything" rule in [Communications Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#communication-policy).
+* Removed taking advantage of flex times / overflow for common sense of members scheduling as needed in [Meeting Policies](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#meeting-policies).
+* Changed non-agenda topics need to be submitted in writing prior to members freely interacting in meeting -- unless time-consuming (i.e. difficult troubleshooting) in Meeting Policies.
+* Cleared up Attendance expectations & changed contacting PM/Co-PM to **group chat** in [Meeting Policies](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#attendance--schedule-changes).
+* Hold-ups communication was given an end of day deadline in [Task Management Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#task-management-policy).
+* Changed "Development Guidelines" to "[Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy)" for cohesion of titles.
+* Swapped "Issues" in "Issues must be resolved..." for "Defects" in [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy).
+* It was advised to lower the requirement for min. of two developers for merge / PR review to one, however, it was left at two for now.
+
+***
