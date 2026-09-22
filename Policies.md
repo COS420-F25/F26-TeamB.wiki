@@ -6,7 +6,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 ## Communication Policy
 * See the "Team Schedule" for scheduling times, deadlines, and meeting information ([Home Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki#team-schedule) or [ReadMe](https://github.com/COS420-F25/F26-TeamB#team-schedule)).
 * All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for submission guidelines.
-* Members should have notifications set up for the Discord group chat and DMs with teammates.
+* Members should have the Discord app installed on their mobile devices with notifications set up for the Discord group chat and DMs with teammates.
 * Members shall check Discord group chat at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
 * Ping members as necessary and use "@everyone" for important or urgent matters in the Discord group chat. Avoid unnecessary or excessive pings. 
 * When members are not directly named / pinged in the group chat for posted questions, anyone is free to respond. Those who know the answer should respond firstly. Questions directed at a specific member or their area of expertise / responsibility should be the one to address it. 
