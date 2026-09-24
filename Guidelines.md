@@ -8,6 +8,16 @@ Submit the following on Scrum status updates:
 ## Task Management Guideline
 The following are guidelines on how to use the task management board.
 ### Managing Tasks / Issues:
+#### Creating Tasks / Issues:
+1. Go to "[Issues](https://github.com/COS420-F25/F26-TeamB/issues)".
+2. Add a descriptive title (i.e. "Problem Statement 1: Revise", "'User Story' doc: Add 1 User Story") (see other "[issues](https://github.com/COS420-F25/F26-TeamB/issues)" for examples).
+3. Add a description with further details, including any non-PII links, checklist, etc., if needed.
+4. Assign to the appropriate team member, if applicable.
+5. Add the appropriate label(s) (e.g., "task", "bug", etc.).
+6. Add the appropriate "Type" (e.g., "task", "bug", etc.).
+7. Add to the team's "Project" task board.
+8. Add to the appropriate "Milestone" (e.g., "Deliverable 0").
+9. Click the "Create" button.
 #### Closing Tasks / Issues: 
 For tasks / "issues" that will not be addressed or were made in mistake, do **not** delete them! Instead, do the following:
 1. Mark with the appropriate label (e.g., “duplicate”, “not valid”, “wontfix”). 
