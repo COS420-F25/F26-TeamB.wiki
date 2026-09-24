@@ -73,7 +73,7 @@ Need everyone to update their availability _[link redacted]_ with more give, if 
 ## Documentation:
 * Wiki pages are being kept up to date as of the last deliverable assignment.
 * We'll be uploading team deliverable docs to GH repo (see [example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)).
-* When uploading docs to the GH, wipe any PII (i.e. personal names) in accordance with what is displayed on the [ReadMe](https://github.com/COS420-F25/F26-TeamB#).
+* [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#github-documentation-guideline): When uploading docs to the GH, wipe any PII (i.e. personal names) in accordance with what is displayed on the [ReadMe](https://github.com/COS420-F25/F26-TeamB#).
 * Amendment to the [Communications Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#communication-policy): “Members should have the Discord app installed on their mobile devices with notifications…”.
 [Policies](https://github.com/COS420-F25/F26-TeamB/wiki/Policies) have been archived on the "Team B General Info" doc _[link redacted]_ under the "Management" folder on the Google Drive. 
 ## Deliverables:
