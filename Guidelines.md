@@ -5,7 +5,9 @@ Submit the following on Scrum status updates:
 * 1-2 sentences about where you are at with what you're working on.
 * Any current obstacles and what's being done to tackle them. 
 * What you plan to work on next.
-## Task Management Guideline
+## GitHub Documentation Guideline
+* Before uploading assignment docs to the team's repo "Documentation" ([example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)), remove all PII (e.g., personal names (see [ReadMe](https://github.com/COS420-F25/F26-TeamB#)), internal links such as Google docs, etc.).
+## Task Management Guidelines
 The following are guidelines on how to use the task management board.
 ### Managing Tasks / Issues:
 #### Creating Tasks / Issues:
