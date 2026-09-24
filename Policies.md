@@ -29,6 +29,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 
 ## Task Management Policy
 * Tasks will be assigned during Sprint Planning meetings. Members should take ownership of tasks by updating and marking them as complete when done (after being reviewed (see below)).
+* When progress is made on a task / "issue", add a comment with the progress update.
 * When a task is complete, members should have a teammate review their work as a second perspective and final confirmation.
 * When available, members should proactively take open tasks or check with the team rather than wait for a task to be assigned.
 * Members should bring **any** task hold-ups (i.e. issue, obstacle, frustration, confusion) to the team or an appropriate team member to help address it by end of day of hold-up.
