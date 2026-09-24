@@ -22,7 +22,7 @@ The following are guidelines on how to use the task management board.
 * Move the task to the appropriate column depending on what progress the task is currently in (e.g., "[] Backlog", "In Progress", "Review", "Done"). 
 #### Closing Tasks / Issues: 
 **When a task / "issue" is complete, perform the following:**
-1. Comment on the "issue" with a link to the commit or document that resolved it, if applicable.
+1. Comment on the "issue" with a link to the commit or document that resolved it, if applicable. _(When you make a commit message, if you include in the commit message "Fixed #X", issue #X will be automatically closed and linked to the commit.)_ 
 2. Click on "Close issue".
 ##### Task Deletion:
 **For tasks / "issues" that will not be addressed or were made in mistake, do **not** delete them! Instead, do the following:**
