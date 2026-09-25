@@ -65,25 +65,43 @@ Need everyone to update their availability _[link redacted]_ with more give, if 
 ***
 
 # Upcoming [Sprint Planning] Meeting Agenda 9/25/26
-## Sprint Planning Meeting Change:
-* This meeting is considered a Sprint Planning meeting as normal until D1. 
-* May not need to meet Sunday (Sept. 27th),depending on submission of D0 and its feedback.
-* Oct 4th will most likely be our first Sunday Sprint Planning meeting, for D1.
-* Saturday Scrum status update practice, if there is still work being done.
+## Schedule Updates:
+* This meeting is considered a Sprint Planning meeting as normal until D1. (Oct 4th will most likely be our first Sunday Sprint Planning meeting, for D1.)
+* Need to meet Sunday (Sept. 27th).
+* Saturday Scrum status update (practice).
+* Deliverable 0 deadline moved from Monday (28th) to Wednesday (30th).
 ## Documentation:
-* Wiki pages are being kept up to date as of the last deliverable assignment.
-* We'll be uploading team deliverable docs to GH repo (see [example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)).
-* [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#github-documentation-guideline): When uploading docs to the GH, wipe any PII (i.e. personal names) in accordance with what is displayed on the [ReadMe](https://github.com/COS420-F25/F26-TeamB#).
+* Wiki pages are being kept up-to-date as of the last deliverable assignment.
+[F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) link has been pinned in the Discord group chat.
+[Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines):
+* Review [Scrum status update procedure / guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines).
+### [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines/_edit#github-documentation-guideline):
+* Uploading team deliverable docs to GH (see [example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)): When uploading docs to the GH, wipe any PII (i.e. personal names) in accordance with what is displayed on the [ReadMe](https://github.com/COS420-F25/F26-TeamB#), any internal links (i.e. Google docs), and any ref to CollaborAITE.
+### Task Management Guidelines (task / issue creation, task deletion, etc.):
+_Added to [Tasks / Issues Ownership](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#tasks--issue-ownership) (See "Training Refs" tab on the "Team General Info doc" _[link redacted]_ for imagery of the following):_
+* Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable. 
+* Comment with ANY progress, as appropriate.
+* Comment on tasks / issues before closure.
+* Update [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) as progress is made (see "Training Refs" tab on the "Team General Info doc" _[link redacted]_ for imagery).
+* Add “Priority” to tasks?
+* Review what the “Documentation” label is for.
+### [Policies](https://github.com/COS420-F25/F26-TeamB/wiki/Policies):
+* Policies have been archived on the "Team General Info Google doc" _[link redacted]_. 
 * Amendment to the [Communications Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#communication-policy): “Members should have the Discord app installed on their mobile devices with notifications…”.
-[Policies](https://github.com/COS420-F25/F26-TeamB/wiki/Policies) have been archived on the "Team B General Info" doc _[link redacted]_ under the "Management" folder on the Google Drive. 
+* Amendment to the [Task Management Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#task-management-policy): “Inform team in the Discord group chat when QC review is needed.”
 ## Deliverables:
-* Review Problem Statement _[link redacted]_ feedback, if any.
-* Decide on one Problem Statement to move forward with.
-* Review the D0 instructions & rubric _[link redacted]_ & review submission instructions.
-## Tasks to do / assign:
-* Submit any Problem Statement corrections.
-* Decide on an app & product description [Project Description].
-* Create User Stories.
-* Assign Co-PM as D1 submitter.
+### Review "Problem Statement" doc _[link redacted]_ for feedback, including the Project Rubric Grading feedback doc.
+ALL feedback given must be addressed. 
+* Update your Prob Statement based on the feedback asap per the rubric _[link redacted]_.
+* Problem Statement (PS) tasks were broken up into three individual tasks per PS (see “Design Your Team” [milestone](https://github.com/COS420-F25/F26-TeamB/milestone/2) for overview of tasks).
+* Submitting DM to Dr. Greg & [final submission](https://github.com/COS420-F25/F26-TeamB/issues/5) of PS feedback were broken into their own tasks.
+* Re-review the [D0 instructions & rubric](https://docs.google.com/document/d/1nVE11YAZDYirGWapNmPJg746eeXkMCAqu8QzBGQwWFI/edit?usp=sharing): "Wait until receiving final feedback on the PS’ before moving on with the Project Description" (need clarification from Dr. Greg, see Instructions & Rubric for D0 _[link redacted]_).
+* We’ll be creating the D0 final problem statement based on all the current problem statements.
+* Go over how some tasks are broken up (e.g., Prior Statement X is needed in order for the Task Flow Diagram X to be made).
+## Next Steps:
+* Submit Problem Statement revisions (see parent [task](https://github.com/COS420-F25/F26-TeamB/issues/5)).
+* Decide on an app & product description Project Description _[link redacted]_, and assign tasks.
+* Assign Co-PM as D0 submitter.
 
 ***
+
