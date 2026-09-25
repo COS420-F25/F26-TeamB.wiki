@@ -27,8 +27,10 @@ _The following are guidelines / procedures on how to use the task management boa
 **When a task / issue is complete, perform the following:**
 1. Comment on the task / issue with a link to the commit or document that resolved it, if applicable. _(When you make a commit message, if you include in the commit message "Fixed #X", issue #X will be automatically closed and linked to the commit.)_ 
 2. Click on "Close issue".
+3. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “Done”).
 #### Task Deletion:
 **For tasks / issues that will not be addressed or were made in mistake, do **not** delete them! Instead, do the following:**
 1. Mark with the appropriate label (e.g., “duplicate”, “not valid”, “wontfix”). 
 2. Leave a comment on the task / issue for the reason for closure.
 3. Close the "issue".
+4. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “Done”).
