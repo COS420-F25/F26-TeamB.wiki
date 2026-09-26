@@ -126,6 +126,34 @@ Followed up on Discord [temporarily used for communication].
 
 ***
 
+# [Sprint Planning] Meeting Notes 9/24/26
+**Meeting time:** approx. 59mins. (ran over approx. 15m)<br>
+Attendance: All members but _[redacted]_, who gave notice attended.<br> 
+* Designer was a few minutes late.
+* The meeting ran over for designer who had to step away get caught up.
+**Meeting Topic:** Finishing Problem Statement to jump into D0.<br>
+**Meeting Objectives:**<br>
+* Finish the Problem Statements (PS) & make a combined PS
+* Go over updates to policies and ensure proper task ownership
+* Go over D0 deliverables and assign out further tasks
+## Events:
+* The professor went over the revised Problem Statement _[link redacted]_ with the team. 
+* Came up with a combination of the three to form a final Problem Statement to move forward with for D0.
+* Feedback form is still in work.
+* Delegated tasks for D0 (see below).
+## Discussions:
+* Went over schedule updates (see [here](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#schedule-updates)).
+* Review minor Policy updates (see [here](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#policies)).
+* Reminder to follow [Task Management Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#task-management-policy).
+## Next Steps:
+* Complete what tasks that can be done for the Problem Statement revision assignment (lacking Feedback form) and all deliverables but the task flow diagrams.
+### Delegated Tasks:
+* Designers - Design the App
+* Designers - Prior Solutions (written portions) & Task Flow Diagrams (held off until Tuesday)
+* Co-lead Dev & Dev - User Stories
+* Co-PM - Clean up the new Problem Statement, possibly add further info
+* Co-PM - Submit the Problem Statement Feedback Form (once received)
+
 ## Post-Meeting Update 9/25/26
 * We will be meeting Sunday!
 ## Internal Communication Platform is live!
@@ -143,11 +171,5 @@ Followed up on Discord [temporarily used for communication].
 ### Design Team Meeting 2:
 * Designers are meeting again on Tuesday 12:15 - 1:00pm after class to go over the Task Flow Diagrams. Anyone is free to join. Let the team know in the Discord group chat to be invited.
 
-## Upcoming [Design] Meeting Agenda 9/26/26
-* Check with the professor for the following: (1) If we’re designing an entirely new app or based off of something previously existing, and (2) whether the Prior Solutions singular paragraphs are a half-page each or if it's each Prior Solution section that is a half-page each total.
-* Review past team app design examples _[link redacted]_.
-* Design an app based on the new Problem Statement.
-* Create a name for the app & a description.
-### Next Steps:
-* Finish up the app description for the team to review.
-* Start on Prior Solutions & User Stories.
+***
+
