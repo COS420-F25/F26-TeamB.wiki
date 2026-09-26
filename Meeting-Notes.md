@@ -139,7 +139,7 @@ Followed up on Discord [temporarily used for communication].
 ## Design Team Meeting:
 * The designers will be meeting Saturday (26th) 12:15 - 1:00pm and 2:45/3:00 - 3:30pm to go over the app design portions of the D0: Project Description. Anyone is free to join. Let the team know in the Discord group chat to be invited. It would be recommended for those who do not have a task to join, if able.  Or you can try asynchronously by offering any ideas prior to the meeting(s).
 * It would be most helpful if the cleaned up (new) Problem Statement paragraph was completed prior to the meeting.
-* **See upcoming [Design Meeting Agenda]().**
+* **See upcoming [Design Meeting Agenda](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes#upcoming-design-meeting-agenda-92626).**
 ### Design Team Meeting 2:
 * Designers are meeting again on Tuesday 12:15 - 1:00pm after class to go over the Task Flow Diagrams. Anyone is free to join. Let the team know in the Discord group chat to be invited.
 
