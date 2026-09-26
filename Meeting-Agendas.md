@@ -105,3 +105,22 @@ ALL feedback given must be addressed.
 
 ***
 
+## Upcoming [Design] Meeting Agenda 9/26/26
+* Check with the professor for the following: (1) If we’re designing an entirely new app or based off of something previously existing, and (2) whether the Prior Solutions singular paragraphs are a half-page each or if it's each Prior Solution section that is a half-page each total.
+* Review past team app design examples _[link redacted]_.
+* Design an app based on the new Problem Statement.
+* Create a name for the app & a description.
+### Next Steps:
+* Finish up the app description for the team to review.
+* Start on Prior Solutions & User Stories.
+
+***
+
+# Upcoming [Retrospective] Meeting Agenda 9/27/26
+* Present app design.
+* Review work completed thus far.
+## Next Steps:
+* Assign tasks for reviewing other team members’ tasks where it could be revised or added to.
+
+***
+
