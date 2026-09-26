@@ -1,5 +1,5 @@
-# Guidelines
-_Here are Team BlackBox's guidelines which encompass any procedures. Information will be updated as necessary._
+# Guidelines & Procedures
+_Here are Team BlackBox's guidelines and procedures. Information will be updated as necessary._
 ## Scrum Status Updates Guideline
 Submit the following on Scrum status updates:
 * 1-2 sentences about where you are at with what you're working on.
