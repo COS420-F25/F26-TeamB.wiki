@@ -5,6 +5,10 @@ Submit the following on Scrum status updates:
 * 1-2 sentences about where you are at with what you're working on.
 * Any current obstacles and what's being done to tackle them. 
 * What you plan to work on next.
+Example:<br>
+* **Currently:** Reviewing notes & __ issue with __.
+* **Obstacles:** Need to figure out where to start on __ issue. Going to look over past entries to compare.
+* **What's Next:** Discuss next steps on __ task in impromptu meeting and revise the last part of __ deliverable.
 ## GitHub Documentation Guideline
 * Remove ___**all**___ PII before uploading assignment docs to the team's Repo "Documentation" ([example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)): Personal names (see [ReadMe](https://github.com/COS420-F25/F26-TeamB#) to use if names are needed), internal links such as Google docs, etc., or any reference to the internal communication platform _[redacted]_.
 ## Task Management Guidelines
