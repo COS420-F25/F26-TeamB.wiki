@@ -126,12 +126,12 @@ Followed up on Discord [temporarily used for communication].
 
 ***
 
-# [Sprint Planning] Meeting Notes 9/24/26
+# [Sprint Planning] Meeting Notes 9/25/26
 **Meeting time:** approx. 59mins. (ran over approx. 15m)<br>
-Attendance: All members but _[redacted]_, who gave notice attended.<br> 
-* Designer was a few minutes late.
-* The meeting ran over for designer who had to step away get caught up.
-**Meeting Topic:** Finishing Problem Statement to jump into D0.<br>
+**Attendance:** All members but _[redacted]_ dev, who gave notice attended.<br>
+* The main designer was a few minutes late.
+* The meeting ran over for the main designer, who had stepped away, get caught up.
+**Meeting Topic: Finishing Problem Statement to jump into D0.**<br>
 **Meeting Objectives:**<br>
 * Finish the Problem Statements (PS) & make a combined PS
 * Go over updates to policies and ensure proper task ownership
@@ -142,17 +142,19 @@ Attendance: All members but _[redacted]_, who gave notice attended.<br>
 * Feedback form is still in work.
 * Delegated tasks for D0 (see below).
 ## Discussions:
-* Went over schedule updates (see [here](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#schedule-updates)).
-* Review minor Policy updates (see [here](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#policies)).
+* Went over the [schedule updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#schedule-updates).
+* Reviewed minor [policy updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#policies).
 * Reminder to follow [Task Management Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#task-management-policy).
 ## Next Steps:
 * Complete what tasks that can be done for the Problem Statement revision assignment (lacking Feedback form) and all deliverables but the task flow diagrams.
 ### Delegated Tasks:
-* Designers - Design the App
-* Designers - Prior Solutions (written portions) & Task Flow Diagrams (held off until Tuesday)
-* Co-lead Dev & Dev - User Stories
-* Co-PM - Clean up the new Problem Statement, possibly add further info
-* Co-PM - Submit the Problem Statement Feedback Form (once received)
+* Designers - [Design the App](https://github.com/COS420-F25/F26-TeamB/issues/44)
+* Main Designer - [Prior Solutions (written portions)](https://github.com/COS420-F25/F26-TeamB/issues/10)
+* Main Designer - 2/3 Prior Solutions [Task Flow Diagrams](https://github.com/COS420-F25/F26-TeamB/issues/14) (held off until Tuesday)
+* PM - 1/3 [Prior Solutions](https://github.com/COS420-F25/F26-TeamB/issues/16) & [App Task Flow Diagrams](https://github.com/COS420-F25/F26-TeamB/issues/18) (held off until Tuesday)
+* Co-lead Dev & Dev - User Stories ([Grouping A](https://github.com/COS420-F25/F26-TeamB/issues/21) | [Grouping B](https://github.com/COS420-F25/F26-TeamB/issues/22))
+* Co-PM - [Clean up the new combined Problem Statement](https://github.com/COS420-F25/F26-TeamB/issues/7), possibly [add further info](https://github.com/COS420-F25/F26-TeamB/issues/9)
+* Co-PM - Submit the [Problem Statement Feedback Form](https://github.com/COS420-F25/F26-TeamB/issues/5) (once received)
 
 ## Post-Meeting Update 9/25/26
 * We will be meeting Sunday!
@@ -170,6 +172,47 @@ Attendance: All members but _[redacted]_, who gave notice attended.<br>
 * **See upcoming [Design Meeting Agenda](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes#upcoming-design-meeting-agenda-92626).**
 ### Design Team Meeting 2:
 * Designers are meeting again on Tuesday 12:15 - 1:00pm after class to go over the Task Flow Diagrams. Anyone is free to join. Let the team know in the Discord group chat to be invited.
+
+***
+# [Design] Meeting Notes 9/26/26
+**Meeting time:** approx. 38mins.<br>
+**Attendance:** All design members attended.<br>
+**Meeting Topic:** Designing the App<br>
+**Meeting Objectives:**<br>
+* Review the new revised combined Problem Statement.
+* Discuss a proposed idea for an app based on the Problem Statement.
+## Events:
+* Main designer provided a view of WeFlect (see _[link redacted]_).
+Proposed an idea for a design (see Design Proposal _[link redacted]_).
+## Discussions:
+* Discussed improvements or corrections on the new revised combined Problem Statement with comments left.
+* Discussed a design idea for the app: See Design Proposal doc _[link redacted]_.
+## Next Steps:
+* Gain access to WeFlect & information on its use/operation.
+* Propose app idea(s) to the devs for input.
+* Come up with a solid design & app name (via the team).
+
+## [Recap] Meeting Notes 9/26/26
+**Meeting time:** approx. 27mins.<br>
+**Attendance:** Nick was unable to attend. Ryan attended.<br>
+**Meeting Topic:** Recap / Review App Design<br>
+**Meeting Objectives:**<br>
+* Catch dev up on what was missed the last couple meetings.
+* Review current app design and tasks still needed.
+### Events:
+* Caught dev up and went over tasks that could be done.
+* Went over current design and WeFlect application.
+## Next Steps:
+* Same as before but with tasks added (below).
+#### Delegated Tasks:
+* Designers - [Design the App](https://github.com/COS420-F25/F26-TeamB/issues/44) 
+* Main Designer - [Prior Solutions](https://github.com/COS420-F25/F26-TeamB/issues/10) (written portions)
+* Main Designer - 2/3 Prior Solutions [Task Flow Diagrams](https://github.com/COS420-F25/F26-TeamB/issues/14) (held off until Tuesday)
+* PM - [1/3 Prior Solutions](https://github.com/COS420-F25/F26-TeamB/issues/16) & [App Task Flow Diagrams](https://github.com/COS420-F25/F26-TeamB/issues/18) (held off until Tuesday)
+* Co-lead Dev & Dev - User Stories ([Grouping A](https://github.com/COS420-F25/F26-TeamB/issues/21) | [Grouping B](https://github.com/COS420-F25/F26-TeamB/issues/22))
+* Co-PM - Revise the [new combined Problem Statement](https://github.com/COS420-F25/F26-TeamB/issues/7), [add further info](https://github.com/COS420-F25/F26-TeamB/issues/9)
+* Co-PM - [Submit the Problem Statement Feedback Form](https://github.com/COS420-F25/F26-TeamB/issues/5) (once received)
+* Co-lead Dev & Dev - [Review the Design Proposal & provide feedback from a dev s](https://github.com/COS420-F25/F26-TeamB/issues/45)
 
 ***
 
