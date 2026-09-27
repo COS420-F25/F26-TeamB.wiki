@@ -7,6 +7,7 @@ Submit the following on Scrum status updates:
 * What you plan to work on next.
 
 Example:<br>
+**XX/XX/2026 Scrum Status Update**<br>
 * **Currently:** Reviewing notes & __ issue with __ task that's being held up.
 * **Obstacles:** Need to figure out where to start on __ issue. Going to look over past entries to compare.
 * **What's Next:** Discuss next steps on __ task in impromptu meeting and revise the last part of __ deliverable.
