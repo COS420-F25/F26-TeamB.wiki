@@ -11,7 +11,7 @@ Below is the team's scheduling and meeting information. This page will be update
 | | | | **10:00PM D** | |  | **10:00PM D** |
 ### Legend:
 * M - _Meeting time_
-* D - _Deadline_
+* D - _Scrum Status Update Deadline_
 * F - _Flex time / overflow_
 ## Meeting Breakdown:
 ### Synchronous Meeting Structure: (T~45m)
