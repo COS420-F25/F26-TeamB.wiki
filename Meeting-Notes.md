@@ -216,3 +216,31 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 ***
 
+# [Design + Retrospective] Meeting Notes 9/27/26
+**Meeting time:** approx. 80mins.<br>
+**Attendance:** All members except for _[redacted]_ dev.<br>
+**Meeting Topic: Solidifying the App Design**<br>
+**Meeting Objectives:**<br>
+* Review the combined PS
+* Showcase the WeFlect application
+* Obtain dev feedback on the design proposal to solidify it
+## Events:
+* Merged the design & retrospective meetings as one long meeting as majority of the team attended.
+* Reviewed the combined PS and wrapped up finalization.
+* Nick presented the WeFlect application 
+* An operation doc was done at the end of the meeting.
+## Discussion:
+* Obtained crucial feedback on the design proposal to solidify it before finalizing into the app description.
+* Discussed what was lacking and what needed with further information in order to achieve what was proposed. Some of it would already be covered by internal communication platform.
+* One name was presented for the app, however, it was agreed to return to it later.
+* Consideration was to have “AI” in it and / or reflect the internal communication platform name. See here _[link redacted]_.
+* Went over two of three of the  ideas for prior solutions.
+* Reviewed work completed thus far & next steps.
+## Next Steps:
+* Submit the PS Feedback form once received.
+* Obtain further information on direction of project design from the professor.
+* Obtain information on internal communication platform's operation, WeFlect & its agent(s).
+* Finish the design proposal for D0’s app description.
+* Agree on an app name.
+* Continue working on other D0 deliverables with some waiting for Tuesday’s class meeting.
+* Obtain everyone’s usernames for the internal communication platform with everyone’s names changed appropriately for identifying one another.
