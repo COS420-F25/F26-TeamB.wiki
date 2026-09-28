@@ -244,3 +244,10 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Agree on an app name.
 * Continue working on other D0 deliverables with some waiting for Tuesday’s class meeting.
 * Obtain everyone’s usernames for the internal communication platform with everyone’s names changed appropriately for identifying one another.
+
+## Post-Meeting Update 9/28/26
+* See here _[link redacted]_ for additional potential app names to either add to or choose one that might be worth.
+* Meeting notes posted (GD _[link redacted]_ & [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes#design--retrospective-meeting-notes-92726)).
+* Upcoming (Tuesday’s) design meeting agenda (posted GD _[link redacted]_ & [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-design-meeting-agenda-92926)).
+
+***
