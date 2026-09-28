@@ -115,9 +115,12 @@ ALL feedback given must be addressed.
 * Start on Prior Solutions & User Stories.
 
 ***
-Upcoming [Design] Meeting Agenda 9/27/26
-Review revised combined PS
-Obtain dev feedback on the design proposal to solidify it before presenting it to the group.
+
+# Upcoming [Design] Meeting Agenda 9/27/26
+* Review revised combined PS.
+* Obtain dev feedback on the design proposal to solidify it before presenting it to the group.
+
+***
 
 # Upcoming [Retrospective] Meeting Agenda 9/27/26
 * Present app design.
