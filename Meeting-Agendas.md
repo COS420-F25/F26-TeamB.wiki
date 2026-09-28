@@ -137,3 +137,10 @@ ALL feedback given must be addressed.
 * Go over any additional information on the WeFlect & internal communication platform and their agentic information.
 
 ***
+
+# Upcoming [Sprint Planning] Meeting Agenda 10/4/26
+* Attempt at making Sundays the Sprint Planning Meetings going forward.
+* Review deliverables and needs for D1.
+* Assign appropriate tasks.
+
+***
