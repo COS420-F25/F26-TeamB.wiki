@@ -7,7 +7,7 @@ _Here are Team BlackBox's meeting agendas. Some information is redacted for priv
 Please make sure to at least briefly review the Group's Initial Assignment: "Design Your Team" _[link redacted]_ - if you haven't already - prior to the meeting. We'll be reviewing it and starting to do it / fill it out. 
 * Briefly review roles' requirements _[link redacted]_ (double check that you're 100% for the role you initially chose).
 * Review what is needed for the upcoming and standard meetings _[link redacted]_ going forward.
-* Meet with Dr. Greg.
+* Meet with the professor.
 ## Problem Statements
 Start of the "two problem statement [drafts] for your problem area" _[link redacted]_.<br>
 * Small problems that can be built with web stds. that we do want to solve.
@@ -24,7 +24,7 @@ Start of the "two problem statement [drafts] for your problem area" _[link redac
 * Video chat platform with general communication processes established (see "Things needed..." below).
 ## Things needed eventually to be figured out:
 * Since we do not have much cross over times aligned for the additional "mini" meetings (scrum stand-ups / status updates), we'll need to come up with deadlines for digitally reporting/updating.
-* Define written official Communication Policies _[link redacted]_ (once we have our Wiki and _[redacted]_ access - I'll follow up with the Dr. Greg again on this).
+* Define written official Communication Policies _[link redacted]_ (once we have our Wiki and _[redacted]_ access - I'll follow up with the professor again on this).
 * On our Wiki (TBD), a listed schedule for every team meeting with scheduled times on a document.
 
 ***
@@ -37,7 +37,7 @@ Start of the "two problem statement [drafts] for your problem area" _[link redac
 * Assign a note-taker (e.g. PM &/or Co-PM or other).
 * Assign video recorder (if we are having one).
 ## General:
-* Finalize Team Name (if not already done) => Update on GitHub & with Dr. Greg.
+* Finalize Team Name (if not already done) => Update on GitHub & with the professor.
 * Ensure everyone has accepted their GH Repo invites.
 * Need [redacted]'s GH username to add to the ReadMe.
 ## Scheduling:
@@ -94,8 +94,8 @@ _Added to [Tasks / Issues Ownership](https://github.com/COS420-F25/F26-TeamB/wik
 ALL feedback given must be addressed. 
 * Update your Prob Statement based on the feedback asap per the rubric _[link redacted]_.
 * Problem Statement (PS) tasks were broken up into three individual tasks per PS (see “Design Your Team” [milestone](https://github.com/COS420-F25/F26-TeamB/milestone/2) for overview of tasks).
-* Submitting DM to Dr. Greg & [final submission](https://github.com/COS420-F25/F26-TeamB/issues/5) of PS feedback were broken into their own tasks.
-* Re-review the [D0 instructions & rubric](https://docs.google.com/document/d/1nVE11YAZDYirGWapNmPJg746eeXkMCAqu8QzBGQwWFI/edit?usp=sharing): "Wait until receiving final feedback on the PS’ before moving on with the Project Description" (need clarification from Dr. Greg, see Instructions & Rubric for D0 _[link redacted]_).
+* Submitting DM to the professor & [final submission](https://github.com/COS420-F25/F26-TeamB/issues/5) of PS feedback were broken into their own tasks.
+* Re-review the [D0 instructions & rubric](https://docs.google.com/document/d/1nVE11YAZDYirGWapNmPJg746eeXkMCAqu8QzBGQwWFI/edit?usp=sharing): "Wait until receiving final feedback on the PS’ before moving on with the Project Description" (need clarification from the professor, see Instructions & Rubric for D0 _[link redacted]_).
 * We’ll be creating the D0 final problem statement based on all the current problem statements.
 * Go over how some tasks are broken up (e.g., Prior Statement X is needed in order for the Task Flow Diagram X to be made).
 ## Next Steps:
