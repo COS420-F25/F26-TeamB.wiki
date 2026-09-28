@@ -127,3 +127,10 @@ Obtain dev feedback on the design proposal to solidify it before presenting it t
 
 ***
 
+# Upcoming [Design] Meeting Agenda 9/29/26
+* Go over task flow diagram creation.
+* Review design description & prior solutions, if time and completion allows.
+* Obtain team members’ internal communication platform usernames to invite to team channels.
+* Go over any additional information on the WeFlect & internal communication platform and their agentic information.
+
+***
