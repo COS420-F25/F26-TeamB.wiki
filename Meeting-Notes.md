@@ -13,7 +13,7 @@ _Here are Team BlackBox's Meeting Notes and Post-Meeting Updates. Some informati
 * Come up with a Team Name 
 * Start on the Problem Statements (decide how many to do)
 ## Events:
-Dr. Greg attended and showcased _[redacted]_ internal test launch.
+The professor attended and showcased _[redacted]_ internal test launch.<br>
 * Test launch _[link redacted]_ will be up for play until Tuesday, then wiped.
 * Official launch should be complete by Saturday (tomorrow).
 * General things to note: (see Meeting Notes & Agendas Archive or Training References in Google Docs _[link redacted]_).
@@ -21,14 +21,14 @@ Dr. Greg attended and showcased _[redacted]_ internal test launch.
 Reviewed the Problem Statement_[link redacted]_ part of the upcoming assignment.
 * Decided on (3) total statements currently being written by three individuals.
 * Make initial drafts to be reviewed over the weekend (pref. Sat afternoon).
-* Then submit for feedback on Saturday evening / Sunday by Dr. Greg. 
+* Then submit for feedback on Saturday evening / Sunday by the professor. 
 ## Discussions:
 ### Roles:
 * Roles made concrete other than PM individual change (_[redacted]_ to _[redacted]_) and missing individual (see task).
 * _[redacted]_ will remain as Co/fill-in PM as needed.
 * Need to know what main position Co-PM is (see task) => update on GH ReadMe and _[link redacted]_.
 ### GitHub:
-* GitHub repo was being set up and invites sent out. Dr. Greg added missing individual. 
+* GitHub repo was being set up and invites sent out. The professor added missing individual. 
 * For privacy, team members may give whatever name they’d like to use on GitHub (i.e. ReadMe, Wiki, etc.)
 * ReadMe was started (see task).
 * Need to know how Co-PM wants to be referred to as publicly (see task). => Then update on GH ReadMe and _[link redacted]_. 
@@ -38,7 +38,7 @@ Followed up on Discord [temporarily used for communication].
 * Mentioned organization of first meeting, comfort of tasks given, updates on when meeting notes can be posted.
 * Encouraged to work together and communicate. 
 * Updated missing individual on special task list given to catch up.
-* Deadline for Problem Statement [drafts] in order to give review as a group and receive feedback from Dr. Greg.
+* Deadline for Problem Statement [drafts] in order to give review as a group and receive feedback from the professor.
 * Focus for Sunday's (next) meeting to ensure everything is good for turn-in early rather than stressing out on first assignment.
 * Mentioned to report on Discord when finished with a task until we have appropriate task management. 
 * Discussed options for task management tools and preferences.
@@ -50,7 +50,7 @@ Followed up on Discord [temporarily used for communication].
 ## Biggest things to note:
 * Please review the [temp] task list _[link redacted]_ and take ownership. Checkmark things off when they are done, but make sure to have another person review the task as a buddy system per say (this will give outside perspective!).
 * For the **Problem Statements**, let's try to get those rough drafts done by Saturday (today) afternoon (~3pm) to receive feedback from the group. _We didn't get much time to go over these as a group (in call), so it's hard to know what **WE** all want to do. So, please **don't** hesitate to be bothersome by posting [on Discord] for constant feedback! Let us know if you need more time as well._
-* We'll be submitting the Problem Statements for feedback from Dr. Greg by Saturday evening / before Sunday meeting (so we can choose the final during the meeting). _Let's try to get our stuff done by Monday (so we have time just in case)_.
+* We'll be submitting the Problem Statements for feedback from the professor by Saturday evening / before Sunday meeting (so we can choose the final during the meeting). _Let's try to get our stuff done by Monday (so we have time just in case)_.
 
 ***
 
@@ -85,8 +85,8 @@ Followed up on Discord [temporarily used for communication].
 * Discussed missing information and cleared up confusion with former meeting's absentee.
 ## Next Steps:
 * Co-Dev. Lead to handle Mission Statement after final feedback and revision.
-* Problem Statements drafts to be revised after team feedback then sent to Dr. Greg for feedback and final revision.
-* Request meeting with Dr. Greg to discuss confusion in scheduling.
+* Problem Statements drafts to be revised after team feedback then sent to the professor for feedback and final revision.
+* Request meeting with the professor to discuss confusion in scheduling.
 * Finish up updates to GitHub Wiki pages. 
 * Turn in assignment.
 
@@ -95,10 +95,10 @@ Followed up on Discord [temporarily used for communication].
 * Both the second meeting recording and transcript are posted to the Google Drive _[link redacted]_.
 ## Deliverables:
 ### Problem Statement Feedback:
-* Dr. Greg suggested all looked good except the blank space in Problem Statement #2.
+* The professor suggested all looked good except the blank space in Problem Statement #2.
 * There are a couple comments remaining on the assignment doc. Please handle and/or "resolve" (check mark) those comments before we turn in (don't turn in just yet (see below)).
 ## Policies:
-* Dr. Greg reviewed our policies and gave feedback which some changes will be updated and announced soon.
+* The professor reviewed our policies and gave feedback which some changes will be updated and announced soon.
 
 # Post-Meeting Update 2 9/20/26
 * We only need one person to turn in the assignment as stated in the Discord group chat.
@@ -194,7 +194,7 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 ## [Recap] Meeting Notes 9/26/26
 **Meeting time:** approx. 27mins.<br>
-**Attendance:** Nick was unable to attend. Ryan attended.<br>
+**Attendance:** The main designer was unable to attend. The dev attended.<br>
 **Meeting Topic:** Recap / Review App Design<br>
 **Meeting Objectives:**<br>
 * Catch dev up on what was missed the last couple meetings.
@@ -227,7 +227,7 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 ## Events:
 * Merged the design & retrospective meetings as one long meeting as majority of the team attended.
 * Reviewed the combined PS and wrapped up finalization.
-* Nick presented the WeFlect application 
+* The main designer presented the WeFlect application 
 * An operation doc was done at the end of the meeting.
 ## Discussion:
 * Obtained crucial feedback on the design proposal to solidify it before finalizing into the app description.
