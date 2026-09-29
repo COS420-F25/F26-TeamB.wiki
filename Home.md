@@ -8,7 +8,7 @@ Below is the team's scheduling and meeting information. This page will be update
 | **12:00 - 1:00PM M** | | |  | | 12:00 - 1:00PM F | |
 | | | | 1:00 - 1:30PM F | | **1:00 - 2:00PM M** | |
 | | | | | | 2:00 - 2:30PM F | |
-| | | | **10:00PM D** | |  | **10:00PM D** |
+| | | **10:00PM D** | | |  | **10:00PM D** |
 ### Legend:
 * M - _Meeting time_
 * D - _Scrum Status Update Deadline_
