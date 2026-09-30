@@ -263,6 +263,8 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Went over the requirements for the task flow diagrams.
 * Re-delegated tasks.
 * Zoom technical difficulties cut meeting short.
+## Next Steps:
+* Continue with the deliverables.
 
 ***
 
