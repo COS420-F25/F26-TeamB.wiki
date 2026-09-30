@@ -251,3 +251,18 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Upcoming (Tuesday’s) design meeting agenda (posted GD _[link redacted]_ & [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-design-meeting-agenda-92926)).
 
 ***
+
+# [Design] Meeting Notes 9/29/26
+**Meeting time:** approx. 22mins.<br>
+**Attendance:** All design members attended.<br>
+**Meeting Topic: Task flow diagrams**<br>
+**Meeting Objectives:**<br>
+* Go over task flow diagram creation
+* Any further info that would tie to the task flow diagrams
+## Events:
+* Went over the requirements for the task flow diagrams.
+* Re-delegated tasks.
+* Zoom technical difficulties cut meeting short.
+
+***
+
