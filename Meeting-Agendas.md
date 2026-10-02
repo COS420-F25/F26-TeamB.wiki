@@ -165,6 +165,7 @@ ALL feedback given must be addressed.
 ### Preparation of Sprint Planning Meeting:
 * Review the D1 Instructions & Rubric (see on Brightspace).
 * Request for the team's designer to find out further information on what we had questions about from D0’s design. See following [ticket](https://github.com/COS420-F25/F26-TeamB/issues/64).
+* Exchanging of int. comm. platform usernames.
 
 ***
 
