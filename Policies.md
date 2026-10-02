@@ -3,7 +3,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 
 ## Communication Policy
 * See the "Team Schedule" for scheduling times, deadlines, and meeting information ([Home Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki#team-schedule).
-* All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for submission guidelines. 
+* All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for submission guidelines. 
 * Members should have the Discord app installed on their mobile devices with notifications set up for the Discord group chat and DMs with teammates; all real-time & important information is communicated in the Discord group chat.
 * Members shall check Discord group chat at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
 * Ping members as necessary and use "@everyone" for important or urgent matters in the Discord group chat. Avoid unnecessary or excessive pings.
@@ -13,7 +13,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 
 ## Meeting Policies
 ### Meeting Documentation:
-* All documentation (Meeting Notes, Agendas, Updates, Scrum Participation Reporting, etc.) is archived in "Meeting Notes & Agendas Archive" on Google Docs _[redacted link]_ within 24 hours and on the [Meeting Notes & Updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes) Wiki page within 48 hours.
+* All documentation (Meeting Notes, Agendas, Updates, Scrum Participation Reporting, etc.) is archived in "Meeting Notes & Agendas Archive" on Google Docs _[redacted link]_ within 24 hours and on the [Meeting Notes & Updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates) Wiki page within 48 hours.
 * Meeting Agendas will usually be posted the day prior to a meeting, but no less than 2 hours prior in the Discord group chat. 
 * Members shall review the Meeting Agenda prior to meetings and any other posts thereafter.
 * After submissions for assignments, deliverables will be archived on GitHub with PII & relative information removed in accordance to [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#github-documentation-guideline).
@@ -30,7 +30,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 
 ## Task Management Policy
 * Tasks will be assigned during Sprint Planning meetings. Members should take ownership of tasks by updating and marking them as complete when done (after being reviewed (see below)).
-* When progress is made on a task / issue, add a comment with the progress update (see [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines/_edit#tasks--issue-ownership) for further procedures).
+* When progress is made on a task / issue, add a comment with the progress update (see [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership) for further procedures).
 * Inform team in the Discord group chat when QC review is needed.
 * When available, members should proactively take open tasks or check with the team rather than wait for a task to be assigned.
 * Members should bring **any** task hold-ups (i.e. issue, obstacle, frustration, confusion) to the team or an appropriate team member to help address it by end of day of hold-up.
