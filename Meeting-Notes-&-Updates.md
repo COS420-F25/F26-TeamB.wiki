@@ -192,7 +192,7 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Propose app idea(s) to the devs for input.
 * Come up with a solid design & app name (via the team).
 
-## [Recap] Meeting Notes 9/26/26
+# [Recap] Meeting Notes 9/26/26
 **Meeting time:** approx. 27mins.<br>
 **Attendance:** The main designer was unable to attend. The dev attended.<br>
 **Meeting Topic:** Recap / Review App Design<br>
