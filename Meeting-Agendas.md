@@ -138,6 +138,36 @@ ALL feedback given must be addressed.
 
 ***
 
+# Upcoming [(true) Retroactive] Meeting Agenda 10/4/26
+### Go over what was how the last sprint went: 
+* How did team members feel about it? Any improvements, suggestions, confusion, etc.? Anything that went well?
+* What was your experience if this was new?
+* Praise, achievements, learning something new.
+### Reminders:
+* Make sure to be reading the announcement / update posts.
+* Make sure to not just comment on a person’s ticket that you’re doing QC (review) for, but to also let them know in the group chat with a ping. Sometimes members may not see it sooner than a courtesy message could do.
+* When a deadline is within 48 hours, it is crucial to be more available and to look out for last minute changes within 24 hours the closer we get to turn-in – with respect to typical sleeping hours (after midnight). (Hopefully we can avoid this going forward by getting work done earlier, see below). 
+* Try to get more of equal footing in task workload this time around. If you say you are going to be able to work on something at a certain time/between a certain time and that changes, inform the team. 
+* These are not to call anyone an individual out. These are observations to look out for going forward for working as a team.
+### Review the [Basic task management & QC doc](https://docs.google.com/document/d/1yX_T35Icg5LprIkoDXDYKqEtuX1bBjN7I55CxWWG16Y/edit?tab=t.0).
+* Go over how QC is supposed to operate compared to making review tickets as before.
+* Frame of Mind going forward: Getting tasks done and “out of your ballcourt”. (Don’t have others waiting on you as much as possible.)
+### Importance of showing up to the Sprint Planning meetings.
+* Reasons for Sprint Planning day change.
+* Allows for a break between sprints.
+* Puts a good space/decent break between major meetings.
+* Work can get done over the week rather than cramming over the weekend.
+### Policy Change: Everyone needs to download the GitHub app on their phones.
+* In order to be more on top of your task management.
+* Team members will start being pinged on tasks to review rather than tickets made for QC-ing.
+* Help for being ahead of the game while moving over to the int. comm. platform.
+* Survey form should be given out tomorrow for display names then share the file on Brightspace.
+### Preparation of Sprint Planning Meeting:
+* Review the D1 Instructions & Rubric (see on Brightspace).
+* Request for the team's designer to find out further information on what we had questions about from D0’s design. See following [ticket](https://github.com/COS420-F25/F26-TeamB/issues/64).
+
+***
+
 # Upcoming [Sprint Planning] Meeting Agenda 10/4/26
 * Attempt at making Sundays the Sprint Planning Meetings going forward.
 * Review deliverables and needs for D1.
