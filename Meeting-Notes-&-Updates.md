@@ -163,13 +163,13 @@ Followed up on Discord [temporarily used for communication].
 * There are Team B channels that can be put in their own centralized folder (on each members’ side, see image below) that all begin with “teamb…”.  Members will be invited once usernames are exchanged (possibly Sunday’s meeting).
 * This will be explained further in class on Tuesday.
 ## Signing off your Tickets / Tasks:
-* Everyone, **please make sure to update and close out** ([example](https://github.com/COS420-F25/F26-TeamB/issues/5?issue=COS420-F25%7CF26-TeamB%7C35)) **your tickets / tasks** per the [Task Ownership guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#tasks--issue-ownership) (comment on ticket, move task along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23), & check mark any checklists.   
+* Everyone, **please make sure to update and close out** ([example](https://github.com/COS420-F25/F26-TeamB/issues/5?issue=COS420-F25%7CF26-TeamB%7C35)) **your tickets / tasks** per the [Task Ownership guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership) (comment on ticket, move task along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23), & check mark any checklists.   
 ## Scrum Status Updates:
-* Reminder, that **Saturday (26th) will be our first practice round of Scrum status update submissions**. See [Scrum Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guideline) for how / what to submit. Those without a current task, please check-in to receive a task / where you can help out with. 
+* Reminder, that **Saturday (26th) will be our first practice round of Scrum status update submissions**. See [Scrum Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for how / what to submit. Those without a current task, please check-in to receive a task / where you can help out with. 
 ## Design Team Meeting:
 * The designers will be meeting Saturday (26th) 12:15 - 1:00pm and 2:45/3:00 - 3:30pm to go over the app design portions of the D0: Project Description. Anyone is free to join. Let the team know in the Discord group chat to be invited. It would be recommended for those who do not have a task to join, if able.  Or you can try asynchronously by offering any ideas prior to the meeting(s).
 * It would be most helpful if the cleaned up (new) Problem Statement paragraph was completed prior to the meeting.
-* **See upcoming [Design Meeting Agenda](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes#upcoming-design-meeting-agenda-92626).**
+* **See upcoming [Design Meeting Agenda](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-design-meeting-agenda-92626).**
 ### Design Team Meeting 2:
 * Designers are meeting again on Tuesday 12:15 - 1:00pm after class to go over the Task Flow Diagrams. Anyone is free to join. Let the team know in the Discord group chat to be invited.
 
