@@ -108,7 +108,7 @@ Followed up on Discord [temporarily used for communication].
 * See new updated team schedule either on the [ReadMe](<https://github.com/COS420-F25/F26-TeamB/blob/main/README.md#team-schedule>) or the table in [Home](<https://github.com/COS420-F25/F26-TeamB/wiki>). (Do not fear flex time / overflow times. These are to cover some times where some may be able to show up. More time can be viewed for unscheduled meet-ups in availability _[link redacted]_.)
 * Description and breakdown of "Synchronous Meetings" and "Asynchronous Scrum status updates" are listed in [Home](<https://github.com/COS420-F25/F26-TeamB/wiki>).
 * Bi-weekly Scrum status update deadlines have been scheduled via Google Calendar Events and sent out via email. Ignore this weeks' Scrum updates unless stated otherwise (the second Scrum meeting may still be needed depending on upcoming classes).
-* Scrum status update submission [Guidelines](<https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines>) created.
+* Scrum status update submission [Guidelines & Procedures](<https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines>) created.
 ## Deliverables:
 * Mission Statement completed & posted to the [GitHub ReadMe](https://github.com/COS420-F25/F26-TeamB/blob/main/README.md). 
 * Problem Statements are now finalized for turn-in & posted to the [GitHub ReadMe](https://github.com/COS420-F25/F26-TeamB/blob/main/README.md). 
@@ -165,7 +165,7 @@ Followed up on Discord [temporarily used for communication].
 ## Signing off your Tickets / Tasks:
 * Everyone, **please make sure to update and close out** ([example](https://github.com/COS420-F25/F26-TeamB/issues/5?issue=COS420-F25%7CF26-TeamB%7C35)) **your tickets / tasks** per the [Task Ownership guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#tasks--issue-ownership) (comment on ticket, move task along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23), & check mark any checklists.   
 ## Scrum Status Updates:
-* Reminder, that **Saturday (26th) will be our first practice round of Scrum status update submissions**. See [Scrum guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guideline) for how / what to submit. Those without a current task, please check-in to receive a task / where you can help out with. 
+* Reminder, that **Saturday (26th) will be our first practice round of Scrum status update submissions**. See [Scrum Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guideline) for how / what to submit. Those without a current task, please check-in to receive a task / where you can help out with. 
 ## Design Team Meeting:
 * The designers will be meeting Saturday (26th) 12:15 - 1:00pm and 2:45/3:00 - 3:30pm to go over the app design portions of the D0: Project Description. Anyone is free to join. Let the team know in the Discord group chat to be invited. It would be recommended for those who do not have a task to join, if able.  Or you can try asynchronously by offering any ideas prior to the meeting(s).
 * It would be most helpful if the cleaned up (new) Problem Statement paragraph was completed prior to the meeting.
