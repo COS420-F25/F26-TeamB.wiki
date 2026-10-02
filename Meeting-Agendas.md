@@ -73,12 +73,12 @@ Need everyone to update their availability _[link redacted]_ with more give, if 
 ## Documentation:
 * Wiki pages are being kept up-to-date as of the last deliverable assignment.
 [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) link has been pinned in the Discord group chat.
-[Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines):
-* Review [Scrum status update procedure / guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines).
-### [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines/_edit#github-documentation-guideline):
+[Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines):
+* Review [Scrum status update guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline).
+### [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#github-documentation-guideline):
 * Uploading team deliverable docs to GH (see [example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)): When uploading docs to the GH, wipe any PII (i.e. personal names) in accordance with what is displayed on the [ReadMe](https://github.com/COS420-F25/F26-TeamB#), any internal links (i.e. Google docs), and any ref to CollaborAITE.
 ### Task Management Guidelines (task / issue creation, task deletion, etc.):
-_Added to [Tasks / Issues Ownership](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#tasks--issue-ownership) (See "Training Refs" tab on the "Team General Info doc" _[link redacted]_ for imagery of the following):_
+_Added to [Tasks / Issues Ownership](hhttps://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership) (See "Training Refs" tab on the "Team General Info doc" _[link redacted]_ for imagery of the following):_
 * Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable. 
 * Comment with ANY progress, as appropriate.
 * Comment on tasks / issues before closure.
