@@ -214,6 +214,9 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Co-PM - [Submit the Problem Statement Feedback Form](https://github.com/COS420-F25/F26-TeamB/issues/5) (once received)
 * Co-lead Dev & Dev - [Review the Design Proposal & provide feedback from a dev s](https://github.com/COS420-F25/F26-TeamB/issues/45)
 
+# Scrum Status Update Reporting 9/29/26
+**Participation:** All members submitted their reports.<br>
+
 ***
 
 # [Design + Retrospective] Meeting Notes 9/27/26
@@ -279,6 +282,11 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 ### Task Changes:
 * Since we are still **waiting on the Feedback form** for the Problem Statements, the part related to this have been made into their own individual tasks assigned to their respective members for when we get that from the professor.
 * Make sure to be updating both the status on the project board AND commenting on your tickets for any status updates (even outside of scrum days). See the image _[link redacted]_ for a more cohesive flow of tasks.
+
+# Scrum Status Update Reporting 9/29/26
+**Participation:** All members but one [the dev] submitted their reports.<br>
+**Amendment:**
+* The dev submitted their report the next day [9/30/26].<br>
 
 ## Post-Deliverable Submission Update 10/1/26
 * Well done everyone!
