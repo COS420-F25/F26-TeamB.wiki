@@ -138,7 +138,7 @@ ALL feedback given must be addressed.
 
 ***
 
-# Upcoming [(true) Retroactive] Meeting Agenda 10/4/26
+# Upcoming [(true) Retroactive] Meeting Agenda 10/2/26
 ### Go over what was how the last sprint went: 
 * How did team members feel about it? Any improvements, suggestions, confusion, etc.? Anything that went well?
 * What was your experience if this was new?
