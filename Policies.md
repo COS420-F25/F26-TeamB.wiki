@@ -13,7 +13,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 
 ## Meeting Policies
 ### Meeting Documentation:
-* All documentation (Meeting Notes, Agendas, Updates, Scrum Participation Reporting, etc.) is archived in "Meeting Notes & Agendas Archive" on Google Docs _[redacted link]_ within 24 hours and on the [Meeting Notes & Updates Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes) within 48 hours.
+* All documentation (Meeting Notes, Agendas, Updates, Scrum Participation Reporting, etc.) is archived in "Meeting Notes & Agendas Archive" on Google Docs _[redacted link]_ within 24 hours and on the [Meeting Notes & Updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes) Wiki page within 48 hours.
 * Meeting Agendas will usually be posted the day prior to a meeting, but no less than 2 hours prior in the Discord group chat. 
 * Members shall review the Meeting Agenda prior to meetings and any other posts thereafter.
 * After submissions for assignments, deliverables will be archived on GitHub with PII & relative information removed in accordance to [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#github-documentation-guideline).
