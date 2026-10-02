@@ -6,7 +6,8 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 * All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for submission guidelines. 
 * Members should have the Discord app installed on their mobile devices with notifications set up for the Discord group chat and DMs with teammates; all real-time & important information is communicated in the Discord group chat.
 * Members shall check Discord group chat at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
-* Ping members as necessary and use "@everyone" for important or urgent matters in the Discord group chat. Avoid unnecessary or excessive pings. 
+* Ping members as necessary and use "@everyone" for important or urgent matters in the Discord group chat. Avoid unnecessary or excessive pings.
+* Members are expected to acknowledge "@everyone" pings and announcements by the PM, Co-PM or Lead with a ":thumbs up:" reaction to confirm the message has been seen and read. 
 * When members are not directly named / pinged in the group chat for posted questions, anyone is free to respond. Those who know the answer should respond firstly. Questions directed at a specific member or their area of expertise / responsibility should be the one to address it. 
 * Members should have the GitHub app installed on their mobile devices with notifications set up for receiving/being pinged on tickets (e.g., to QC, to let someone know QC is complete). 
 
