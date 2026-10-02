@@ -17,15 +17,18 @@ Example:<br>
 _The following are guidelines / procedures on how to use the task management board, manage tasks, etc._
 ### Creating Tasks / Issues:
 1. Go to "[Issues](https://github.com/COS420-F25/F26-TeamB/issues)".
-2. Add a descriptive title (i.e. "Problem Statement 1: Revise", "'User Story' doc: Add 1 User Story") (see other "[issues](https://github.com/COS420-F25/F26-TeamB/issues)" for examples).
-3. Add a description with further details, including any non-PII links, checklist, etc., if needed.
+2. Add a simple descriptive title (i.e. "Problem Statement 1: Revise...", "'User Story' doc: Add 1 User Story") (see other "[issues](https://github.com/COS420-F25/F26-TeamB/issues)" for examples).
+3. Add a description with further details, including any non-PII links, checklist, etc., whatever might help assignee to understand.
 4. Assign to the appropriate team member, if applicable.
-5. Add the appropriate label(s) (e.g., "documentation", etc.), unless it's a task or bug (see next step).
-6. Add the appropriate "Type" (e.g., "task" for tasks, "bug" for bugs, etc.). 
-7. Add to the team's "[Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23)".
-8. Add the appropriate "Milestone" (e.g., "Deliverable 0").
+5. Add the appropriate label(s) (e.g., "documentation", etc.), unless it's a task or bug (see next step). 
+6. Add the appropriate "Type" (e.g., "task" for tasks, "bug" for bugs, etc.), if applicable. 
+7. Add the team's [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) "F26 TeamB" just "Projects".
+8. Add the appropriate "Milestone" (e.g., "Deliverable 0 QC") sub field.
 9. Click the "Create" button.
-10. Put in the applicable Kanban Project board column (e.g., "Todo/Sprint Backlog").
+10. Set the appropriate Kanban Project board column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
+11. From the "Projects" dropdown, choose the appropriate "Deliverable / Sprint" iteration (e.g., "D1") sub field.
+12. Set the "Start Date" and "End Date (ready for QC by)" "Projects" sub fields.
+13. For items to display in the Project Backlog (e.g., User Stories), set the "User Story" to "Yes" within the "Projects" sub field.
 ### Tasks / Issue Ownership:
 1. Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable.
 2. Comment with **any** progress, as appropriate.
