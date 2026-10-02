@@ -25,7 +25,7 @@ _The following are guidelines / procedures on how to use the task management boa
 4. Assign to the appropriate team member, if applicable.
 5. Add the appropriate label(s) (e.g., "documentation", etc.), unless it's a task or bug (see next step). 
 6. Add the appropriate "Type" (e.g., "task" for tasks, "bug" for bugs, etc.), if applicable. 
-7. Add the team's [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) "F26 TeamB" just "Projects".
+7. Add the team's [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) "F26 TeamB" under "Projects".
 8. Add the appropriate "Milestone" (e.g., "Deliverable 0 QC") sub field.
 9. Click the "Create" button.
 10. Set the appropriate [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
