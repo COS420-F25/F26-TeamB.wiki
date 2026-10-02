@@ -20,7 +20,7 @@ Below is the team's scheduling and meeting information. This page will be update
 - Overflow time (~15m)
 ## Meeting Information:
 * Synchronous meetings are virtual "in-person" meetings take place via Zoom, unless stated otherwise. 
-* Asynchronous Scrum status updates are biweekly check-ins submitted anytime up the deadline on their applicable day. See [Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for submission guidelines.
+* Asynchronous Scrum status updates are biweekly check-ins submitted anytime up the deadline on their applicable day. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for submission guidelines.
 * Flex times / overflow block outs are used for additional meeting time.
 * All meetings and deadlines are scheduled via Goggle Calendar Events.
 * Meeting notes will be posted in the [Meeting Notes Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes) within 48 hours post meetings held and archived via Google Docs _[link redacted]_ within 24 hours.
