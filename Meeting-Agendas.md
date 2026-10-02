@@ -149,22 +149,27 @@ ALL feedback given must be addressed.
 * When a deadline is within 48 hours, it is crucial to be more available and to look out for last minute changes within 24 hours the closer we get to turn-in – with respect to typical sleeping hours (after midnight). (Hopefully we can avoid this going forward by getting work done earlier, see below). 
 * Try to get more of equal footing in task workload this time around. If you say you are going to be able to work on something at a certain time/between a certain time and that changes, inform the team. 
 * These are not to call anyone an individual out. These are observations to look out for going forward for working as a team.
-### Review the Basic task management & QC doc.
-* Go over how QC is supposed to operate compared to making review tickets as before.
-* Frame of Mind going forward: Getting tasks done and “out of your ballcourt”. (Don’t have others waiting on you as much as possible.)
-### Importance of showing up to the Sprint Planning meetings.
-* Reasons for Sprint Planning day change.
+### Review the Basic task management & QC doc:
+* Go over how QC is supposed to operate compared to making review tickets as before. Team members will start being pinged on tasks to review rather than tickets made for QC-ing. QC-ers will be tasked during the Sprint Meeting.
+* Frame of Mind going forward: Getting tasks done and “out of your ballcourt”. (Don’t have others waiting on you as much as possible.) > Rather than T-72hrs. minimum for completing tasks others are dependent on, opt for T-96hrs. (4 days) prior to deliverable deadline.
+* Commenting on tasks when ANY work is done (i.e. sentence or bullet point(s) what you did) & making sure the progress on the Kanban board reflects its progress.
+* When ready for QC > move the task from the D1 QC milestone to the DC milestone (where it’ll remain).
+* Show Roadmap & due dates reflect when tasks should be ready to be QC’d.
+* Importance of showing up to the Sprint Planning meetings.
+### Reason for Sprint Planning day change:
 * Allows for a break between sprints.
 * Puts a good space/decent break between major meetings.
 * Work can get done over the week rather than cramming over the weekend.
-### Policy Change: Everyone needs to download the GitHub app on their phones.
+### Policy Change: "Everyone needs to download the GitHub app on their phones".
 * In order to be more on top of your task management.
 * Team members will start being pinged on tasks to review rather than tickets made for QC-ing.
 * Help for being ahead of the game while moving over to the int. comm. platform.
-* Survey form should be given out tomorrow for display names then share the file on Brightspace.
+* Survey form should be given out tomorrow by the professor for display names then share the file on Brightspace.
 ### Preparation of Sprint Planning Meeting:
 * Review the D1 Instructions & Rubric (see on Brightspace).
 * Request for the team's designer to find out further information on what we had questions about from D0’s design. See following [ticket](https://github.com/COS420-F25/F26-TeamB/issues/64).
+* Request that the dev. lead review specifically the Product Backlog part of D1 instructions & rubric doc (some tasks have been created based on this). Take on managing the Product Backlog & take up as lead when it comes to dev tasks (e.g., overseeing the quality & formatting of the SRS).
+
 * Exchanging of int. comm. platform usernames.
 
 ***
