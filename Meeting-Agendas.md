@@ -95,7 +95,7 @@ ALL feedback given must be addressed.
 * Update your Prob Statement based on the feedback asap per the rubric _[link redacted]_.
 * Problem Statement (PS) tasks were broken up into three individual tasks per PS (see “Design Your Team” [milestone](https://github.com/COS420-F25/F26-TeamB/milestone/2) for overview of tasks).
 * Submitting DM to the professor & [final submission](https://github.com/COS420-F25/F26-TeamB/issues/5) of PS feedback were broken into their own tasks.
-* Re-review the [D0 instructions & rubric](https://docs.google.com/document/d/1nVE11YAZDYirGWapNmPJg746eeXkMCAqu8QzBGQwWFI/edit?usp=sharing): "Wait until receiving final feedback on the PS’ before moving on with the Project Description" (need clarification from the professor, see Instructions & Rubric for D0 _[link redacted]_).
+* Re-review the D0 instructions & rubric: "Wait until receiving final feedback on the PS’ before moving on with the Project Description" (need clarification from the professor, see Instructions & Rubric doc for D0 _[link redacted]_).
 * We’ll be creating the D0 final problem statement based on all the current problem statements.
 * Go over how some tasks are broken up (e.g., Prior Statement X is needed in order for the Task Flow Diagram X to be made).
 ## Next Steps:
@@ -149,7 +149,7 @@ ALL feedback given must be addressed.
 * When a deadline is within 48 hours, it is crucial to be more available and to look out for last minute changes within 24 hours the closer we get to turn-in – with respect to typical sleeping hours (after midnight). (Hopefully we can avoid this going forward by getting work done earlier, see below). 
 * Try to get more of equal footing in task workload this time around. If you say you are going to be able to work on something at a certain time/between a certain time and that changes, inform the team. 
 * These are not to call anyone an individual out. These are observations to look out for going forward for working as a team.
-### Review the [Basic task management & QC doc](https://docs.google.com/document/d/1yX_T35Icg5LprIkoDXDYKqEtuX1bBjN7I55CxWWG16Y/edit?tab=t.0).
+### Review the Basic task management & QC doc.
 * Go over how QC is supposed to operate compared to making review tickets as before.
 * Frame of Mind going forward: Getting tasks done and “out of your ballcourt”. (Don’t have others waiting on you as much as possible.)
 ### Importance of showing up to the Sprint Planning meetings.
