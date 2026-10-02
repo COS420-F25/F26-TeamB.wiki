@@ -249,8 +249,8 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Obtain everyone’s usernames for the internal communication platform with everyone’s names changed appropriately for identifying one another.
 
 ## Post-Meeting Update 9/28/26
-* See here _[link redacted]_ for additional potential app names to either add to or choose one that might be worth.
-* Meeting notes posted (GD _[link redacted]_ & [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes#design--retrospective-meeting-notes-92726)).
+* See Design Proposal: Potential App Names doc for additional potential app names to either add to or choose one that might be worth.
+* Meeting notes posted (GD _[link redacted]_ & [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates#design--retrospective-meeting-notes-92726)).
 * Upcoming (Tuesday’s) design meeting agenda (posted GD _[link redacted]_ & [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-design-meeting-agenda-92926)).
 
 ***
@@ -271,14 +271,14 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 ## Announcement Update 9/29/26:
 ### Deliverables:
-* Design meeting notes [here](<https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes#design-meeting-notes-92926>).
+* Design meeting notes [here](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates#design-meeting-notes-92926).
 * After re-reading the instructions and rubric _[link redacted]_, all of the deliverables (except for those task flow diagrams) were _supposed_ to be completed by end-of-day yesterday to allow time for QC, but we're still good since we still have a day buffer after some people were sick. _Though, don't let that fool you because you need to keep in mind any hiccups that might befall our way, as well as keep the people who need to review your work / turn in the assignment in mind so they're not stressing!_
 * **The Co-PM will be turning in this assignment. Report to him for any issues needed tomorrow** as the PM will be out of office until an unknown time of return.
-* To start applying the [QC management rules](https://docs.google.com/document/d/1yX_T35Icg5LprIkoDXDYKqEtuX1bBjN7I55CxWWG16Y/edit?usp=sharing), **finish your tasks __by tonight__** -- unless you've been told otherwise to give time for those doing QC (review). _(Note: We'll apply the proper task management/QC rules from this doc come next sprint.)_
+* To start applying the QC management rules (see Basic task management and QC doc), **finish your tasks __by tonight__** -- unless you've been told otherwise to give time for those doing QC (review). _(Note: We'll apply the proper task management/QC rules from this doc come next sprint.)_
 ### Scrum Status Update:
 * With assignment deadlines moved, overlapping our current Scrum update days (Wednesdays), we'll move those to Tuesdays starting today. However, this was put out late today so just send a quick bullet point or two of "where you're at" as a informal scrum update **by __10pm today__**.
 ## App Name:
-* Last chance to add to the potential app names _[link redacted]_ list! I'm cutting it off by 10pm today, then we'll be **voting by midnight tonight**.
+* Last chance to add to the potential app names (Design Proposal: Potential App Names doc) list! I'm cutting it off by 10pm today, then we'll be **voting by midnight tonight**.
 ### Task Changes:
 * Since we are still **waiting on the Feedback form** for the Problem Statements, the part related to this have been made into their own individual tasks assigned to their respective members for when we get that from the professor.
 * Make sure to be updating both the status on the project board AND commenting on your tickets for any status updates (even outside of scrum days). See the image _[link redacted]_ for a more cohesive flow of tasks.
@@ -294,8 +294,8 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Sunday will be our new sprint planning day. 
 * Agenda will be posted later.
 
-## Pre-Meeting Announcement
-* [Agenda](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-true-retroactive-meeting-agenda-10426) is ready to be viewed.
+## Pre-Meeting Announcement 10/1/26
+* [Agenda](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-true-retroactive-meeting-agenda-10226) is ready to be viewed.
 * You must read the Basic task management & QC doc (see Brightspace link on the Instructions & Rubric doc for D1) BEFORE the meeting, if you haven't already!
 * Download the GitHub app for your phone.
 
