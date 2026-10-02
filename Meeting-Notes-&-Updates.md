@@ -105,7 +105,7 @@ Followed up on Discord [temporarily used for communication].
 * Team assignment has been submitted.
 ## Scheduling:
 * Fridays kept as Retrospective Meeting (end of week/Sprint).
-* See new updated team schedule either on the [ReadMe](<https://github.com/COS420-F25/F26-TeamB/blob/main/README.md#team-schedule>) or the table in [Home](<https://github.com/COS420-F25/F26-TeamB/wiki>). (Do not fear flex time / overflow times. These are to cover some times where some may be able to show up. More time can be viewed for unscheduled meet-ups in availability _[link redacted]_.)
+* See new updated team schedule in [Home](<https://github.com/COS420-F25/F26-TeamB/wiki>). (Do not fear flex time / overflow times. These are to cover some times where some may be able to show up. More time can be viewed for unscheduled meet-ups in availability _[link redacted]_.)
 * Description and breakdown of "Synchronous Meetings" and "Asynchronous Scrum status updates" are listed in [Home](<https://github.com/COS420-F25/F26-TeamB/wiki>).
 * Bi-weekly Scrum status update deadlines have been scheduled via Google Calendar Events and sent out via email. Ignore this weeks' Scrum updates unless stated otherwise (the second Scrum meeting may still be needed depending on upcoming classes).
 * Scrum status update submission [Guidelines & Procedures](<https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines>) created.
