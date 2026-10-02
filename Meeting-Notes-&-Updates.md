@@ -313,15 +313,19 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 ## Events:
 * Went over observations that the team should keep in mind.
 * Reviewed important points from the Basic task management & QC doc (see on Brightspace): QC handling, commenting & progress keeping, & deadlines.
-Went over int. comm. platform access & the need to have the GitHub app on members’ mobile devices.
+* Went over int. comm. platform access & the need to have the GitHub app on members’ mobile devices.
 ## Discussions:
 * Minor discussion on how the team felt about the last sprint. 
 * Members objected to the offer to use an end of sprint feedback form.
 * Discussed preparation for the next sprint.
 ## Next Steps:
 * Team to review the D1 Instructions & Rubric (see on Brightspace).
-* The team's main designer to find out info from [ticket](https://github.com/COS420-F25/F26-TeamB/issues/64) and post in int. comm. platform’s design channel.
+* The team's main designer to find out info from the [ticket](https://github.com/COS420-F25/F26-TeamB/issues/64) and post in int. comm. platform’s design channel.
 * The dev. lead to review current assigned tasks regarding dev. lead / Product Backlog management.
+
+## Post-Meeting Announcement 10/2/26
+* Meeting Notes posted [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates#true-retrospective-meeting-notes-10226)).
+* No scrum update tomorrow!
 
 ***
  
