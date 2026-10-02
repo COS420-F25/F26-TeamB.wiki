@@ -12,7 +12,10 @@ _**XX/XX/2026 Scrum Status Update**_<br>
 * _**Obstacles:** Need to figure out where to start on [_blank_] issue. Going to look over past entries to compare._
 * _**What's Next:** Discuss next steps on [_blank_] task in impromptu meeting and revise the last part of [_blank_] deliverable._
 ## GitHub Documentation Guideline
-* Remove ___**all**___ PII before uploading assignment docs to the team's Repo "Documentation" ([example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)): Personal names (see [ReadMe](https://github.com/COS420-F25/F26-TeamB#) to use if names are needed), internal links such as Google docs, etc., or any reference to the internal communication platform _[redacted]_.
+Remove ___**ALL**___ PII before uploading assignment docs to the team's Repo "Documentation" ([example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)): 
+* Personal names (see [ReadMe](https://github.com/COS420-F25/F26-TeamB#) to use if names are needed) 
+* Internal links such as Google docs, etc. 
+* Any reference to the _internal communication platform_ _[redacted]_.
 ## Task Management Guidelines
 _The following are guidelines / procedures on how to use the task management board, manage tasks, etc._
 ### Creating Tasks / Issues:
