@@ -328,4 +328,40 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * No scrum update tomorrow!
 
 ***
- 
+
+# [(true) Sprint Planning] Meeting Notes 10/4/26
+**Meeting time:** approx. 61mins.<br>
+**Attendance:** All members attended except _[redacted]_ Dev, who gave notice.<br>
+**Meeting Topic:** **Sprint Planning**<br>
+**Meeting Objectives:**<br>
+* Review D1 Instructions & Rubric
+* Policy Changes & reminders
+* New QC Policy review
+* Assigning tasks
+## Events:
+* Reviewed policy changes regarding acknowledgements & recording Scrum participation.
+* Went over reminders for Dev. Policy regarding QC for PRs/merges & AI use.
+* Brought up a couple points on Task Management.
+* Reviewed the new QC Policy.
+* Went over deliverable needs, including waiting on feedback on the User Stories & Project Description which tasks will be assigned per section to the appropriate assignee.
+* Reviewed and assigned out tasks & their QC-ers.
+* Went over common sense for QC “buddies”.
+* The meeting was unable to go into overtime for further discussion.
+## Discussions:
+### QC Policy:
+* Feedback and acceptance of the new QC policy, including Oct 10th for tasks to be completed by for QC (T-96hr. rule) to give enough time for major and final QC-ing and revisions.
+* The Dev Lead will be taking over more of a lead role with the Co-Dev Lead as back-up/co going forward.
+* Went back over managing the Product Backlog and User Stories, as well as tasking items out.
+### D1 Deliverables:
+* Discussed importance of PII removal in regards to uploading assignments to be archived on the GitHub. Archival management was assigned to the Co-Dev Lead.
+* There was some confusion regarding how heavy of coding would be: Software Tasks included building environment and dependencies plus ensuring building instructions were reproducible, but creating the User Stories tasks as typical – assigning out – complicated team understanding of what to do. The PMs reached out to the professor for clarification.
+* ReadMe / Build Instructions management was assigned to the Dev.
+* Discussed how to break up the SRS needs into tasks and assigned them with a due date of Tuesday (Oct 6th) for the FRs & NFRs, in order for the UI to be decided on which to do & time allotted to get it done (for the Designer). 
+* Went over how to break up the task of overall review: Dev side would be mostly managed by the Dev Lead as the final reviewer of dev tasks, while Co-PM would oversee other areas + final overall review for submission.
+* Broke up Sprint Backlog exporting between the PMs.
+* There was confusion on the Sprint Review doc with how everyone was supposed to be “tasked” with involvement. PM reaching out to the professor.
+## Next Steps:
+* Receive clarification from the professor on areas of confusion.
+* Finish tasking out unassigned/needed tasks. 
+* Polish up QC Policy and post in official locations, including other policy changes. 
+* Jump on the most necessary tasks to ensure they are done in time (e.g., FRs/NFRs).
