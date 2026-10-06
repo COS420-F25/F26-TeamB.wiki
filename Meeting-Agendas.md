@@ -169,14 +169,54 @@ ALL feedback given must be addressed.
 * Review the D1 Instructions & Rubric (see on Brightspace).
 * Request for the team's designer to find out further information on what we had questions about from D0’s design. See following [ticket](https://github.com/COS420-F25/F26-TeamB/issues/64).
 * Request that the dev. lead review specifically the Product Backlog part of D1 instructions & rubric doc (some tasks have been created based on this). Take on managing the Product Backlog & take up as lead when it comes to dev tasks (e.g., overseeing the quality & formatting of the SRS).
-
 * Exchanging of int. comm. platform usernames.
 
 ***
 
-# Upcoming [Sprint Planning] Meeting Agenda 10/4/26
-* Attempt at making Sundays the Sprint Planning Meetings going forward.
-* Review deliverables and needs for D1.
-* Assign appropriate tasks.
+# Upcoming [(true) Sprint Planning] Meeting Agenda 10/4/26
+* Sundays the Sprint Planning Meetings going forward.
+## Policies:
+* [Policy Change](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#communication-policy): Start needing a “thumbs up” reaction on “@everyone” pings/announcements to let the team know it's been seen.
+* [Policy Change](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#communication-policy): Scrum status update participation will be added to [Meeting Notes & Updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates#meeting-notes--updates). 
+* [Dev. Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) Reminder: Merges and PRs need two members to QC & gen. AI code must be noted as such. 
+* Additionally, when using AI, fill out the A1-use Reporting Form (from the Syllabus).
+### Task Management:
+* Leaving a comment on each task worked “each day work has been done” is a good rule-of-thumb for managing/thinking of your progress update comments.
+* Be careful when adding the comment “Fixed #X” (the issue no.) on commit messages before the task has been QC’d, it will close the task.
+### Review and approve of QC policy (& guidelines).
+* T-96hrs. prior to the deliverable’s due date for D1 is **Oct. 10th** which is the latest a task should be finished, especially if others are dependent on its completion. 
+* Some due dates are sooner. See the “due date” on each task (i.e. Oct 6th for creating tasks) (see step #12 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues)).
+* T-48hrs. Prior to the deliverable’s due date is the overall final D1 QC (i.e. Final review of SRS, Export backlog).
+## Review deliverables and needs for D1 (see D1 Instructions & Rubric doc):
+* D0 feedback will be broken into tasks for both the [Project Description](https://github.com/COS420-F25/F26-TeamB/issues/77) and [User Story](https://github.com/COS420-F25/F26-TeamB/issues/78) docs once feedback has been given to the appropriate members to address, depending on what needs fixed.
+* Double check your assigned tasks checklist (in the task's description) against the D1 Instruction Rubric. (You can edit it).
+* Contributions to the GitHub should be consistent and all students contribute, though factor in leads (need to consider the missing dev).
+* Need 15-30 tasks for this deliverable plus any revisions for the previous Deliverable. Each task should be _small_.
+## Assign appropriate tasks:
+### GitHub Archival:
+* For [submitting deliverables to be archived on GitHub](https://github.com/COS420-F25/F26-TeamB/issues/13) task, reminder to remove PII & relative information in accordance to [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#github-documentation-guideline). Important to do **BEFORE** uploading docs to GitHub, otherwise it’ll save the information we want redacted in the upload history.
+* Co-Dev Lead to be in charge of archival management?
+### Lead Dev take charge of the Product Backlog: 
+* Create the backlog task items & manage [User Stories](https://github.com/COS420-F25/F26-TeamB/issues/70) (PM to QC); & Export the Product backlog for assignment submission (at the end of the deliverable?) (Co-PM to QC).
+* Have Dev Leads choose which User Stories to be addressed during this sprint.
+* Break up which of the devs are handling which User Story tasks for D1 (part of the software tasks?).
+### SRS Breakdown:
+* [SRS tasks to create smaller tasks](https://github.com/COS420-F25/F26-TeamB/issues/82) assigned to Dev Lead?
+* Designer to make the [UI low-fidelity mockups/wireframes](https://github.com/COS420-F25/F26-TeamB/issues/83) for the SRS.
+* Need to know what the [2-3 most important features](https://github.com/COS420-F25/F26-TeamB/issues/82) are to make the UI for.
+### Software Tasks Breakdown:
+* Review how to [breakup the software tasks](https://github.com/COS420-F25/F26-TeamB/issues/84) (assigned to Lead Dev).
+* [Update build instructions on ReadMe](https://github.com/COS420-F25/F26-TeamB/issues/74) task created (Assign to the Dev).
+### D1 Overall Submission Review:
+* How do we want to [break up the “End of D1 overall review”](https://github.com/COS420-F25/F26-TeamB/issues/73) (between PMs & lead(s))? Create “final review/QC tickets” for leadership (i.e. Final review of SRS)?
+* Co-PM to [Export Sprint Backlog after completion of D1 deliverable](https://github.com/COS420-F25/F26-TeamB/issues/69) (PM doing initial export, PMs QC each other's exports). (Unsure if rubric list referring only to the initial Sprint Backlog export items.
+* Co-PM to submit the assignment?
+* Figure out how to handle the [Sprint Review doc](https://docs.google.com/document/d/1-ASq8extHfmwOavQ04r8bvrGMWJYXJxv2xPpcxpVsCI/edit?usp=drive_link) in regards to tasking out.
+## Assign QC “buddies” for relative “profession”:
+* PM : PM - for PM-related tasks.
+* Dev/PM : Dev Lead(s) - for dev leadership type tasks (i.e. managing Product Backlog).
+* Designer (& Co-Lead Dev) : Designer - for designer-related tasks (i.e. UI low-fidelity mockups/wireframes QC'd by Co-Deisgner/PM for overall design & functionality while Co-Dev Lead QC’s for representation of the requirements).
+* Dev : Dev - for dev-related tasks (i.e. extra QC's on the ReadMe build instructions update).
 
 ***
+
