@@ -220,3 +220,25 @@ ALL feedback given must be addressed.
 
 ***
 
+# Upcoming [Sprint Task Management] Meeting Agenda 10/9/26
+## Sprint Planning:
+Ask about changing Sprint Planning day. See three options below:<br>
+1. Temporarily move to Friday (16th) to get a headstart on D2 (due Mon 26th) since we’d already have a break of 2-4 days between D1 & D2.
+2. Keep to Sunday (18th) with a longer break.
+3. Permanently switch to Fridays for starting deliverables.
+* Would be the day right after the last day of class for jumping on energy. 
+* No break over that initial weekend start on deliverables, but a longer break during the week between deliverables.
+* Deliverables are due on Mondays, typically.
+## Sprint Review:
+* Sprint Review [Retrospective] meeting Sunday (11th).
+* Team Members are free to add to the Sprint Review Agenda (below) for discussion during the Sprint Review meeting (Sunday).
+## Deadlines:
+### One day until the deadline (for things to be done for QC).
+* We want to get all QC done by Sunday in time for the Sprint Review (occurs at end of sprint) & for Fall break.
+* Go over anything that is remaining.
+### Scrum status updates: 
+* Post on Saturday (10th) reminder to the "teamB-scrum-update" channel on CollaborAITE.
+* No scrum Tuesday (13th) if everything is complete Sunday (goal for D1 submission).
+* No scrum Saturday (17th) if everything is complete Sunday (goal for D1 submission).
+
+***
