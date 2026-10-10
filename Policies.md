@@ -4,17 +4,17 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 ## Communication Policy
 * See the "Team Schedule" for scheduling times, deadlines, and meeting information ([Home Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki#team-schedule).
 * All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for submission guidelines. 
-* Members should have the Discord app installed on their mobile devices with notifications set up for the Discord group chat and DMs with teammates; all real-time & important information is communicated in the Discord group chat.
-* Members shall check Discord group chat at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
-* Ping members as necessary and use "@everyone" for important or urgent matters in the Discord group chat. Avoid unnecessary or excessive pings.
+* Members should have the **CollaborAITE (.) net** on their mobile devices with notifications set up; all real-time & important information is communicated in the appropriate CollaborAITE team channels.
+* Members shall check CollaborAITE team channels at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
+* Ping members as necessary and use "@everyone" for important or urgent matters in the appropriate CollaborAITE team channels. Avoid unnecessary or excessive pings. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
 * Members are expected to acknowledge "@everyone" pings and announcements by the PM, Co-PM or Lead with a ":thumbs up:" reaction to confirm the message has been seen and read. 
-* When members are not directly named / pinged in the group chat for posted questions, anyone is free to respond. Those who know the answer should respond firstly. Questions directed at a specific member or their area of expertise / responsibility should be the one to address it. 
+* When members are not directly named / pinged in the group chat for posted questions, anyone is free to respond. Those who know the answer should respond first. Questions directed at a specific member or their area of expertise / responsibility should be the one to address it. 
 * Members should have the GitHub app installed on their mobile devices with notifications set up for receiving/being pinged on tickets (e.g., to QC, to let someone know QC is complete). 
 
 ## Meeting Policies
 ### Meeting Documentation:
 * All documentation (Meeting Notes, Agendas, Updates, Scrum Participation Reporting, etc.) is archived in "Meeting Notes & Agendas Archive" on Google Docs _[redacted link]_ within 24 hours and on the [Meeting Notes & Updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates) Wiki page within 48 hours.
-* Meeting Agendas will usually be posted the day prior to a meeting, but no less than 2 hours prior in the Discord group chat. 
+* Meeting Agendas will usually be posted the day prior to a meeting, but no less than 2 hours prior in the CollaborAITE "teamb-meeting-notes-or-updates" channel. 
 * Members shall review the Meeting Agenda prior to meetings and any other posts thereafter.
 * After submissions for assignments, deliverables will be archived on GitHub with PII & relative information removed in accordance to [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#github-documentation-guideline).
 
@@ -25,8 +25,8 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 
 ### Attendance | Schedule Changes:
 * Attendance is recorded during synchronous meeting and logged in the Meeting Notes (see [links](https://github.com/COS420-F25/F26-TeamB/wiki/Policies/_edit#meeting-documentation) above).
-* Members are expected to attend regularly scheduled meetings, unless due to changes outside their control which should be communicated with the team in the Discord **group chat** immediately. 
-* Absent members are expected to check Discord group chat and DMs by end of day post hold-ups. It is expected they review and address anything missed.  
+* Members are expected to attend regularly scheduled meetings, unless due to changes outside their control which should be communicated with the team in the CollaborAITE "teamb-availability" channel immediately. 
+* Absent members are expected to check CollaborAITE team channels and DMs by end of day post hold-ups. It is expected they review and address anything missed.  
 
 ## Task Management Policy
 * Tasks will be assigned during Sprint Planning meetings. Members shall manage ownership of their tasks by updating their progress, and closing them out when complete after QC feedback and task revisions are satisfactory (see [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#quality-control-qc-policy) below).
