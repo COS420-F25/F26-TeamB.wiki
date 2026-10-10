@@ -307,6 +307,14 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 ***
 
+## Pre-Meeting Announcement 10/2/26:
+* Well done everyone on D0!
+* We **are** meeting tomorrow. It’ll be our first true retrospective meeting.
+* Sunday will be our new sprint planning day. 
+* Agenda is ready to be viewed [Wiki](<https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-true-retroactive-meeting-agenda-10426)). 
+* You __**must**__ **read the [Basic task management & QC doc]** **__BEFORE__** the meeting, if you haven't already!
+* Download the GH app for your phone.
+
 # [(true) Retrospective] Meeting Notes 10/2/26
 **Meeting time:** approx. 31mins.<br>
 **Attendance:** All members attended.<br>
@@ -332,6 +340,16 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 ## Post-Meeting Announcement 10/2/26
 * Meeting Notes posted [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates#true-retrospective-meeting-notes-10226)).
 * No scrum update tomorrow!
+
+## Pre-Meeting Announcement 10/4/26:
+* See the agenda on the [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-true-sprint-planning-meeting-agenda-10426). 
+**Things of note:**
+* This will be our first (true) Sprint Planning meeting. 
+* With the latest cut off being T-96hrs. for work to be done by for QC, that would be 10/10 for D1.
+* Some policy changes and reminders.
+* Review the rough draft of the [QC Policy] - not broken up yet into policy vs. guidelines/procedures. If you take a look at it before the meeting, go ahead and leave some feedback if you have any. Though, keep in mind this is based off the [Basic task management & QC doc] & what we've already gone over last meeting.
+* Review [D1 Instructions & Rubric] - please read before the meeting, if you haven't already.
+* Go over tasks: create, assign, & assign QC as a team.
 
 ***
 
@@ -372,6 +390,18 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Polish up QC Policy and post in official locations, including other policy changes. 
 * Jump on the most necessary tasks to ensure they are done in time (e.g., FRs/NFRs).
 
+## Post-Meeting Update 10/4/26
+* We'll be posting our Scrum status updates to the "teamb-scrum-updates" channel on CollaborAITE going forward starting Tuesday. 
+* Meeting notes and revised QC policy will be released later in a day or two.
+* We'll be going over some items related to the software tasks and sprint exporting, so we will be holding off on those until Tuesday, but the other items can move forward with. 
+* Please see some of the tasks already assigned out via issues on GH. There are still some that need to be assigned which will occur later tonight or tomorrow. 
+* **Biggest things are getting those FRs & NFRs done by Tuesday so the Designer can begin on the UI!**
+
+## Update Announcement 10/5/26:
+* User Stories & Project Description revision tasks complete and assigned out to the appropriate individuals (and sent to your dms on Discord). **User Stories need to be addressed and communicated to the professor asap!** (See on Brightspace (under Assignment Feedback) & on the overall [TeamB Rubric-Lvl Grading Feedback form]. **These need to be completed before we continue on with the requirements.**
+* The Clarification doc link posted in the Design channel touches on the items we were confused about from Friday's meeting. 
+* We are free to post about CollaborAITE publicly, rather than using a pseudonym (e.g., "Internal Communication Platform") in our documentation.
+
 ***
 
 # Scrum Status Update Reporting 10/6/26
@@ -379,12 +409,22 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 ***
 
+## Announcement 10/07/26:
+* Some software stuff will be gone over during class on Thursday, however, do not wait to begin. 
+* Next importance is getting those UI mock-ups done so we can have a decent visual look over.
+* Keep the deadline of Oct 10th in mind for the rest of the stuff currently! If we can get all the QC done by end of day for submission on the 11th (the day we're doing the Sprint Review), then we can get done before the fall break on the 12th & 13th!
+* With the PM being unavailable for a bit, reach out to Co-PM, then CO-Dev Lead as second in charge while Dev Lead is predisposed.
+* Keep conversations on CollaborAITE as best as possible as we transition over.
+* Good work everyone so far!
+
+## User Stories Feedback Announcement 10/8/26:
+* User Stories have been reviewed and well received by the professor. Points added and we're officially complete on those.
+
 # [Sprint Task Management] Meeting Notes 10/9/26
 **Meeting time:** approx. 51mins.<br>
 **Attendance:** All members attended except the Dev Lead.<br>
 * The Dev Lead was AWOL.
 * The PM was a min. late.<br>
-
 **Meeting Topic:** **Deadline Readiness Review**<br>
 **Meeting Objectives:**<br>
 * Sprint Planning meeting date for D2 & going forward
@@ -411,5 +451,16 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Reach out to the Dev Lead &/or re-delegate items/QC as needed.
 * Post screenshots in the [Build D1 Screenshots thread] for deliverable proof that the app runs on each member’s PCs.
 * Review the [Sprint Review doc] prior to the Sprint Review meeting.
+
+## Post Meeting Announcement 10/9/26:
+* The meeting's video & transcript uploaded. Meeting notes will be posted soon in the #[teamb-meeting-notes] channel.
+* QC due date (for items to be ready for QC-ing) is tomorrow (Saturday, 10th) by end-of-day.
+* We **are** having the Sunday meeting which we will go over the Sprint Review doc (an item in the D1 deliverable). The Sprint Review doc is its own agenda that you can add to (in the doc itself), but we will have a few more items to go over for that meeting outside of the Sprint Review doc (will post soon).
+* The Sprint Review doc will be the last item to complete prior to D1's submission. If you are missing the meeting -- **those who've given notice** -- will be given a few hours time allotment to add anything to, if applicable, before submission.
+* D2's Sprint Planning meeting will be Friday (16th). No Scrum status update on Tues. (13th), but there is Scrum status update posts are still **required** tomorrow (Saturday, 10th).
+* Check out the #[teamb-links-and-info](https://collaboraite.net/group/153c3ced-11cd-4edc-807b-de11e5cb0a80/channel/433be4b8-7345-459f-895e-1b6567d39211) for important links, such as meeting times & links, team repo, assignment links, etc.
+* To ensure those you DM get notice of your message, ping them in your DM channel.
+* Let the team know of any time you are going to missing a meeting, class, or have something coming up that you are going to be unavailable for a time in the #[teamb-availability] channel. (Of course please do not make a habit about missing meetings.)
+* Added a [Submission Link doc] (in CollaborAITE) to grab for the devliberable(s) submission.
 
 ***
