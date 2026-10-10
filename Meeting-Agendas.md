@@ -251,9 +251,9 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Review and over the [Sprint Review doc] and fill in as a team.
 * Add to this agenda (on the doc itself) if you have anything more you’d like to discuss prior to the upcoming meeting.
 * Will be reviewing both D1 & D0 revisions.
-### Deliverable(s):
-Last day for QC-ing, including final lead deliverable review prep for submission.
-Export Sprint & Product Backlogs, and GitHub Documentation Archivals.
-Submit assignment?
+### 
+* Last day for QC-ing, including final lead deliverable review prep for submission.
+* Export Sprint & Product Backlogs, and GitHub Documentation Archivals.
+* Submit assignment?
 
 ***
