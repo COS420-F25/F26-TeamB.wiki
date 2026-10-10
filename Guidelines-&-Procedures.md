@@ -44,7 +44,7 @@ _The following are guidelines / procedures on how to use the task management boa
 3. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “Done”).
 #### Task Deletion:
 **For tasks / issues that will not be addressed or were made in mistake, do **not** delete them! Instead, do the following:**
-1. Mark with the appropriate label (e.g., “duplicate”, “not valid”, “wontfix”). 
-2. Leave a comment on the task / issue for the reason for closure.
+1. Mark with the appropriate label (e.g., “duplicate”, “not valid”, “wontfix”).
+2. Leave a comment on the task / issue for the reason for closure. _(Note: If duplicate, add the link to the ticket that was duplicated, as such "Closing as duplicate of #XX...". (See [example](https://github.com/COS420-F25/F26-TeamB/issues/136#issuecomment-6093099509).))_
 3. Close the "issue".
 4. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “Done”).
