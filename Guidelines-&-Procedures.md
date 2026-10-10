@@ -15,8 +15,7 @@ _**XX/XX/2026 Scrum Status Update**_<br>
 ## GitHub Documentation Guideline
 Remove ___**ALL**___ PII before uploading assignment docs to the team's Repo "Documentation" ([example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)): 
 * Personal names (see [ReadMe](https://github.com/COS420-F25/F26-TeamB#) to use if names are needed) 
-* Internal links such as Google docs, etc. 
-* Any reference to the _internal communication platform_ _[redacted]_.
+* Internal links such as Google docs, CollaborAITE, etc. 
 
 ## Task Management Procedures
 _The following are procedures on how to use the task management board, manage tasks, etc._
