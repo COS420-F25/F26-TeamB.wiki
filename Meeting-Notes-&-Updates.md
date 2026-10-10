@@ -214,6 +214,8 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Co-PM - [Submit the Problem Statement Feedback Form](https://github.com/COS420-F25/F26-TeamB/issues/5) (once received)
 * Co-lead Dev & Dev - [Review the Design Proposal & provide feedback from a dev s](https://github.com/COS420-F25/F26-TeamB/issues/45)
 
+***
+
 # Scrum Status Update Reporting 9/29/26
 **Participation:** All members submitted their reports.<br>
 
@@ -283,10 +285,14 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Since we are still **waiting on the Feedback form** for the Problem Statements, the part related to this have been made into their own individual tasks assigned to their respective members for when we get that from the professor.
 * Make sure to be updating both the status on the project board AND commenting on your tickets for any status updates (even outside of scrum days). See the image _[link redacted]_ for a more cohesive flow of tasks.
 
+***
+
 # Scrum Status Update Reporting 9/29/26
-**Participation:** All members but one [the dev] submitted their reports.<br>
+**Participation:** All members but one the [Dev] submitted their reports.<br>
 **Amendment:**
 * The dev submitted their report the next day [9/30/26].<br>
+
+***
 
 ## Post-Deliverable Submission Update 10/1/26
 * Well done everyone!
@@ -365,3 +371,44 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Finish tasking out unassigned/needed tasks. 
 * Polish up QC Policy and post in official locations, including other policy changes. 
 * Jump on the most necessary tasks to ensure they are done in time (e.g., FRs/NFRs).
+
+***
+
+# Scrum Status Update Reporting 10/6/26
+**Participation:** All members but one the [Dev Lead] submitted their reports.
+
+***
+
+# [Sprint Task Management] Meeting Notes 10/9/26
+**Meeting time:** approx. 51mins.<br>
+**Attendance:** All members attended except the Dev Lead.<br>
+* The Dev Lead was AWOL.
+* The PM was a min. late.
+**Meeting Topic:** **Deadline Readiness Review**<br>
+**Meeting Objectives:**<br>
+* Sprint Planning meeting date for D2 & going forward
+* Sprint Review date & agenda
+* Deadlines
+* Minor policies update
+* Review over build env. as a team
+## Events:
+* The professor gave a surprise visit to check-in with the team and touch on time frames and answer any questions.
+* Brought up a policy change on anything regarding “Discord” on the Wiki will be replaced with “CollaborAITE”.
+* Caught team up with ensuring the app operated on each member’s PCs and submitted screenshots to the [Build D1 Screenshots thread] in the “teamB-coding” channel (link to the thread is used as part of submission for screenshots proof).
+* Got the [Dev]’s permissions on GH fixed.
+## Discussions:
+### Discussed which of our current meeting days would work for the D2 Sprint Planning meeting. 
+* Decided on Friday (16th) for D2 Sprint Planning meeting & using this as a test for deciding swapping Sprint Planning meetings to Friday(s). 
+### Evaluated what to do with those missing the upcoming Sprint Review.
+* Review and add to any points after the meeting prior to submission. 
+### Reviewed deadlines: 
+* Get things done as soon as possible, less the Sprint Review. 
+* No Scrum post on Tuesday (13th), but the Scrum status update posts are still required for Saturday (10th). 
+* Decided on an action plan for tasks if we do not hear back from the missing individual.
+## Next Steps:
+* Finish remaining items for deliverable(s) (D0 revs. & D1).
+* Reach out to the Dev Lead &/or re-delegate items/QC as needed.
+* Post screenshots in the [Build D1 Screenshots thread] for deliverable proof that the app runs on each member’s PCs.
+* Review the [Sprint Review doc] prior to the Sprint Review meeting.
+
+***
