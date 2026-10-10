@@ -383,7 +383,8 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 **Meeting time:** approx. 51mins.<br>
 **Attendance:** All members attended except the Dev Lead.<br>
 * The Dev Lead was AWOL.
-* The PM was a min. late.
+* The PM was a min. late.<br>
+
 **Meeting Topic:** **Deadline Readiness Review**<br>
 **Meeting Objectives:**<br>
 * Sprint Planning meeting date for D2 & going forward
