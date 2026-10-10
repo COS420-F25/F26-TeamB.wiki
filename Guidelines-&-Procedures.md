@@ -66,5 +66,5 @@ The task owner will do **both** of the following when requesting a QC review:
 2. **And** a message in the Discord group chat.
 ### Completing a QC Task:
 The QC team member performing a QC on a task will do **both** of the following when finished with their QC:
-1. Ping the task owner on their task in a comment _(i.e. “@X, feedback given”)_ (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-5978270065)).
+1. Ping the task owner on their task in a comment _(i.e. “@X, feedback given”)_ (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-5983716356)).
 2. **And** a message in the CollaborAITE "teamB-general" channel pinging the task owner _(i.e. “@X, QC complete”)_.
