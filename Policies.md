@@ -29,9 +29,9 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 * Absent members are expected to check Discord group chat and DMs by end of day post hold-ups. It is expected they review and address anything missed.  
 
 ## Task Management Policy
-* Tasks will be assigned during Sprint Planning meetings. Members shall manage ownership of their tasks by updating their progress, and closing them out when complete after QC feedback and task revisions are satisfactory (see [Quality Control (QC) Policy]() below).
+* Tasks will be assigned during Sprint Planning meetings. Members shall manage ownership of their tasks by updating their progress, and closing them out when complete after QC feedback and task revisions are satisfactory (see [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#quality-control-qc-policy) below).
 * As progress is made on a task, add a simple comment stating what work was done each day (see[ Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership)).
-See [Quality Control (QC) Policy]() (below) for QC needs.
+See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#quality-control-qc-policy) (below) for QC needs.
 * When available, members should proactively take open tasks or check with the team rather than wait for a task to be assigned.
 * Members should bring **any** task hold-ups (i.e. issue, obstacle, frustration, confusion) to the team or an appropriate team member to help address it by end of day of hold-up.
 * If tasks feel too large or the workload feels uneven, members should raise concern immediately.
@@ -39,21 +39,13 @@ See [Quality Control (QC) Policy]() (below) for QC needs.
 ### Quality Control (QC) Policy:
 * Tasks that need QC will be assigned to a minimum of one QC team member upon task creation (see step #14 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues) to see which team member is assigned). _(Secondary QC team members will typically be a lead.)_
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
-* QC team members will review the task owners work against the task’s description for the rubric information (i.e. checklist), leaving feedback via one of the following:
-1. Comments on the Google doc.
-2. Or on the PR in a comment (for commits and merges).
-* When a task is ready to be QC reviewed, the task owner will do all of the following:
-1. Comment on their task with the **describing the work completed** (e.g., 1-2 sentences, bullet points) with a **commit #** [_link, if possible_] and/or **the document name** [_no internal link_] that “**resolved the issue**”. _(This is so the QC team member knows where to find the work.)_
-2. Move their task to the “Quality Checking” column on the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23).
-3. Change the task’s milestone from “DX QC” to “DX” (see step #8 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues)).
-4. _See the next step._
-* Task owners will inform their assigned QC team member via _**both**_ of the following when ready for QC:
-1. A ping on their task needing the QC, either with the progress update comment (see step above) or in a separate comment (_i.e. “@X, task ready for QC"_) (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-5978270065)).
-2. **And** a message in the Discord group chat.
-* When the QC is done, the QC team member will communicate with the task owner in the exact manner as in the step above with a comment such as, _“@X, feedback given”_.
-* The two steps above will repeat until satisfaction is reached between the task owner and their QC team member before the task can be closed out.
+* QC team members will review the task owners work against the task’s description for the rubric information (i.e. checklist), leaving feedback (see [QC Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#leaving-feedback)).
+* When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
+* Task owners will then inform their assigned QC team member via the ["Requesting a QC Review"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
+* When the QC is done, the QC team member will communicate with the task owner following the via the ["Completing a QC Task"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#completing-a-qc-task) procedure.
+* The "Requesting a QC Review" & the "Completing a QC Task" procedures (former two steps above) will repeat until satisfaction is reached between the task owner and their QC team member before the task can be closed out.
 * When all feedback has been corrected by the QC team member (if minor fixes) and all revisions finalized, the task can be closed (see [Closing Tasks / Issues](https://docs.google.com/document/d/1J_JPpquzq5f-yWmhva7fVLJEXPR-YujiMLy8O7DaJN4/edit?tab=t.bo7avjn3pig3#heading=h.m3wam04pk1x2)).
-* All software QC’s will be conducted by dev leads (see [Development Policy]() below).
+* All software QC’s will be conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
 * At T-48hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
 * Outstanding tasks past QC after T–96 hours deadline are flagged during Sprint Review.
 
