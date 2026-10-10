@@ -11,13 +11,15 @@ _**XX/XX/2026 Scrum Status Update**_<br>
 * _**Currently:** Reviewing notes & [_issue with_] task that's being held up._
 * _**Obstacles:** Need to figure out where to start on [_blank_] issue. Going to look over past entries to compare._
 * _**What's Next:** Discuss next steps on [_blank_] task in impromptu meeting and revise the last part of [_blank_] deliverable._
+
 ## GitHub Documentation Guideline
 Remove ___**ALL**___ PII before uploading assignment docs to the team's Repo "Documentation" ([example](https://github.com/COS420-F25/TeamD/tree/main/Documentation)): 
 * Personal names (see [ReadMe](https://github.com/COS420-F25/F26-TeamB#) to use if names are needed) 
 * Internal links such as Google docs, etc. 
 * Any reference to the _internal communication platform_ _[redacted]_.
-## Task Management Guidelines
-_The following are guidelines / procedures on how to use the task management board, manage tasks, etc._
+
+## Task Management Procedures
+_The following are procedures on how to use the task management board, manage tasks, etc._
 ### Creating Tasks / Issues:
 1. Go to "[Issues](https://github.com/COS420-F25/F26-TeamB/issues)".
 2. Add a simple descriptive title (i.e. "Problem Statement 1: Revise...", "'User Story' doc: Add 1 User Story") (see other "[issues](https://github.com/COS420-F25/F26-TeamB/issues)" for examples).
@@ -49,8 +51,8 @@ _The following are guidelines / procedures on how to use the task management boa
 3. Close the "issue".
 4. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “Done”).
 
-## QC Policy Guidelines
-_The following are guidelines / procedures on QC task execution._
+## QC Policy Procedures
+_The following are procedures on QC task execution._
 ### Leaving Feedback:
 QC team members will leave feedback via one of the following:
 1. Comments on the Google doc.
