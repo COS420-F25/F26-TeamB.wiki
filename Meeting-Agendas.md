@@ -242,3 +242,18 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * No scrum Saturday (17th) if everything is complete Sunday (goal for D1 submission).
 
 ***
+
+# Upcoming [Sprint Review] Meeting Agenda 10/11/26
+### Reminders: 
+* Leave a :thumbs-up: or similar reaction to an announcement or pinged on something important so the team knows it’s been acknowledged.
+* Remove the “hold” task when beginning work on a task.
+### Sprint Review doc/meeting:
+* Review and over the [Sprint Review doc] and fill in as a team.
+* Add to this agenda (on the doc itself) if you have anything more you’d like to discuss prior to the upcoming meeting.
+* Will be reviewing both D1 & D0 revisions.
+### Deliverable(s):
+Last day for QC-ing, including final lead deliverable review prep for submission.
+Export Sprint & Product Backlogs, and GitHub Documentation Archivals.
+Submit assignment?
+
+***
