@@ -1,6 +1,6 @@
 # Welcome to the Team BlackBox's wiki!
-On this Wiki page, you'll find Team BlackBox's project documentation, including notes, policies, scheduling, etc. (see Page Navigation (left)).
-Below is the team's scheduling and meeting information. This page will be updated as schedules or other information changes.
+_On this Wiki page, you'll find Team BlackBox's project documentation, including notes, policies, scheduling, etc. (see Page Navigation (left))._
+_Below is the team's scheduling and meeting information. This page will be updated as schedules or other information changes._
 ## Team Schedule:
 | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
 |--------|--------|---------|-----------|----------|--------|----------|
