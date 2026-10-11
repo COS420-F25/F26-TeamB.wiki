@@ -4,7 +4,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 ## Communication Policy
 * See the "Team Schedule" for scheduling times, deadlines, and meeting information ([Home Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki#team-schedule).
 * All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for submission guidelines. 
-* Members should have the **CollaborAITE (.) net** on their mobile devices with notifications set up; all real-time & important information is communicated in the appropriate CollaborAITE team channels.
+* Members should have a **CollaborAITE (.) net** shortcut on their mobile devices with notifications set up; all real-time & important information is communicated in the appropriate CollaborAITE team channels.
 * Members shall check CollaborAITE team channels at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
 * Ping members as necessary and use "@everyone" for important or urgent matters in the appropriate CollaborAITE team channels. Avoid unnecessary or excessive pings. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
 * Members are expected to acknowledge "@everyone" pings and announcements by the PM, Co-PM or Lead with a ":thumbs up:" reaction to confirm the message has been seen and read. 
@@ -37,17 +37,17 @@ See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/P
 * If tasks feel too large or the workload feels uneven, members should raise concern immediately.
 
 ### Quality Control (QC) Policy:
-* Tasks that need QC will be assigned to a minimum of one QC team member upon task creation (see step #14 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues) to see which team member is assigned). _(Secondary QC team members will typically be a lead.)_
+* Tasks that need QC will be assigned to a minimum of one QC team member upon task creation, whereas merges and pull requests require a **minimum of two** (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below). Secondary QC team members will typically be a lead. _Note: To see which team member is assigned to QC a task, look at step #14 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues) or the [Quality checking tab](https://github.com/orgs/COS420-F25/projects/23/views/6) on the [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23))._
+* All software QC’s will be conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
+* At T-48hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
+* Any outstanding tasks past QC after T–96 hours deadline are flagged during Sprint Review.
 * QC team members will review the task owners work against the task’s description for the rubric information (i.e. checklist), leaving feedback (see [QC Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#leaving-feedback)).
 * When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * Task owners will then inform their assigned QC team member via the ["Requesting a QC Review"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * When the QC is done, the QC team member will communicate with the task owner following the via the ["Completing a QC Task"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#completing-a-qc-task) procedure.
 * The "Requesting a QC Review" & the "Completing a QC Task" procedures (former two steps above) will repeat until satisfaction is reached between the task owner and their QC team member before the task can be closed out (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-6096151769)).
 * When all feedback has been corrected by the QC team member (if minor fixes) and all revisions finalized, the task can be closed (see [Closing Tasks / Issues](https://docs.google.com/document/d/1J_JPpquzq5f-yWmhva7fVLJEXPR-YujiMLy8O7DaJN4/edit?tab=t.bo7avjn3pig3#heading=h.m3wam04pk1x2)).
-* All software QC’s will be conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
-* At T-48hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
-* Outstanding tasks past QC after T–96 hours deadline are flagged during Sprint Review.
 
 ## Development Policy
 * All merges and pull requests must be reviewed by at least **two** developers before being completed (Copilot or any other AI does **not** count). Developer rank does not change the number of reviews required.
