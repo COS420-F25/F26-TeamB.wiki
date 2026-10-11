@@ -42,11 +42,11 @@ See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/P
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
 * At T-48hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
 * Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during Sprint Review.
-* QC team members will review the task owners work against the task’s description for the rubric information (i.e. checklist), leaving feedback (see [QC Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#leaving-feedback)).
 * When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * Task owners will then inform their assigned QC team member via the ["Requesting a QC Review"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
+* QC team members will review the task owners work against the task’s description for the rubric information (i.e. checklist), leaving feedback in accordance with the ["Leaving QC Feedback"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#leaving-qc-feedback).
 * When the QC is done, the QC team member will communicate with the task owner following the via the ["Completing a QC Task"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#completing-a-qc-task) procedure.
-* The "Requesting a QC Review" & the "Completing a QC Task" procedures (former two steps above) will repeat until satisfaction is reached between the task owner and their QC team member before the task can be closed out (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-6096151769)).
+* "Requesting a QC Review" & "Completing a QC Task" procedures above will repeat until satisfaction is reached between the task owner and their QC team member before the task can be closed out (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-6096151769)).
 * When all feedback has been corrected by the QC team member (if minor fixes) and all revisions finalized, the task can be closed (see [Closing Tasks / Issues](https://docs.google.com/document/d/1J_JPpquzq5f-yWmhva7fVLJEXPR-YujiMLy8O7DaJN4/edit?tab=t.bo7avjn3pig3#heading=h.m3wam04pk1x2)).
 
 ## Development Policy
