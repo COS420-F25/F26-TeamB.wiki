@@ -466,10 +466,12 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 ***
 
 # Scrum Status Update Reporting 10/10/26
-Participation: All members but the following submitted their reports:
+**Participation:** All members but the following submitted their reports:
 * Dev
 * Co-PM
 * Co-Dev Lead
+**Amendment:**
+* Stephen M. submitted their approved report the next day [10/11/26].
 
 ***
 
