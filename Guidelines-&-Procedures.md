@@ -55,7 +55,7 @@ _The following are procedures on QC task execution._
 ### Leaving Feedback:
 QC team members will leave feedback via one of the following:
 1. Comments on the Google doc.
-2. On the PR in a comment (for commits & merges).
+2. On the pull request (PR) in a comment (for commits & merges).
 ### Prepping for a QC Request:
 The task owner will do **ALL** of the following to ready their task for a QC request:
 1. Comment on their task with the **describing the work completed** (e.g., 1-2 sentences, bullet points) with a **commit #** [_link, if possible_] and/or **the document name** [_no internal link_] that “**resolved the issue**”. _(This is so the QC team member knows where to find the work.)_
