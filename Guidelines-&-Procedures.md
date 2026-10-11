@@ -52,19 +52,23 @@ _The following are procedures on how to use the task management board, manage ta
 
 ## QC Policy Procedures
 _The following are procedures on QC task execution._
-### Leaving Feedback:
-QC team members will leave feedback via one of the following:
-1. Comments on the Google doc.
-2. On the pull request (PR) in a comment (for commits & merges).
+
 ### Prepping for a QC Request:
 The task owner will do **ALL** of the following to ready their task for a QC request:
 1. Comment on their task with the **describing the work completed** (e.g., 1-2 sentences, bullet points) with a **commit #** [_link, if possible_] and/or **the document name** [_no internal link_] that “**resolved the issue**”. _(This is so the QC team member knows where to find the work.)_
 2. Move their task to the “Quality Checking” column on the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23).
 3. Change the task’s milestone from “DX QC” to “DX” (see step #8 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues)).
+
 ### Requesting a QC Review:
 The task owner will do **both** of the following when requesting a QC review:
 1. A ping on their task needing the QC, either with the progress update comment (see step above) or in a separate comment (_i.e. “@X, task ready for QC"_) (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-5978270065)).
 2. **And** a message in the CollaborAITE "teamB-general" channel pinging the task owner _(i.e. “@X, XX task ready for QC”)_.
+
+### Leaving QC Feedback:
+QC team members will leave feedback via one of the following:
+1. Comments on the Google doc.
+2. On the pull request (PR) in a comment (for commits & merges).
+
 ### Completing a QC Task:
 The QC team member performing a QC on a task will do **both** of the following when finished with their QC:
 1. Ping the task owner on their task in a comment _(i.e. “@X, feedback given”)_ (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-5983716356)).
