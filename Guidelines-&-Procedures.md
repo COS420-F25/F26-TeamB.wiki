@@ -1,7 +1,7 @@
 # Guidelines & Procedures
 _Here are Team BlackBox's guidelines and procedures. Information will be updated as necessary._
 ## Scrum Status Updates Guideline
-Submit the following on Scrum status updates to the "teamb-scrum-updates" channel on CollaborAITE:
+Submit the following on Scrum status updates to the #teamb-scrum-updates channel on CollaborAITE:
 * 1-2 sentences about where you are at with what you're working on.
 * Any current obstacles and what's being done to tackle them. 
 * What you plan to work on next.
@@ -62,14 +62,15 @@ The task owner will do **ALL** of the following to ready their task for a QC req
 ### Requesting a QC Review:
 The task owner will do **both** of the following when requesting a QC review:
 1. A ping on their task needing the QC, either with the progress update comment (see step above) or in a separate comment (_i.e. “@X, task ready for QC"_) (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-5978270065)).
-2. **And** a message in the CollaborAITE "teamB-general" channel pinging the task owner _(i.e. “@X, XX task ready for QC”)_.
+2. **And** a message in the CollaborAITE #teamB-general channel pinging the task owner _(i.e. “@X, XX task ready for QC”)_.
 
 ### Leaving QC Feedback:
 QC team members will leave feedback via one of the following:
 1. Comments on the Google doc.
 2. On the pull request (PR) in a comment (for commits & merges).
+<img width="993" height="301" alt="Displays Google doc comment and GitHub pull request comment examples." src="https://github.com/user-attachments/assets/6b72e199-e721-4392-8224-315a5ee77be9"/>
 
 ### Completing a QC Task:
 The QC team member performing a QC on a task will do **both** of the following when finished with their QC:
 1. Ping the task owner on their task in a comment _(i.e. “@X, feedback given”)_ (see [example](https://github.com/COS420-F25/F26-TeamB/issues/29#issuecomment-5983716356)).
-2. **And** a message in the CollaborAITE "teamB-general" channel pinging the task owner _(i.e. “@X, QC complete”)_.
+2. **And** a message in the CollaborAITE #teamB-general channel pinging the task owner _(i.e. “@X, QC complete”)_.
