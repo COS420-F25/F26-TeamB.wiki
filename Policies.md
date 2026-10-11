@@ -41,7 +41,7 @@ See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/P
 * All software QC’s will be conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
 * At T-48hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
-* Any outstanding tasks past QC after T–96 hours deadline are flagged during Sprint Review.
+* Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during Sprint Review.
 * QC team members will review the task owners work against the task’s description for the rubric information (i.e. checklist), leaving feedback (see [QC Guidelines](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#leaving-feedback)).
 * When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * Task owners will then inform their assigned QC team member via the ["Requesting a QC Review"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
