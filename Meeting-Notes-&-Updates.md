@@ -473,7 +473,7 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Co-PM
 * Co-Dev Lead
 **Amendment:**
-* Stephen M. submitted their approved report the next day [10/11/26].
+* The Co-Lead submitted their approved report the next day [10/11/26].
 
 ***
 
@@ -499,7 +499,7 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Added an “Outstanding Deliverable Items:” to the Sprint Review under “Implementation Review” which included: “Missing Remaining Build Environment Proof (Screenshot(s))”.
 ## Next Steps:
 * After the meeting, the PM and Designer ensure access to the Figma board.
-* The Dev Lead to get their remaining screenshot for the build environment to the [Build D1 Screenshots thread](https://collaboraite.net/group/153c3ced-11cd-4edc-807b-de11e5cb0a80/channel/23378340-d6b7-4800-ad3e-edaff20064ec/thread/fe51125f-5958-4910-a8eb-1418d63e6684) & QC Ryan can sign off their task.
+* The Dev Lead to get their remaining screenshot for the build environment to the [Build D1 Screenshots thread](https://collaboraite.net/group/153c3ced-11cd-4edc-807b-de11e5cb0a80/channel/23378340-d6b7-4800-ad3e-edaff20064ec/thread/fe51125f-5958-4910-a8eb-1418d63e6684) & QC the Dev can sign off their task.
 * The Designer to close out their tasks & receive QC to finish their UI task.
 * The Dev to close out their task when complete.
 * The PMs & Dev Lead to complete the final review once everything is submitted.
