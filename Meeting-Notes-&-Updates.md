@@ -475,3 +475,30 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 ***
 
+# [Sprint Retrospective] Meeting Notes 10/11/26
+**Meeting time:** approx. 64mins. (4mins. overtime)<br>
+**Attendance:** All members but the Dev, who was AWOL, attended.
+* The PM was a min. late.
+* The Dev Lead was a couple min. late.
+* The Dev sent notice after the meeting.<br>
+**Meeting Topic:** **Sprint Review**<br>
+**Meeting Objectives:**<br>
+* Sprint Review completion
+* Policy(s) reminders
+* Remaining tasks for submission
+## Events:
+* The team was reminded of acknowledging important posts such as announcements, individual notice pings (i.e. a team member needing attention from another member), and other similar “@/everyone” pings, with a : thumbs-up : or similar reaction.
+* Reviewed and filled out the Sprint Review doc as a team based on prior examples for D0 revs. & D1. The PM filled in the sections while sharing their screen.
+* Review remaining tasks to get done in order to submit tasks for goal submission of by end of day.
+## Discussions:
+* Discussed points to add to the Sprint Review, including changes to conduct going forward (see the “What will we commit to improve in the next Sprint?” table).
+* Added an “Outstanding Deliverable Items:” to the Sprint Review under “Implementation Review” which included: “Missing Remaining Build Environment Proof (Screenshot(s))”.
+## Next Steps:
+* After the meeting, the PM and Designer ensure access to the Figma board.
+* The Dev Lead to get their remaining screenshot for the build environment to the [Build D1 Screenshots thread](https://collaboraite.net/group/153c3ced-11cd-4edc-807b-de11e5cb0a80/channel/23378340-d6b7-4800-ad3e-edaff20064ec/thread/fe51125f-5958-4910-a8eb-1418d63e6684) & QC Ryan can sign off their task.
+* The Designer to close out their tasks & receive QC to finish their UI task.
+* The Dev to close out their task when complete.
+* The PMs & Dev Lead to complete the final review once everything is submitted.
+* The Dev was able to meet post meeting to go over everything.
+
+***
