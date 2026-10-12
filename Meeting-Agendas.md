@@ -244,16 +244,35 @@ Ask about changing Sprint Planning day. See three options below:<br>
 ***
 
 # Upcoming [Sprint Review] Meeting Agenda 10/11/26
-### Reminders: 
+**Reminders: **<br>
 * Leave a :thumbs-up: or similar reaction to an announcement or pinged on something important so the team knows it’s been acknowledged.
 * Remove the “hold” task when beginning work on a task.
-### Sprint Review doc/meeting:
+**Sprint Review doc/meeting:**<br>
 * Review and over the [Sprint Review doc] and fill in as a team.
 * Add to this agenda (on the doc itself) if you have anything more you’d like to discuss prior to the upcoming meeting.
 * Will be reviewing both D1 & D0 revisions.
-### 
+**Deliverable(s):**<br>
 * Last day for QC-ing, including final lead deliverable review prep for submission.
 * Export Sprint & Product Backlogs, and GitHub Documentation Archivals.
 * Submit assignment?
+
+***
+
+# Upcoming [Sprint Planning] Meeting Agenda 10/11/26
+**Plans made for this sprint from the Sprint Review:**<br>
+* Have tasks broken up further for each task to be assigned with QC reviewers assigned at the Sprint Planning meeting (have less “tasks to create tasks” tickets).
+* Consider weights on task items to determine importance.
+* Go over how to “Resolve issues with scheduling conflicts and communication expectations”.
+**Other Items:**<br>
+* Go over the Sprint Review changes to be achieved during this sprint (from the table).
+* Return to the additional learning by the team [LLM research ticket](https://github.com/COS420-F25/F26-TeamB/issues/98) and the [WeFlect fork](https://github.com/COS420-F25/F26-TeamB/issues/110).
+**Policy changes:**<br>
+* QC Dev sub field
+* Scrum report amendments
+* Pinging channels - do we want a specific QC request/approval channel?
+**Reminders:**<br>
+* To be reading the comments left on tickets for information, direction, instructions, suggestions, etc.
+* Update your progress and comment on tasks to reflect progress made on tasks.
+* Double up on notifying team members via ping in a comment on GH tickets & ping on CollaborAITE in an appropriate team channel.
 
 ***
