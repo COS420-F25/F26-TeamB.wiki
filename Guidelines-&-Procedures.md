@@ -34,7 +34,9 @@ _The following are procedures on how to use the task management board, manage ta
 12. Set the "Start Date" and "End Date (ready for QC by)" "Projects" sub fields.
 13. For items to display in the Project Backlog (e.g., User Stories), set the "User Story" to "Yes" within the "Projects" sub field.
 14. Set the "QC" sub field under "Projects" to the appropriate team member assigned to QC the task.
+15. Set the "Dev QC" sub field under "Projects" to the appropriate team member assigned to QC the task, if applicable.
 ### Tasks / Issue Ownership:
+_Note: If tasks have the "hold" label on it, look to see what the hold is for and/or remove if task is ready to be worked._
 1. Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable.
 2. Comment with **any** progress, as appropriate.
 3. Move tasks / issues along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) to each appropriate column as progress is made (e.g., "Todo/Sprint Backlog", "In Progress", "QC", "Done"). 
