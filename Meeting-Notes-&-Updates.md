@@ -425,8 +425,10 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 **Attendance:** All members attended except the Dev Lead.<br>
 * The Dev Lead was AWOL.
 * The PM was a min. late.<br>
+
 **Meeting Topic:** **Deadline Readiness Review**<br>
 **Meeting Objectives:**<br>
+
 * Sprint Planning meeting date for D2 & going forward
 * Sprint Review date & agenda
 * Deadlines
@@ -481,8 +483,10 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * The PM was a min. late.
 * The Dev Lead was a couple min. late.
 * The Dev sent notice after the meeting.<br>
+
 **Meeting Topic:** **Sprint Review**<br>
 **Meeting Objectives:**<br>
+
 * Sprint Review completion
 * Policy(s) reminders
 * Remaining tasks for submission
@@ -502,3 +506,4 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * The Dev was able to meet post meeting to go over everything.
 
 ***
+
