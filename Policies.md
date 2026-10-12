@@ -4,10 +4,11 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 ## Communication Policy
 * See the "Team Schedule" for scheduling times, deadlines, and meeting information ([Home Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki#team-schedule).
 * All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for submission guidelines. 
+* Scrum status update reporting *may* be given a grace period of up to 24hrs. past the Scrum due date to post, for those who give notice ahead of time.
 * Members should have a **CollaborAITE (.) net** shortcut on their mobile devices with notifications set up; all real-time & important information is communicated in the appropriate CollaborAITE team channels.
 * Members shall check CollaborAITE team channels at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
-* Ping members as necessary and use "@everyone" for important or urgent matters in the appropriate CollaborAITE team channels. Avoid unnecessary or excessive pings. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
-* Members are expected to acknowledge "@everyone" pings and announcements by the PM, Co-PM or Lead with a ":thumbs up:" reaction to confirm the message has been seen and read. 
+* Ping members as necessary and use "@TeamB" for important or urgent matters in the appropriate CollaborAITE team channels. Avoid unnecessary or excessive pings. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
+* Members are expected to acknowledge "@TeamB" pings, such as announcements or other update by the leads and individual notice pings that request attention, with a ":thumbs up:" or similar reaction to confirm the message has been seen and read. 
 * When members are not directly named / pinged in the group chat for posted questions, anyone is free to respond. Those who know the answer should respond first. Questions directed at a specific member or their area of expertise / responsibility should be the one to address it. 
 * Members should have the GitHub app installed on their mobile devices with notifications set up for receiving/being pinged on tickets (e.g., to QC, to let someone know QC is complete). 
 
