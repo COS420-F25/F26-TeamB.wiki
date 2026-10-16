@@ -258,7 +258,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 ***
 
-# Upcoming [Sprint Planning] Meeting Agenda 10/15/26
+# Upcoming [Sprint Planning] Meeting Agenda 10/16/26
 **Schedule Updates &/or Proposed Changes:**<br>
 * Friday (16th) is the temporary/test run for having Sprint Planning on Fridays.
 * **Sunday (18th) will also be going over individually completed A2 as a team to plan the use case work.**
