@@ -244,7 +244,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 ***
 
 # Upcoming [Sprint Review] Meeting Agenda 10/11/26
-**Reminders: **<br>
+**Reminders:**<br>
 * Leave a :thumbs-up: or similar reaction to an announcement or pinged on something important so the team knows it’s been acknowledged.
 * Remove the “hold” task when beginning work on a task.
 **Sprint Review doc/meeting:**<br>
@@ -258,21 +258,70 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 ***
 
-# Upcoming [Sprint Planning] Meeting Agenda 10/11/26
+# Upcoming [Sprint Planning] Meeting Agenda 10/15/26
+**Schedule Updates &/or Proposed Changes:**<br>
+* Friday (16th) is the temporary/test run for having Sprint Planning on Fridays.
+* **Sunday (18th) will also be going over individually completed A2 as a team to plan the use case work.**
+* Typical QC deadline for D2: Thursday (22nd).
+* Sunday (25th) Sprint Retrospective & final submission.
+* Move Tuesday’s Scrum status updates back to Wednesdays (deadlines have changed back to Mondays).<br>
+* Proposed to condense Scrums for each two-week sprint first Sat Scrum -> first Sun meeting & 2nd Sat Scrum -> 2nd Fri meeting (only if we have the additional meeting(s)):
+1. Saturday’s Scrum status update(s) held during Sunday’s (18th) meeting.
+2. Move second Saturday’s (24th) Scrum status update(s) to Friday’s meeting (23rd).
+
 **Plans made for this sprint from the Sprint Review:**<br>
-* Have tasks broken up further for each task to be assigned with QC reviewers assigned at the Sprint Planning meeting (have less “tasks to create tasks” tickets).
-* Consider weights on task items to determine importance.
-* Go over how to “Resolve issues with scheduling conflicts and communication expectations”.
+* Have tasks broken up further for each task to be assigned with QC reviewers assigned at the Sprint Planning meeting (have fewer “tasks to create tasks” tickets), when possible -> Unable to fulfill this completely, but PM will manage "tasks to create tasks" tickets for ease.
+* It was agreed that we begin to leverage weights for tasks such as, Priority (i.e. Urgent, High, etc.), Story Points, etc. -> Determine these parameters.
+* Go over how to “Resolve issues with scheduling conflicts and communication expectations” (propose solutions or loosen up/remove policies).
+* Go over the Sprint Review changes to be achieved during this sprint (from the table). Tickets have been assigned to those who proposed changes.
 **Other Items:**<br>
 * Go over the Sprint Review changes to be achieved during this sprint (from the table).
 * Return to the additional learning by the team [LLM research ticket](https://github.com/COS420-F25/F26-TeamB/issues/98) and the [WeFlect fork](https://github.com/COS420-F25/F26-TeamB/issues/110).
 **Policy changes:**<br>
-* QC Dev sub field
+* QC tab on the Project Board changed from “Quality checking” to “QC”
+* Dev QC sub field - has a Dev QC tab on the Project Board
 * Scrum report amendments
 * Pinging channels - do we want a specific QC request/approval channel?
+* Quick ref channel (i.e. reference images)?
+* QC tasks + commenting on assignee’s task(s) or keep to the current method of keeping tasks & their OC consolidated to the QC ticket?
+* Any other policies the team wants removed/changed?
 **Reminders:**<br>
 * To be reading the comments left on tickets for information, direction, instructions, suggestions, etc.
 * Update your progress and comment on tasks to reflect progress made on tasks.
 * Double up on notifying team members via ping in a comment on GH tickets & ping on CollaborAITE in an appropriate team channel.
+### D2 Tasks:
+* D1 revs - awaiting feedback. Rev tasks will be created & assigned to the applicable team members as before.
+* Have Co-PM QC deliverable item tasks against rubric?
+* PM - handle Product backlog, Sprint backlogs, & Archivals for ease - prepare & hand out docs to members who need a commit history.
+* Dev Lead manages the Product backlog as seen fit, where applicable.<br>
+
+**SRS:**<br>
+* Also waiting for feedback to address revs.
+* PM - App Description transfer to the SRS doc? -> Co-PM QC?
+* Looks like we have enough FRs or do we need more?
+* Dev - Need 3 more NFRs -> Co-Dev Lead QC
+* Designer - choose different/more requirements to make hi-fi UI of (“Log in” is not applicable) -> Dev & PM QC
+
+**UCD & Descriptions:**<br>
+* Will go over during Sunday’s (18th) meeting - Dev Lead to help lead, if able.
+* Combine UC diagrams from A2 as a team -> Designer to complete final UCDs.
+* Combine UC descriptions from A2 as a team -> Dev Lead will assign those to the remaining UC description tasks.
+* Will need consistency between all UC descriptions, one person to do a final QC (after initial QCs)?
+
+**Software Architecture (led by dev(s)):**<br>
+* Choose architecture design type.
+* Assign team member(s) to complete UML package diagram.
+
+**Software Tasks:**
+* Dev - update build instructions on ReadMe? -> Dev Lead QC?
+* Start implementation of basic UI & functionality (i.e. sign-up).
+* Build env. & dependencies need updated?
+* Return to the additional learning by the team [LLM research ticket](https://github.com/COS420-F25/F26-TeamB/issues/98) and the [WeFlect fork](https://github.com/COS420-F25/F26-TeamB/issues/110)?
+
+**Submission:**<br>
+* Co-PM - submit?
+* Reuse submission link thread.
+* Submitting after Sprint Review - goal.
+* Have PMs & Dev Lead(s) do final look over prior to submission?
 
 ***
