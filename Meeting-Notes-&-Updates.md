@@ -505,5 +505,10 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * The PMs & Dev Lead to complete the final review once everything is submitted.
 * The Dev was able to meet post meeting to go over everything.
 
-***
+## Pre-Meeting Announcement 10/15/26:
+* The Sprint Planning Agenda posted in the #[teamb-meeting-notes] channel has been updated.
+* Friday (16th) is the D2 Sprint Planning meeting.
+* Review the [D2 Rubric] & its updated summary guideline at the start of the doc, as well as past examples prior to the meeting. Some sections require certain individuals to lead.
+* User Stories have been organized by importance in descending order and 7 of them have been chosen (pinned in #teamb-coding). These can be used for A2 which will need to be completed asap in order to go over as a team (we’ll go over them for Sunday’s meeting).
 
+***
