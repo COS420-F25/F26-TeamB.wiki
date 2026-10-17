@@ -557,4 +557,16 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * Separate and assign out tasks to the appropriate members.
 * Update policies & procedures.
 
+## Post-Meeting Announcement 10/16/26:
+* _See Meeting Notes posted on [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates#sprint-planning-meeting-notes-101626), and upcoming Agenda (10/18) posted on [Wiki](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Agendas#upcoming-uc--scrum-stand-up-meeting-agenda-101826)._
+* The typical **QC deadline for D2: Thursday (22nd)**.
+* Feedback was given on D1 submission (see the professor’s announcement). Task creation still in work and will be given their appropriate or equivalent QC-er.
+* Agreed upon policies will be added soon.
+* Review your change tasks made from D1’s Sprint Review plans for D2, proposed in the change table (at the end of the Sprint Review doc) and keep in mind the D2 sprint halfway point deadline (19th) to check-in with your accountability partner (see the tasks’ descriptions). Ping on the task and in the #qc-requests-approvals channel per typical QC procedure for halfway & final check-ins, unless finished prior (i.e. solution to change completed on 18th, request final QC that day so no need for a halfway check).
+* Some software architecture [examples] have been uploaded to the team drive for ease, though not all. More will be added, though as a note, Co-PM, the diagram seems to vary so review the class slides, examples, or reach out to the professor to confirm what an MVC diagram looks like before completing the task.
+* Dev, part of the build instructions update is obtaining everyone’s screenshots to prove new app work is operational on each team member’s devices – these will be posted to the same Build Screenshots [thread] from D1 (pinned in #teamb-coding).
+* No Scrum status update Saturday! That’ll be held at Sunday’s meeting.
+* Get your A2 work done prior to Sunday’s meeting!
+* An image of all our team channels has been added to #teamb-links-and-info for ref (remaining there or until we create a dedicated image ref channel).
+
 ***
