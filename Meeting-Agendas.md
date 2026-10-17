@@ -334,6 +334,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Determine if we are having the Friday meeting (23rd) & merging it with the Saturday (24th) Scrum status update day as a Scrum Stand-up Meeting.
 * Scrum grace period needed?
 * Reminder: Typical QC deadline for D2: Thursday (22nd).
+
 **UCD & Descriptions:**<br>
 * Dev Lead to help lead, if able, otherwise Co-Dev Lead or Co-PM will step in.
 * Combine UC diagrams from A2 as a team -> Designer to complete final UCDs.
