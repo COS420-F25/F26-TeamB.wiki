@@ -325,3 +325,20 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Have PMs & Dev Lead(s) do final look over prior to submission?
 
 ***
+
+# Upcoming [UC & Scrum Stand-up] Meeting Agenda 10/18/26
+**General:**<br>
+* Go over any missing software tasks / needs.
+* Bring up the [LLM research ticket](https://github.com/COS420-F25/F26-TeamB/issues/98) and the [WeFlect fork](https://github.com/COS420-F25/F26-TeamB/issues/110).
+* Dev Lead would handle what is needed once known.
+* Determine if we are having the Friday meeting (23rd) & merging it with the Saturday (24th) Scrum status update day as a Scrum Stand-up Meeting.
+* Scrum grace period needed?
+* Reminder: Typical QC deadline for D2: Thursday (22nd).
+**UCD & Descriptions:**<br>
+* Dev Lead to help lead, if able, otherwise Co-Dev Lead or Co-PM will step in.
+* Combine UC diagrams from A2 as a team -> Designer to complete final UCDs.
+* Combine UC descriptions from A2 as a team -> Dev Lead will assign those to the remaining UC description tasks.
+* Will need consistency between all UC descriptions, one person to do a final QC (after initial QCs)?
+* Discuss deadlines for the final UC diagram prior to the final UC descriptions.
+
+***
