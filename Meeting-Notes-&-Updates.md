@@ -512,3 +512,49 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * User Stories have been organized by importance in descending order and 7 of them have been chosen (pinned in #teamb-coding). These can be used for A2 which will need to be completed asap in order to go over as a team (we’ll go over them for Sunday’s meeting).
 
 ***
+
+# [Sprint Planning] Meeting Notes 10/16/26
+**Meeting time:** approx. 63mins. (3mins. overtime)<br>
+**Attendance:** All members but the Dev Lead, who was AWOL, attended.
+* The Designer was a couple mins. late.
+* The Dev lead sent notice after the meeting.<br>
+
+**Meeting Topic:** **Sprint Review**<br>
+**Meeting Objectives:**<br>
+* Sprint Review completion
+* Policy(s) reminders
+* Scheduling changes
+* Review D1’s Sprint Review plans
+* Policy changes & reminders
+* D2 task delegation
+## Events:
+* The professor made an impromptu appearance to inform the team that D1 feedback was complete (97/100).
+* Reviewed schedule, policy changes, & reminders.
+* Reviewed D1’s Sprint Review plans for D2, including the changes tasks proposed in the change table (at the end of the Sprint Reveiw doc).
+* Divided up the Software Architecture into two different tasks and assigned out.
+* Reviewed D2 rubric & assigned tasks.
+## Discussions:
+**Scheduling:**<br>
+* Agreed to move general Scrum Tuesdays status update reporting days back to Wednesdays.
+* Agreed to merge upcoming Scrum status update report day with Sunday’s meeting, and hold this sprint’s second Saturday’s (24th) Scrum status update report day to Friday’s meeting (23rd) – if the latter meeting occurs.
+* Decided to move forward with utilizing Priority status on tasks and save Story Points for D3.
+**Policies:**<br>
+* Scrum report amendments (grace period), Dev QC sub field, use of a dedicated QC request/approval channel for QC transactions approved to be added to team policies. Quick ref channel (i.e. ref images, flow charts, etc.) to be added at a later point.
+* Agreed that all other policies are congruent, though an amendment for use of Discord as an echo point (i.e. important posts & following up on lack of response on CollaborAITE) was concurred.
+**Divided up D2 tasks as much as possible:**<br>
+* Decided to go over UC requirements during upcoming Sunday’s meeting due to needing A2 to be complete (or as much as possible). Then merge & divi up tasks that day. 
+* Co-PM QC current & future task tickets made to ensure they reflect the rubric (after recent update), as well as deliverable submission.
+* It was agreed to have an overall look through deliverable items prior to submission and divided between the PMs & Co Dev Lead.
+* PM would handle project board & exports – though Dev Lead can manage Product Backlog as they saw fit, and prepare deliverable exports for Co-Dev Lead or those who are missing a commit history for this sprint.
+* SRS (other than revs): PM would handle the App Description transfer to remaining sections; Designer update/add UI to hi-fi; & Dev add necessary NFRs.
+* MVC diagram was chosen for the software architecture diagram: Co-PM to create the diagram (Designer QC) & Co-Dev Lead to do the description (Dev QC).
+* Software tasks other than the build instructions update task put on hold until Co-Dev Lead obtained clarification from the professor. Dev Lead would handle what is needed once known & QC on build instructions (Co- Dev Lead as backup).
+* Discussed returning to the [LLM research ticket](https://github.com/COS420-F25/F26-TeamB/issues/98) and the [WeFlect fork](https://github.com/COS420-F25/F26-TeamB/issues/110) tickets. Decided to wait on Sunday’s (18th) meeting & clarification from the professor (via Co-Dev Lead), respectfully. WeFlect fork is created but accessing the code may still be held off until design is finalized.
+## Next Steps:
+* Conduct revisions per D1 feedback.
+* Complete individual A2 work prior to Sunday’s meeting, then combine UC work and assign out remaining tasks, including deadlines.
+* Obtain clarification from the professor on software tasks & requirements.
+* Separate and assign out tasks to the appropriate members.
+* Update policies & procedures.
+
+***
