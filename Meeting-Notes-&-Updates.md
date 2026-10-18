@@ -570,3 +570,36 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 * An image of all our team channels has been added to #teamb-links-and-info for ref (remaining there or until we create a dedicated image ref channel).
 
 ***
+
+# [UC & Scrum Stand-up] Meeting Notes 10/18/26
+**Meeting time:** approx. 60mins.<br>
+**Attendance:** All members but the Dev, who gave notice, attended.<br>
+
+**Meeting Topic:** **UC & Scrum Stand-up**<br>
+**Meeting Objectives:**<br>
+* Review & create Software Tasks
+* Go over UC & combine them
+* Scrum Stand-ups
+* Figma access
+## Events:
+* Pointed out to who was doing which of the important chosen user stories for their A2 UCs.
+* Conducted Scrum Stand-ups (see participation below).
+## Discussions:
+* Reviewed QC deadlines for the UC deliverable items: Decided on Wednesday (21st) for the [final] diagrams and Friday (23rd) for the [final] descriptions, since the latter is dependent on the diagrams. The Designer will be making the diagrams after all A2 assignments are completed Tuesday, and the Co-PM QC-ing.
+* The Dev Lead will be deciding on those working the UCDs (descriptions) by Monday.
+* Decided to hold next Friday’s (23rd) meeting, which will include Saturday’s (24th) Scrum  status update as a Scrum Stand-up during the meeting.
+* Discussed Sprint Review change/plan tickets. Co-PM’s may need to be pushed to next sprint depending on software tasks.
+* Discussed what could be done for the software part of this deliverable, but ultimately we are waiting on word from the professor – might be Monday. 
+## Next Steps:
+* Complete A2s.
+* Sign up & verify Figma access by end-of-day Monday (19th).
+* Assign out UCDs.
+* Wait for decisions on software tasks until response from the professor.
+* Complete revisions and get started on or complete current D2 tasks.
+
+## Scrum Stand-up 10/18/26
+_Held asynchronously._<br>
+**Participation:** All members but the following presented their stand-up reports:
+* Dev
+
+***
