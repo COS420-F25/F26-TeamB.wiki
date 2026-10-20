@@ -1,14 +1,15 @@
 # Policies
-_Here are Team BlackBox's policies. Some information may be redacted for privacy reasons. Information will be updated as the team moves communication platforms and other necessary changes._
+_Here are Team BlackBox's policies. Some information may be redacted for privacy reasons. Information will be updated as the team moves communication platforms and other necessary changes, typically agreed upon as a team._
 
 ## Communication Policy
 * See the "Team Schedule" for scheduling times, deadlines, and meeting information ([Home Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki#team-schedule).
-* All members are expected to submit Scrum status updates before their scheduled deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for submission guidelines. 
-* Scrum status update reporting *may* be given a grace period of up to 24hrs. past the Scrum due date to post, for those who give notice ahead of time.
+* All members are expected to submit Scrum status updates before their scheduled asynchronous deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for submission guidelines. When agreed upon, a synchronous Scrum Stand-up held during a meeting will replace a scheduled asynchronous Scrum status update reporting day.
+* Scrum status update reporting *may* be given a grace period of up to 24hrs. either past the Scrum status update asynchronous deadline or 24hrs. from the start of a synchronous meeting that a Scrum Stand-up was held -- _for those who give notice ahead of time_.
 * Members should have a **CollaborAITE (.) net** shortcut on their mobile devices with notifications set up; all real-time & important information is communicated in the appropriate CollaborAITE team channels.
 * Members shall check CollaborAITE team channels at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
 * Ping members as necessary and use "@TeamB" for important or urgent matters in the appropriate CollaborAITE team channels. Avoid unnecessary or excessive pings. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
 * Members are expected to acknowledge "@TeamB" pings, such as announcements or other update by the leads and individual notice pings that request attention, with a ":thumbs up:" or similar reaction to confirm the message has been seen and read. 
+* Announcements / important post, or notice thereof, posted on CollaborAITE may be echoed in the Discord group chat. Likewise, members may use the Discord group chat as secondary notice to contact individuals when response is lacking or in case of an emergency, but further communication should be centralized to CollaboarAITE.
 * When members are not directly named / pinged in the group chat for posted questions, anyone is free to respond. Those who know the answer should respond first. Questions directed at a specific member or their area of expertise / responsibility should be the one to address it. 
 * Members should have the GitHub app installed on their mobile devices with notifications set up for receiving/being pinged on tickets (e.g., to QC, to let someone know QC is complete). 
 
@@ -26,7 +27,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 
 ### Attendance | Schedule Changes:
 * Attendance is recorded during synchronous meeting and logged in the Meeting Notes (see [links](https://github.com/COS420-F25/F26-TeamB/wiki/Policies/_edit#meeting-documentation) above).
-* Members are expected to attend regularly scheduled meetings, unless due to changes outside their control which should be communicated with the team in the CollaborAITE "teamb-availability" channel immediately. 
+* Members are expected to attend regularly scheduled meetings, unless due to changes outside their control which should be communicated with the team in the CollaborAITE #teamb-availability channel immediately. 
 * Absent members are expected to check CollaborAITE team channels and DMs by end of day post hold-ups. It is expected they review and address anything missed.  
 
 ## Task Management Policy
@@ -39,10 +40,12 @@ See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/P
 
 ### Quality Control (QC) Policy:
 * Tasks that need QC will be assigned to a minimum of one QC team member upon task creation, whereas merges and pull requests require a **minimum of two** (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below). Secondary QC team members will typically be a lead. _Note: To see which team member is assigned to QC a task, look at step #14 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues) or the [Quality checking tab](https://github.com/orgs/COS420-F25/projects/23/views/6) on the [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23))._
-* All software QC’s will be conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
+* All software QCs are conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
+* All members are expected to have a verified student Figma teams account to limit issues with design QCs.
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
 * At T-48hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
 * Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during Sprint Review.
+* All requests for a QC review and QC review completions ("approvals") are communicated via the #qc-requests-approvals channel on CollaborAITE.
 * When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * Task owners will then inform their assigned QC team member via the ["Requesting a QC Review"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * QC team members will review the task owners work against the task’s description for the rubric information (i.e. checklist), leaving feedback in accordance with the ["Leaving QC Feedback"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#leaving-qc-feedback).
