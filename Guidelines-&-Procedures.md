@@ -59,6 +59,8 @@ _The following are procedures on QC task execution._<br>
 ### Viewing QC Overview:
 To view an overall list of those assigned as a QC or Dev QC team member, see the "[QC](https://github.com/orgs/COS420-F25/projects/23/views/6)" and/or "[Dev QC](https://github.com/orgs/COS420-F25/projects/23/views/10)" tab(s) on the [F26 TeamB Project Board](https://github.com/orgs/COS420-F25/projects/23). *Note: These tabs reflect those assigned as a QC or Dev QC team member on tasks in the "QC" and "Dev QC" sub fields under the "Projects" field, respectively.*
 
+<img width="1065" height="258" alt="Displays an example of a GitHub Project Board 'QC' and 'Dev QC' tabs where a name is listed and their assigned tasks associated with 'QC' and 'Dev QC'." src="https://github.com/user-attachments/assets/10719051-9782-4a2b-bc1e-286bbca09a9e" />
+
 ### Prepping for a QC Request:
 The task owner will do **ALL** of the following to ready their task for a QC request:
 1. Comment on their task with the **describing the work completed** (e.g., 1-2 sentences, bullet points) with a **commit #** [_link, if possible_] and/or **the document name** [_no internal link_] that “**resolved the issue**”. _(This is so the QC team member knows where to find the work.)_
