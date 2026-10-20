@@ -1,7 +1,7 @@
 # Guidelines & Procedures
 _Here are Team BlackBox's guidelines and procedures. Information will be updated as necessary._
 ## Scrum Status Updates Guideline
-Submit the following on Scrum status updates to the #teamb-scrum-updates channel on CollaborAITE:
+Submit the following for asynchronous Scrum status updates reporting to the #teamb-scrum-updates channel on CollaborAITE:
 * 1-2 sentences about where you are at with what you're working on.
 * Any current obstacles and what's being done to tackle them. 
 * What you plan to work on next.
@@ -26,15 +26,16 @@ _The following are procedures on how to use the task management board, manage ta
 4. Assign to the appropriate team member, if applicable.
 5. Add the appropriate label(s) (e.g., "documentation", etc.), unless it's a task or bug (see next step). 
 6. Add the appropriate "Type" (e.g., "task" for tasks, "bug" for bugs, etc.), if applicable. 
-7. Add the team's [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) "F26 TeamB" under "Projects".
-8. Add the appropriate "Milestone" (e.g., "Deliverable 0 QC") sub field.
-9. Click the "Create" button.
-10. Set the appropriate [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
-11. From the "Projects" dropdown, choose the appropriate "Deliverable / Sprint" iteration (e.g., "D1") sub field.
-12. Set the "Start Date" and "End Date (ready for QC by)" "Projects" sub fields.
-13. For items to display in the Project Backlog (e.g., User Stories), set the "User Story" to "Yes" within the "Projects" sub field.
-14. Set the "QC" sub field under "Projects" to the appropriate team member assigned to QC the task.
-15. Set the "Dev QC" sub field under "Projects" to the appropriate team member assigned to QC the task, if applicable.
+7. Add the appropriate "Priority" (e.g., "Urgent", "High", "Medium", & "Low" for relative matters).
+8. Add the team's [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) "F26 TeamB" under "Projects".
+9. Add the appropriate "Milestone" (e.g., "Deliverable 0 QC") sub field.
+10. Click the "Create" button.
+11. Set the appropriate [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
+12. From the "Projects" dropdown, choose the appropriate "Deliverable / Sprint" iteration (e.g., "D1") sub field.
+13. Set the "Start Date" and "End Date (ready for QC by)" "Projects" sub fields.
+14. For items to display in the Project Backlog (e.g., User Stories), set the "User Story" to "Yes" within the "Projects" sub field.
+15. Set the "QC" sub field under "Projects" to the appropriate team member assigned to QC the task.
+16. Set the "Dev QC" sub field under "Projects" to the appropriate team member assigned to QC the task, if applicable.
 ### Tasks / Issue Ownership:
 _Note: If tasks have the "hold" label on it, look to see what the hold is for and/or remove if task is ready to be worked._
 1. Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable.
@@ -53,7 +54,10 @@ _Note: If tasks have the "hold" label on it, look to see what the hold is for an
 4. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “Done”).
 
 ## QC Policy Procedures
-_The following are procedures on QC task execution._
+_The following are procedures on QC task execution._<br>
+
+### Viewing QC Overview:
+To view an overall list of those assigned as a QC or Dev QC team member, see the "[QC](https://github.com/orgs/COS420-F25/projects/23/views/6)" and/or "[Dev QC](https://github.com/orgs/COS420-F25/projects/23/views/10)" tab(s) on the [F26 TeamB Project Board](https://github.com/orgs/COS420-F25/projects/23). *Note: These tabs reflect those assigned as a QC or Dev QC team member on tasks in the "QC" and "Dev QC" sub fields under the "Projects" field, respectively.*
 
 ### Prepping for a QC Request:
 The task owner will do **ALL** of the following to ready their task for a QC request:
