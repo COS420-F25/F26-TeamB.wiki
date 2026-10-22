@@ -346,3 +346,11 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Discuss deadlines for the final UC diagram prior to the final UC descriptions.
 
 ***
+
+# Upcoming [Scrum Stand-up] Meeting Agenda 10/23/26
+* Scrum stand-up
+* Remaining QC items review
+* Figure out who is missing from the Figma teams sign-ups
+* Go over dev collaboration on PRs, merging, & branching
+
+***
