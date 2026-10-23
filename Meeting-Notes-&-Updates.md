@@ -604,3 +604,11 @@ _Held asynchronously._<br>
 * Dev
 
 ***
+
+# Scrum Status Update Reporting 10/22/26
+* The team missed the actual date of 10/21/26 after Tuesdays changed back to Wednesdays. Held Scrum the following day.
+**Participation:** All members submitted their reports.
+**Amendment:**
+* Dev Lead was a few minutes late, but was actively writing so it was accepted.
+
+***
