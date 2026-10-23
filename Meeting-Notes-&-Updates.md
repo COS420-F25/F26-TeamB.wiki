@@ -601,7 +601,7 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 ## Scrum Stand-up 10/18/26
 _Held asynchronously._<br>
 **Participation:** All members but the following presented their stand-up reports:
-* Dev
+* Dev - gave notice
 
 ***
 
@@ -610,5 +610,14 @@ _Held asynchronously._<br>
 **Participation:** All members submitted their reports.
 **Amendment:**
 * Dev Lead was a few minutes late, but was actively writing so it was accepted.
+
+***
+
+## Scrum Status Stand-up 10/23/26
+_Held asynchronously._<br>
+* The team merged the Saturday (10/24/26) Scrum status update reporting with the meeting on 10/26/26.
+**Participation:** All members but the following presented their stand-up reports:
+* Dev - gave notice
+* Dev Lead - no notice
 
 ***
