@@ -576,6 +576,8 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 **Attendance:** All members but the Dev, who gave notice, attended.<br>
 * Co-Dev Lead was a approx. 6mins. late, gave notice.
 
+**
+
 **Meeting Topic:** **UC & Scrum Stand-up**<br>
 **Meeting Objectives:**<br>
 * Review & create Software Tasks
@@ -612,6 +614,27 @@ _Held asynchronously._<br>
 * Dev Lead was a few minutes late, but was actively writing so it was accepted.
 
 ***
+
+**Meeting Topic:** **UC & Scrum Stand-up**<br>
+**Meeting Objectives:**<br>
+* Scrum Stand-ups
+* Remaining tasks
+## Events:
+* Conducted Scrum Stand-ups.
+* Reviewed remaining tasks for D2.
+## Discussions:
+* Brought up making sure team members bring up their availability sooner to avoid issues with needing to re-delegate or disperse workload and cause stress.
+* Brought up still having missing posts for their [home setup thread] per Co-Dev Lead’s request.
+* Discussed possible issues with the Zoom meeting links on Discord or CollaborAITE.
+* Discussed remaining tasks: what was needed and who could help finish.
+* Discussed SRS doc being dependent on the UC diagram(s) & UCDs being completed.
+## Next Steps:
+* Designer to look at remaining comments and complete the UC diagrams & PM to help out if needed.
+* Have Co-Dev Lead added to the SRS doc for QC-ing.
+* Finish the build instructions update.
+* Send Designer & Co-PM docs to upload for their commit history.
+* Reach out to Dev Lead about their UCDs.
+* PM to complete SRS doc & fill in where needed.
 
 ## Scrum Status Stand-up 10/23/26
 _Held asynchronously._<br>
