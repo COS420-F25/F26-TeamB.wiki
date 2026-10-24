@@ -573,13 +573,6 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 # [UC & Scrum Stand-up] Meeting Notes 10/18/26
 **Meeting time:** approx. 60mins.<br>
-**Attendance:** All members but the Dev, who gave notice, attended.<br>
-* Co-Dev Lead was a approx. 6mins. late, gave notice.
-
-**
-
-# [UC & Scrum Stand-up] Meeting Notes 10/18/26
-**Meeting time:** approx. 60mins.<br>
 **Attendance:** All members attended except for the following.
 * Dev missed - gave notice.
 * Co-Dev Lead was late approx. 6mins - gave notice.
