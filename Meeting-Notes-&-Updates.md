@@ -578,6 +578,12 @@ Proposed an idea for a design (see Design Proposal _[link redacted]_).
 
 **
 
+# [UC & Scrum Stand-up] Meeting Notes 10/18/26
+**Meeting time:** approx. 60mins.<br>
+**Attendance:** All members attended except for the following.
+* Dev missed - gave notice.
+* Co-Dev Lead was late approx. 6mins - gave notice.
+
 **Meeting Topic:** **UC & Scrum Stand-up**<br>
 **Meeting Objectives:**<br>
 * Review & create Software Tasks
@@ -608,19 +614,26 @@ _Held asynchronously._<br>
 ***
 
 # Scrum Status Update Reporting 10/22/26
-* The team missed the actual date of 10/21/26 after Tuesdays changed back to Wednesdays. Held Scrum the following day.
+* The team missed the actual date of 10/21/26 after Tuesdays changed back to Wednesdays. Held Scrum the following day.<br>
 **Participation:** All members submitted their reports.
 **Amendment:**
 * Dev Lead was a few minutes late, but was actively writing so it was accepted.
 
 ***
 
-**Meeting Topic:** **UC & Scrum Stand-up**<br>
+# [Scrum Stand-up] Meeting Notes 10/23/26
+**Meeting time:** approx. 28mins.<br>
+**Attendance:** All members attended except for the following:
+* Dev Lead AWOL - no notice.
+* Dev missed - gave notice.
+* Co-Dev Lead was a minute late.<br>
+
+**Meeting Topic:** **Scrum Stand-up & Wrapping up D2**<br>
 **Meeting Objectives:**<br>
 * Scrum Stand-ups
 * Remaining tasks
 ## Events:
-* Conducted Scrum Stand-ups.
+* Conducted Scrum Stand-ups (see attendance report below).
 * Reviewed remaining tasks for D2.
 ## Discussions:
 * Brought up making sure team members bring up their availability sooner to avoid issues with needing to re-delegate or disperse workload and cause stress.
@@ -638,7 +651,7 @@ _Held asynchronously._<br>
 
 ## Scrum Status Stand-up 10/23/26
 _Held asynchronously._<br>
-* The team merged the Saturday (10/24/26) Scrum status update reporting with the meeting on 10/26/26.
+* The team merged the Saturday (10/24/26) Scrum status update reporting with the meeting on 10/26/26.<br>
 **Participation:** All members but the following presented their stand-up reports:
 * Dev - gave notice
 * Dev Lead - no notice
