@@ -356,14 +356,17 @@ Ask about changing Sprint Planning day. See three options below:<br>
 ***
 
 # Upcoming [Sprint Retrospective] Meeting Agenda 10/25/26
+* Sprint Review doc.
 * See about making Fridays permanent Sprint Planning days or see how it feels during D3.
+* Go over member availability, making meetings, & assuming tasks for team members.
+* Go over D2 revs. assigned to original task owners in D3.
 * Feedback on how meetings are handled & leadership.
 * Feedback on the schedule changes.
 * Was communication improved?
 * Review if Sprint Review change table tasks were addressed or if they need to be further sought in the next sprint.
 * This [task](https://github.com/COS420-F25/F26-TeamB/issues/147) needs further addressing in D3.
 * Create tasks for new SR change plans from the table.
-* Get [home setup in its thread] per Co-Dev Lead’s request 
+* Get members to fill out the [home setup thread] per Co-Dev Lead’s request.
 * Go over dev collaboration on PRs, merging, & branching.
 * Goal of submitting D2 after the grace period.
 
