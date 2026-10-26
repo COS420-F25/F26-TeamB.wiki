@@ -667,6 +667,7 @@ _Held asynchronously._<br>
 ## Discussions:
 * Decided on Friday (30th) for Sprint Planning meeting, and Fridays to be Sprint Planning meetings going forward depending on a sprint’s due date.
 * Discussed availability: notify team members as soon as its known availability is limited (e.g., events, company, etc.) so the team can prepare accordingly.
+* Discussed D2 revs. being assigned to their original task owners in D3.
 * Discussed showing up for meetings regularly.
 * Discussed assuming another team members’ work: Members are expected to complete their assigned tasks and perform their QC responsibilities from Sprint Planning, and assuming should be on rare occasions (i.e., severe sickness, accident, etc.).
 * Decided to discuss the PR / merging plan next meeting when all devs are present.
