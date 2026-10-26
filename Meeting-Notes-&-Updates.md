@@ -650,3 +650,34 @@ _Held asynchronously._<br>
 * Dev Lead - no notice
 
 ***
+
+# [Sprint Retrospective] Meeting Notes 10/25/26
+**Meeting time:** approx. 60mins.<br>
+**Attendance:** All members attended except for the following:
+* Dev missed - gave notice.
+* Co-PM - gave notice.<br>
+
+**Meeting Topic:** **Sprint Review**<br>
+**Meeting Objectives:**<br>
+* Sprint Review completion
+* Policy(s) reminders
+* Remaining tasks for submission
+## Events:
+* Reviewed and filled out the Sprint Review doc as a team based on prior examples for D1 revs. & D2. The PM shared their screen while multiple members filled out the Sprint Review (SR) doc.
+## Discussions:
+* Decided on Friday (30th) for Sprint Planning meeting, and Fridays to be Sprint Planning meetings going forward depending on a sprint’s due date.
+* Discussed availability: notify team members as soon as its known availability is limited (e.g., events, company, etc.) so the team can prepare accordingly.
+* Discussed showing up for meetings regularly.
+* Discussed assuming another team members’ work: Members are expected to complete their assigned tasks and perform their QC responsibilities from Sprint Planning, and assuming should be on rare occasions (i.e., severe sickness, accident, etc.).
+* Decided to discuss the PR / merging plan next meeting when all devs are present.
+* Discussed changing milestones (from DX QC -> DX) when ready for QC.
+* Discussed goal of submission by end-of-day.
+## Next Steps:
+* Add the following to policies: Workload responsibility, accountability partner term, SR grace period.
+* Complete the SR with the three-hour grace period & creating the change/need tickets for the next sprint. 
+* Create the reference imagery channel. Update task flow imagery with QC management (e.g., changing milestones when ready for QC) or create separate imagery for QC management.
+* Co-Dev Lead prepare for D3 software tasks by reaching out to the professor if needed.
+* Designer to fill out their info in the [home setup thread].
+* Conduct final QCs and revisions and close out remaining tasks to submit D2.
+
+***
