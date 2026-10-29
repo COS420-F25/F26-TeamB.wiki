@@ -3,7 +3,7 @@ _Here are Team BlackBox's meeting agendas. Some information is redacted for priv
 
 ***
 
-# Upcoming [Sprint Planning] Meeting Agenda 9/18/26
+# Sprint Planning 9/18/26 Agenda
 Please make sure to at least briefly review the Group's Initial Assignment: "Design Your Team" _[link redacted]_ - if you haven't already - prior to the meeting. We'll be reviewing it and starting to do it / fill it out. 
 * Briefly review roles' requirements _[link redacted]_ (double check that you're 100% for the role you initially chose).
 * Review what is needed for the upcoming and standard meetings _[link redacted]_ going forward.
@@ -29,7 +29,7 @@ Start of the "two problem statement [drafts] for your problem area" _[link redac
 
 ***
 
-# Upcoming [Retrospective] Meeting Agenda 9/20/26
+# Sprint Retrospective 9/20/26 Agenda
 ## Meeting Change Needs:
 * _Was everyone able to review the upcoming meeting's agenda? Are they getting out in time?_
 ### Meeting Recording Assignee's:
@@ -64,7 +64,7 @@ Need everyone to update their availability _[link redacted]_ with more give, if 
 
 ***
 
-# Upcoming [Sprint Planning] Meeting Agenda 9/25/26
+# Sprint Planning 9/25/26 Agenda
 ## Schedule Updates:
 * This meeting is considered a Sprint Planning meeting as normal until D1. (Oct 4th will most likely be our first Sunday Sprint Planning meeting, for D1.)
 * Need to meet Sunday (Sept. 27th).
@@ -105,7 +105,7 @@ ALL feedback given must be addressed.
 
 ***
 
-# Upcoming [Design] Meeting Agenda 9/26/26
+# Design 9/26/26 Agenda
 * Check with the professor for the following: (1) If we’re designing an entirely new app or based off of something previously existing, and (2) whether the Prior Solutions singular paragraphs are a half-page each or if it's each Prior Solution section that is a half-page each total.
 * Review past team app design examples _[link redacted]_.
 * Design an app based on the new Problem Statement.
@@ -116,13 +116,13 @@ ALL feedback given must be addressed.
 
 ***
 
-# Upcoming [Design] Meeting Agenda 9/27/26
+# Design 9/27/26 Agenda 
 * Review revised combined PS.
 * Obtain dev feedback on the design proposal to solidify it before presenting it to the group.
 
 ***
 
-# Upcoming [Retrospective] Meeting Agenda 9/27/26
+# Sprint Retrospective 9/27/26 Agenda
 * Present app design.
 * Review work completed thus far.
 ## Next Steps:
@@ -130,7 +130,7 @@ ALL feedback given must be addressed.
 
 ***
 
-# Upcoming [Design] Meeting Agenda 9/29/26
+# Design 9/29/26 Agenda
 * Go over task flow diagram creation.
 * Review design description & prior solutions, if time and completion allows.
 * Obtain team members’ internal communication platform usernames to invite to team channels.
@@ -138,7 +138,7 @@ ALL feedback given must be addressed.
 
 ***
 
-# Upcoming [(true) Retrospective] Meeting Agenda 10/2/26
+# Sprint Retrospective 10/2/26 Agenda
 ### Go over what was how the last sprint went: 
 * How did team members feel about it? Any improvements, suggestions, confusion, etc.? Anything that went well?
 * What was your experience if this was new?
@@ -173,7 +173,7 @@ ALL feedback given must be addressed.
 
 ***
 
-# Upcoming [(true) Sprint Planning] Meeting Agenda 10/4/26
+# Sprint Planning 10/4/26 Agenda
 * Sundays the Sprint Planning Meetings going forward.
 ## Policies:
 * [Policy Change](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#communication-policy): Start needing a “thumbs up” reaction on “@everyone” pings/announcements to let the team know it's been seen.
@@ -220,7 +220,7 @@ ALL feedback given must be addressed.
 
 ***
 
-# Upcoming [Sprint Task Management] Meeting Agenda 10/9/26
+# Sprint Task Management 10/9/26 Agenda
 ## Sprint Planning:
 Ask about changing Sprint Planning day. See three options below:<br>
 1. Temporarily move to Friday (16th) to get a headstart on D2 (due Mon 26th) since we’d already have a break of 2-4 days between D1 & D2.
@@ -243,7 +243,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 ***
 
-# Upcoming [Sprint Review] Meeting Agenda 10/11/26
+# Sprint Retrospective 10/11/26 Agenda
 **Reminders:**<br>
 * Leave a :thumbs-up: or similar reaction to an announcement or pinged on something important so the team knows it’s been acknowledged.
 * Remove the “hold” task when beginning work on a task.
@@ -258,7 +258,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 ***
 
-# Upcoming [Sprint Planning] Meeting Agenda 10/16/26
+# Sprint Planning 10/16/26 Agenda
 **Schedule Updates &/or Proposed Changes:**<br>
 * Friday (16th) is the temporary/test run for having Sprint Planning on Fridays.
 * **Sunday (18th) will also be going over individually completed A2 as a team to plan the use case work.**
@@ -326,7 +326,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 ***
 
-# Upcoming [UC & Scrum Stand-up] Meeting Agenda 10/18/26
+# UC & Scrum Stand-up 10/18/26 Agenda
 **General:**<br>
 * Go over any missing software tasks / needs.
 * Bring up the [LLM research ticket](https://github.com/COS420-F25/F26-TeamB/issues/98) and the [WeFlect fork](https://github.com/COS420-F25/F26-TeamB/issues/110).
@@ -347,7 +347,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 ***
 
-# Upcoming [Scrum Stand-up] Meeting Agenda 10/23/26
+# Scrum Stand-up 10/23/26 Agenda
 * Scrum stand-up
 * Remaining QC items review
 * Figure out who is missing from the Figma teams sign-ups
@@ -355,7 +355,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 ***
 
-# Upcoming [Sprint Retrospective] Meeting Agenda 10/25/26
+# Sprint Retrospective 10/25/26 Agenda
 * Sprint Review doc.
 * See about making Fridays permanent Sprint Planning days or see how it feels during D3.
 * Go over member availability, making meetings, & assuming tasks for team members.
