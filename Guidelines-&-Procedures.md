@@ -75,8 +75,10 @@ To view an overall list of those assigned as a QC or Dev QC team member, see the
 ### Prepping for a QC Request:
 The task owner will do **ALL** of the following to ready their task for a QC request (see image reference below):
 1. Comment on their task with the **describing the work completed** (e.g., 1-2 sentences, bullet points) with a **commit #** [_link, if possible_] and/or **the document name** [_no internal link_] that “**resolved the issue**”. _(This is so the QC team member knows where to find the work.)_
-2. Move their task to the “Quality Checking” column on the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23).
+2. Move their task to the “Quality Checking” column on the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23). _(See "Flow of Tasks" image reference above.)_
 3. Change the task’s milestone from "Deliverable X Quality Checking (QC)" to "Deliverable X" (from step #10 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues)).
+
+<img width="1482" height="826" alt="Displays examples of each QC requesting steps with highlighting and steps stated." src="https://github.com/user-attachments/assets/6db193b5-f083-4309-b8d1-b6bbfc3fb067" />
 
 ### Requesting a QC Review:
 The task owner will do **both** of the following when requesting a QC review:
