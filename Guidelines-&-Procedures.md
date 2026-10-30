@@ -29,7 +29,7 @@ _The following are procedures on how to use the task management board, manage ta
 7. Add the appropriate "Priority" (e.g., "Urgent", "High", "Medium", & "Low" for relative matters).
 8. Add the team's [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) "F26 TeamB" under "Projects".
 9. Add the appropriate "Milestone" (e.g., "Deliverable 0 QC") sub field.
-10. Click the "Create" button.
+10. Click the "Create" button. **NOT DONE YET!**
 11. Set the appropriate [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
 12. From the "Projects" dropdown, choose the appropriate "Deliverable / Sprint" iteration (e.g., "D1") sub field.
 13. Set the "Start Date" (typically Sprint Planning day) and "End Date (ready for QC by day (T-96hrs. from deadline))" "Projects" sub fields.
