@@ -35,6 +35,7 @@ _See image reference below._
 11. Click the "Create" button. **NOT DONE YET!**
 12. Set the appropriate [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
 13. From the "Projects" dropdown, choose the appropriate "Deliverable / Sprint" iteration (e.g., "D1") sub field.
+14. Set the "Priority" sub field to the appropriate field (from the step above). _(This is the only way for it to show up on the [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) & Sprint Backlog.)_
 14. Set the "Start Date" (typically Sprint Planning day) and "End Date (ready for QC by day (T-96hrs. from deadline))" "Projects" sub fields.
 15. For items to display in the Project Backlog (e.g., User Stories), set the "User Story" to "Yes" within the "Projects" sub field.
 16. Set the "QC" sub field under "Projects" to the appropriate team member assigned to QC the task.
