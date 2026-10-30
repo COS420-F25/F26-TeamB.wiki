@@ -32,7 +32,7 @@ _The following are procedures on how to use the task management board, manage ta
 10. Click the "Create" button.
 11. Set the appropriate [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
 12. From the "Projects" dropdown, choose the appropriate "Deliverable / Sprint" iteration (e.g., "D1") sub field.
-13. Set the "Start Date" and "End Date (ready for QC by)" "Projects" sub fields.
+13. Set the "Start Date" (typically Sprint Planning day) and "End Date (ready for QC by day (T-96hrs. from deadline))" "Projects" sub fields.
 14. For items to display in the Project Backlog (e.g., User Stories), set the "User Story" to "Yes" within the "Projects" sub field.
 15. Set the "QC" sub field under "Projects" to the appropriate team member assigned to QC the task.
 16. Set the "Dev QC" sub field under "Projects" to the appropriate team member assigned to QC the task, if applicable.
