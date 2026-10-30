@@ -371,3 +371,10 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Goal of submitting D2 after the grace period.
 
 ***
+
+# Sprint Planning 10/30/26 Agenda
+* Review D3 rubric and assign out tickets.
+* Go over adding Story Points as another weighted metric & determine calculated points for each task.
+* Go over dev collaboration on PRs, merging, & branching.
+
+***
