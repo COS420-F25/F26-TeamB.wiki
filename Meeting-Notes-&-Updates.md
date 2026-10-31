@@ -507,3 +507,29 @@ _Held asynchronously._<br>
 * Conduct final QCs and revisions and close out remaining tasks to submit D2.
 
 ***
+
+# Sprint Planning Meeting Notes 10/30/26
+**Meeting time:** approx. 80mins. (20mins. overtime)<br>
+**Attendance:** All members attended.<br>
+**Meeting Topic:** **Sprint Planning**<br>
+**Meeting Objectives:**<br>
+* Dev alignment
+* Additional weight(s)
+* D3 deliverable items
+## Events:
+* The professor made a surprise visit to check-in with the team and answer any questions.
+* The professor was actively working on D2’s mockups.
+* Reviewed the D3 rubric, created remaining tasks and assigned them out.
+* Created tests to be implemented.
+## Discussions:
+* Confirmed being on the same page with PRs, merges, etc.
+* Decided on using the “Effort” field rather than Story Points for an additional weight in conjunction with the “Priority” field we’ve been using.
+* Discussed improving KAIte’s mockups with the professor to change them, which the Designer will think on.
+* Pulled #5 user story out of the product backlog to use/start.
+## Next Steps:
+* Finish creating tasks.
+* Create tasks for revisions after feedback is complete.
+* Get all deadlines for the tasks finalized in order to create the initial calendar.
+* Complete software needs task.
+
+***
