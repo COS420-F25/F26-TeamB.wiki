@@ -4,7 +4,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 ## Communication Policy
 * See the "Team Schedule" for scheduling times, deadlines, and meeting information ([Home Wiki page](https://github.com/COS420-F25/F26-TeamB/wiki#team-schedule).
 * All members are expected to submit Scrum status updates before their scheduled asynchronous deadlines on the applicable days. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#scrum-status-updates-guideline) for submission guidelines. When agreed upon, a synchronous Scrum Stand-up held during a meeting will replace a scheduled asynchronous Scrum status update reporting day.
-* Scrum status update reporting *may* be given a grace period of up to 24hrs. either past the Scrum status update asynchronous deadline or 24hrs. from the start of a synchronous meeting that a Scrum Stand-up was held -- _for those who give notice ahead of time_.
+* Members who provide a reasonable advance notice *may* receive up to a 24-hour grace period for Scrum status updates, starting from either the asynchronous deadline or the start of a synchronous Scrum Stand-up meeting.
 * Members should have a **CollaborAITE (.) net** shortcut on their mobile devices with notifications set up; all real-time & important information is communicated in the appropriate CollaborAITE team channels.
 * Members shall check CollaborAITE team channels at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
 * Ping members as necessary and use "@TeamB" for important or urgent matters in the appropriate CollaborAITE team channels. Avoid unnecessary or excessive pings. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
@@ -16,18 +16,19 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 ## Meeting Policies
 ### Meeting Documentation:
 * All documentation (Meeting Notes, Agendas, Updates, Scrum Participation Reporting, etc.) is archived in "Meeting Notes & Agendas Archive" on Google Docs _[redacted link]_ within 24 hours and on the [Meeting Notes & Updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates) Wiki page within 48 hours.
-* Meeting Agendas will usually be posted the day prior to a meeting, but no less than 2 hours prior in the CollaborAITE "teamb-meeting-notes-or-updates" channel. 
+* Meeting Agendas will usually be posted the day prior to a meeting, but no less than 2 hours. prior in the CollaborAITE "b-meeting-notes-or-updates" channel. 
 * Members shall review the Meeting Agenda prior to meetings and any other posts thereafter.
-* After submissions for assignments, deliverables will be archived on GitHub with PII & relative information removed in accordance to [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#github-documentation-guideline).
+* Members who provide a reasonable advance notice *may* receive a 3-hour grace period to review and contribute to the Sprint Review document post Sprint Retrospective meeting.
+* After submissions for assignments, deliverables will be archived on GitHub with PII & relative information removed in accordance to the [GitHub Documentation Guideline](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#github-documentation-guideline).
 
 ### General Expectations:
-* Members are free to bring up topics as needed during meeting, however, time-consuming troubleshooting or collaboration should be left to toward the end or schedule a meet up as needed. 
+* Members are free to bring up topics as needed during meeting, however, time-consuming troubleshooting or collaboration should be left toward the end or schedule a meet-up as needed. 
 * Members shall take initiative in scheduling meet ups with the respective team members as needed outside of regular meetings.
 * It is expected that members keep the scheduled flex times / overflow available when during encroaching deadlines.
 
 ### Attendance | Schedule Changes:
 * Attendance is recorded during synchronous meeting and logged in the Meeting Notes (see [links](https://github.com/COS420-F25/F26-TeamB/wiki/Policies/_edit#meeting-documentation) above).
-* Members are expected to attend regularly scheduled meetings, unless due to changes outside their control which should be communicated with the team in the CollaborAITE #teamb-availability channel immediately. 
+* Members are expected to attend regularly scheduled meetings, unless due to changes outside their control which should be communicated with the team in the CollaborAITE #b-availability channel immediately. 
 * Absent members are expected to check CollaborAITE team channels and DMs by end of day post hold-ups. It is expected they review and address anything missed.  
 
 ## Task Management Policy
