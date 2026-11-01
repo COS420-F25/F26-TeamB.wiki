@@ -540,3 +540,31 @@ _Held asynchronously._<br>
 * Co-PM
 
 ***
+
+# Sprint Task Management Meeting Notes 11/1/26
+**Meeting time:** approx. 35mins.<br>
+**Attendance:** All members attended except for the following:
+* Dev missed - gave notice.
+* Dev Lead 9 mins. late - no notice given.<br>
+**Meeting Topic:** **Reviewing Tasks**<br>
+**Meeting Objectives:**<br>
+* Review assigned tasks
+* Deadline calendar
+* Obstacles
+## Events:
+* Reviewed tasks assigned and went over any confusion or further information needed.
+* Went over the deadline calendar. 
+## Discussions:
+* Adjusted US5 test dates.
+* Discussed closing out some tasks needing QC.
+* Decided that REQ-16 was being implemented and needed a task for its mockup update.
+* Discussed need for converse with the professor to confirm update needed for #6 SRS UI’s feedback.
+## Next Steps:
+* Discuss priority policy conflict after the meeting.
+* Create REQ-16 rev mockup task and add to the team shared deadline calendar.
+* QC the team shared deadline calendar.
+* QC remaining tasks ready for QC.
+* Team members accept their team shared deadline calendar email invites.
+* Continue working D3 tasks.
+
+***
