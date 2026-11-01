@@ -34,6 +34,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 ## Task Management Policy
 * Tasks will be assigned during Sprint Planning meetings. Members shall manage ownership of their tasks by updating their progress, and closing them out when complete after QC feedback and task revisions are satisfactory (see [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#quality-control-qc-policy) below).
 * All tasks should be created and assigned by midnight the day after the Sprint Planning meeting. If any tasks are created after this point, ways of improving the task creation process so that doesn't happen again must be discussed during the Sprint Retrospective.
+* The shared "Team B" calendar will supplement deadline tracking. Entries are member color-coded, and invitations must be accepted.
 * As progress is made on a task, add a simple comment stating what work was done each day (see [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership)).
 See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#quality-control-qc-policy) (below) for QC needs.
 * When available, members should proactively take open tasks or check with the team rather than wait for a task to be assigned.
