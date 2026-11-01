@@ -378,3 +378,10 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Go over dev collaboration on PRs, merging, & branching.
 
 ***
+
+# Sprint Task Management 11/1/26 Agenda
+* Check-in on tasks assigned that assignees know what tasks they’re assigned to do or to QC and have any questions about what they’re supposed to be doing.
+* Go over deadlines’ calendar and ensure the team is aware of it. 
+* Review any hurdles [still] occurring, including hold ups by team mates, lack of understanding, or time (state availability so team can delegate asap).
+
+***
