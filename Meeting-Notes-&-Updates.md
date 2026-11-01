@@ -533,3 +533,10 @@ _Held asynchronously._<br>
 * Complete software needs task.
 
 ***
+
+# Scrum Status Update Reporting 10/31/26
+**Participation:** All members but the following submitted their reports:
+* Dev
+* Co-PM
+
+***
