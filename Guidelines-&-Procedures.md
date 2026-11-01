@@ -56,7 +56,7 @@ _Note: See "Flow of Tasks" image reference below. If tasks have the "hold" label
 1. Comment on the task / issue with a link to the commit or document that resolved it, if applicable. _(When you make a commit message, if you include in the commit message "Fixed #X", issue #X will be automatically closed and linked to the commit.)_ 
 2. Click on "Close issue".
 3. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “_Done_”), if not automatically done by GitHub when selecting "Close issue".
-4. Check that task / issue is in the "Deliverable X" milestone _(ee "Prepping for a QC Request" (below))._
+4. Check that the task / issue is in the "Deliverable X" milestone _(see "[Prepping for a QC Request](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#closing-tasks--issues)" (below))._
 
 #### Task Deletion:
 **For tasks / issues that will not be addressed or were made in mistake, do **not** delete them! Instead, do the following:**
