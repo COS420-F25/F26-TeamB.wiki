@@ -546,6 +546,7 @@ _Held asynchronously._<br>
 **Attendance:** All members attended except for the following:
 * Dev missed - gave notice.
 * Dev Lead 9 mins. late - no notice given.<br>
+
 **Meeting Topic:** **Reviewing Tasks**<br>
 **Meeting Objectives:**<br>
 * Review assigned tasks
