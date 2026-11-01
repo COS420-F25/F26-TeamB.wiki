@@ -23,4 +23,3 @@ _Below is the team's scheduling and meeting information. This page will be updat
 * Asynchronous Scrum status updates are biweekly check-ins submitted anytime up the deadline on their applicable day. See [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines#scrum-status-updates-guidelines) for submission guidelines. These reporting check-ins may be moved to or merged with non-specific synchronous meetings (i.e. non-sprint planning or non-sprint retrospective meetings during a two-week sprint), depending.
 * Flex times / overflow block outs are used for additional meeting times.
 * All meetings and deadlines are scheduled via Goggle Calendar Events.
-* Meeting notes will be posted in the [Meeting Notes & Updates](https://github.com/COS420-F25/F26-TeamB/wiki/Meeting-Notes-&-Updates) Wiki page within 48 hours post meetings held and archived via Google Docs _[link redacted]_ within 24 hours.
