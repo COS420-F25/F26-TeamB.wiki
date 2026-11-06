@@ -1,5 +1,5 @@
 # Guidelines & Procedures
-_Here are Team BlackBox's guidelines and procedures. Information will be updated as necessary._
+_Here are Team BlackBox's guidelines and procedures. Information will be updated as necessary. Some images may appear compressed._
 ## Scrum Status Updates Guideline
 Submit the following for asynchronous Scrum status updates reporting to the #b-scrum channel on CollaborAITE:
 * 1-2 sentences about where you are at with what you're working on.
@@ -47,9 +47,15 @@ _See image reference below._
 _Note: See "Flow of Tasks" image reference below. If tasks have the "hold" label on it, look to see what the hold is for and/or remove if task is ready to be worked._
 1. Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable.
 2. Comment with **any** progress, as appropriate.
-3. Move tasks / issues along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) to each appropriate column as progress is made (e.g., "Todo/Sprint Backlog", "In Progress", "QC", "Done").
+3. Move tasks / issues along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) to each appropriate column as progress is made (e.g., "Todo/Sprint Backlog", "In Progress", "QC", "Done"). _For closing tasks, see "Closing Tasks / Issues"._
 
-<img width="2689" height="1229" alt="A simple flowchart with comments highlighting areas for managing and closing out tasks." src="https://github.com/user-attachments/assets/b1e9d36e-0c1b-419b-aed5-3bf0922c6a36" />
+<img width="1286" height="330" alt="An example of a task's description." src="https://github.com/user-attachments/assets/6c34fa70-6107-4ebe-b6d4-4bd434fea3d6" /><br>
+
+<img width="878" height="269" alt="An imaging displaying examples of commenting progress." src="https://github.com/user-attachments/assets/a60d249d-84b9-452c-b811-84c3380c6cab" /><br>
+
+<img width="1464" height="307" alt="Two displays of two ways of updating progress for a task." src="https://github.com/user-attachments/assets/79e7dc1a-0fb9-4795-bd82-128c461e8849" /><br>
+<br>
+
 
 ### Closing Tasks / Issues: 
 **When a task / issue is complete, perform the following (see "Flow of Tasks" image reference above):**
