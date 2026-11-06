@@ -47,7 +47,7 @@ _See image reference below._
 _Note: See "Flow of Tasks" image reference below. If tasks have the "hold" label on it, look to see what the hold is for and/or remove if task is ready to be worked._
 1. Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable.
 2. Comment with **any** progress, as appropriate.
-3. Move tasks / issues along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) to each appropriate column as progress is made (e.g., "Todo/Sprint Backlog", "In Progress", "QC", "Done"). _For closing tasks, see "Closing Tasks / Issues"._
+3. Move tasks / issues along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) to each appropriate column as progress is made (e.g., "Todo/Sprint Backlog", "In Progress", "QC", "Done"). _For closing tasks, see "[Closing Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#closing-tasks--issues)"._
 
 <img width="1286" height="330" alt="An example of a task's description." src="https://github.com/user-attachments/assets/6c34fa70-6107-4ebe-b6d4-4bd434fea3d6" /><br>
 
@@ -56,13 +56,14 @@ _Note: See "Flow of Tasks" image reference below. If tasks have the "hold" label
 <img width="1464" height="307" alt="Two displays of two ways of updating progress for a task." src="https://github.com/user-attachments/assets/79e7dc1a-0fb9-4795-bd82-128c461e8849" /><br>
 <br>
 
-
 ### Closing Tasks / Issues: 
 **When a task / issue is complete, perform the following (see "Flow of Tasks" image reference above):**
 1. Comment on the task / issue with a link to the commit or document that resolved it, if applicable. _(When you make a commit message, if you include in the commit message "Fixed #X", issue #X will be automatically closed and linked to the commit.)_ 
 2. Click on "Close issue".
-3. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “_Done_”), if not automatically done by GitHub when selecting "Close issue".
+3. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “_Done_”), if not automatically done by GitHub when selecting "Close issue" _(see third image down under "[Tasks / Issue Ownership](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership)"_.
 4. Check that the task / issue is in the "Deliverable X" milestone _(see "[Prepping for a QC Request](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#closing-tasks--issues)" (below))._
+
+<img width="1630" height="387" alt="An image showing examples of closing ticket comments and how to tell if it is closed." src="https://github.com/user-attachments/assets/8c6eaef5-1dd8-4beb-afb3-e9d33c03e240" />
 
 #### Task Deletion:
 **For tasks / issues that will not be addressed or were made in mistake, do **not** delete them! Instead, do the following:**
