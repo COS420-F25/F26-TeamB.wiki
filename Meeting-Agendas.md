@@ -385,3 +385,10 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Review any hurdles [still] occurring, including hold ups by team mates, lack of understanding, or time (state availability so team can delegate asap).
 
 ***
+
+# Sprint Task Management 11/6/26 Agenda
+* Check-in on tasks status and create solutions for hold-ups. 
+* Check-in on bug(s).
+* Go over QC pile up. 
+
+***
