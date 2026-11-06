@@ -24,22 +24,23 @@ _The following are procedures on how to use the task management board, manage ta
 _See image reference below for highlighted items from the steps below._
 1. Go to "[Issues](https://github.com/COS420-F25/F26-TeamB/issues)".
 2. Add a simple descriptive title (i.e. "Problem Statement 1: Revise...", "'User Story' doc: Add 1 User Story") (see other "[issues](https://github.com/COS420-F25/F26-TeamB/issues)" for examples).
-3. Add a description with further details, including any non-PII links, checklist, etc., whatever might help assignee to understand.
+3. Add a description with further details, including any non-PII links, checklist, etc., whatever might help assignee & QC to understand the task.
 4. Assign to the appropriate team member, if applicable.
-5. Add the appropriate label(s) (e.g., "documentation", etc.), unless it's a task or bug (see next step). 
-6. Add the appropriate "Type" (e.g., "task" for tasks, "bug" for bugs, etc.), if applicable. 
-7. Add the appropriate "Priority" (e.g., "Urgent", "High", "Medium", or "Low" for relative matters).
-8. Add the appropriate "Effort" (e.g., "High", "Medium", or "Low" for amount of effort/work).
+5. Add the appropriate "Label(s)" field (e.g., "documentation", etc.), unless it's a task or bug (see next step). 
+6. Add the appropriate "Type" field (e.g., "task" for tasks, "bug" for bugs, etc.), if applicable. 
+7. Add the appropriate "Priority" field (e.g., "Urgent", "High", "Medium", or "Low" for relative matters).
+8. Add the appropriate "Effort" field (e.g., "High", "Medium", or "Low" for amount of effort/work).
 9. Add the team's [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) "F26 TeamB" under "Projects".
 10. Add the appropriate "Milestone" sub field. _("Deliverable X Quality Checking (QC)" for tasks being QC'd on or prior to T-96hrs. sprint deadline, otherwise "Deliverable X".)_ 
 11. Click the "Create" button. **NOT DONE YET!**
 12. Set the appropriate [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) column (e.g., "Todo/Sprint Backlog") on the "Projects: Status" dropdown or on the project board. (It is currently at "No status".)
 13. From the "Projects" dropdown, choose the appropriate "Deliverable / Sprint" iteration (e.g., "D1") sub field.
-14. Set the "Priority" sub field to the appropriate field (from the step above). _(This is the only way for it to show up on the [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) & Sprint Backlog.)_
+14. Set the "Priority" sub field to the appropriate field (from the step above). _(Redundant for consistency and the only way for it to show up on the [Kanban Project board](https://github.com/orgs/COS420-F25/projects/23) & Sprint Backlog.)_
 14. Set the "Start Date" (typically Sprint Planning day) and "End Date (ready for QC by day (T-96hrs. from deadline))" "Projects" sub fields.
 15. For items to display in the Project Backlog (e.g., User Stories), set the "User Story" to "Yes" within the "Projects" sub field.
 16. Set the "QC" sub field under "Projects" to the appropriate team member assigned to QC the task.
 17. Set the "Dev QC" sub field under "Projects" to the appropriate team member assigned to QC the task, if applicable.
+18. _If the task is not being addressed during the **current** sprint: Set the "User Story" sub field to "Yes" (so it shows up in the Product Backlog)._
 
 <img width="1761" height="709" alt="An image of a GitHub task that highlights all the areas to be filled." src="https://github.com/user-attachments/assets/86829c43-e94b-4a7b-a16b-d1ac2071e49e" />
 
