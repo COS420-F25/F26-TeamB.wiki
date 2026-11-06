@@ -21,7 +21,7 @@ Remove ___**ALL**___ of the following PII before uploading assignment docs to th
 ## Task Management Procedures
 _The following are procedures on how to use the task management board, manage tasks, etc._
 ### Creating Tasks / Issues:
-_See image reference below._
+_See image reference below for highlighted items from the steps below._
 1. Go to "[Issues](https://github.com/COS420-F25/F26-TeamB/issues)".
 2. Add a simple descriptive title (i.e. "Problem Statement 1: Revise...", "'User Story' doc: Add 1 User Story") (see other "[issues](https://github.com/COS420-F25/F26-TeamB/issues)" for examples).
 3. Add a description with further details, including any non-PII links, checklist, etc., whatever might help assignee to understand.
@@ -44,7 +44,7 @@ _See image reference below._
 <img width="1696" height="683" alt="An image of a GitHub task that highlights all the areas to be filled." src="https://github.com/user-attachments/assets/ed533abe-9b87-4b73-ad04-0a0b8411f766" />
 
 ### Tasks / Issue Ownership:
-_Note: See "Flow of Tasks" image reference below. If tasks have the "hold" label on it, look to see what the hold is for and/or remove if task is ready to be worked._
+_Note: See image references below. If tasks have the "hold" label on it, look to see what the hold is for and/or remove if task is ready to be worked._
 1. Check mark any checklists ([task example](https://github.com/COS420-F25/F26-TeamB/issues/33)), if applicable.
 2. Comment with **any** progress, as appropriate.
 3. Move tasks / issues along the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) to each appropriate column as progress is made (e.g., "Todo/Sprint Backlog", "In Progress", "QC", "Done"). _For closing tasks, see "[Closing Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#closing-tasks--issues)"._
@@ -54,10 +54,14 @@ _Note: See "Flow of Tasks" image reference below. If tasks have the "hold" label
 <img width="878" height="269" alt="An imaging displaying examples of commenting progress." src="https://github.com/user-attachments/assets/a60d249d-84b9-452c-b811-84c3380c6cab" /><br>
 
 <img width="1464" height="307" alt="Two displays of two ways of updating progress for a task." src="https://github.com/user-attachments/assets/79e7dc1a-0fb9-4795-bd82-128c461e8849" /><br>
-<br>
+
+#### Team Shared Calendar:
+_The following is the shared team calendar for a visual display of task deadlines (see image and legend below)._
+<img width="1173" height="219" alt="An image of a calendar example for tasks and a legend." src="https://github.com/user-attachments/assets/92ee2c6a-a232-4a29-9e8e-a5576ddac10f" />
+
 
 ### Closing Tasks / Issues: 
-**When a task / issue is complete, perform the following (see "Flow of Tasks" image reference above):**
+**When a task / issue is complete, perform the following (see image reference above):**
 1. Comment on the task / issue with a link to the commit or document that resolved it, if applicable. _(When you make a commit message, if you include in the commit message "Fixed #X", issue #X will be automatically closed and linked to the commit.)_ 
 2. Click on "Close issue".
 3. Move the task / issue to the appropriate column on the team’s [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23) (e.g., “_Done_”), if not automatically done by GitHub when selecting "Close issue" _(see third image down under "[Tasks / Issue Ownership](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership)"_.
