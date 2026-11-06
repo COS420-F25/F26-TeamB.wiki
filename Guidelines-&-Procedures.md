@@ -41,7 +41,8 @@ _See image reference below for highlighted items from the steps below._
 16. Set the "QC" sub field under "Projects" to the appropriate team member assigned to QC the task.
 17. Set the "Dev QC" sub field under "Projects" to the appropriate team member assigned to QC the task, if applicable.
 
-<img width="1696" height="683" alt="An image of a GitHub task that highlights all the areas to be filled." src="https://github.com/user-attachments/assets/ed533abe-9b87-4b73-ad04-0a0b8411f766" />
+<img width="1761" height="709" alt="An image of a GitHub task that highlights all the areas to be filled." src="https://github.com/user-attachments/assets/86829c43-e94b-4a7b-a16b-d1ac2071e49e" />
+
 
 ### Tasks / Issue Ownership:
 _Note: See image references below. If tasks have the "hold" label on it, look to see what the hold is for and/or remove if task is ready to be worked._
@@ -58,7 +59,6 @@ _Note: See image references below. If tasks have the "hold" label on it, look to
 #### Team Shared Calendar:
 _The following is the shared team calendar for a visual display of task deadlines (see image and legend below)._
 <img width="1173" height="219" alt="An image of a calendar example for tasks and a legend." src="https://github.com/user-attachments/assets/92ee2c6a-a232-4a29-9e8e-a5576ddac10f" />
-
 
 ### Closing Tasks / Issues: 
 **When a task / issue is complete, perform the following (see image reference above):**
@@ -90,7 +90,7 @@ The task owner will do **ALL** of the following to ready their task for a QC req
 2. Move their task to the “Quality Checking” column on the [F26 Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23). _(See "Flow of Tasks" image reference above.)_
 3. Change the task’s milestone from "Deliverable X Quality Checking (QC)" to "Deliverable X" (from step #10 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues)).
 
-<img width="1482" height="826" alt="Displays examples of each QC requesting steps with highlighting and steps stated." src="https://github.com/user-attachments/assets/6db193b5-f083-4309-b8d1-b6bbfc3fb067" />
+<img width="1312" height="730" alt="Displays examples of each QC requesting steps with highlighting and steps stated." src="https://github.com/user-attachments/assets/a66c59fd-938a-453b-bbf7-4b1b005e8bb3" />
 
 ### Requesting a QC Review:
 The task owner will do **both** of the following when requesting a QC review:
