@@ -574,3 +574,10 @@ _Held asynchronously._<br>
 **Participation:** All members submitted their reports.
 
 ***
+
+# Scrum Status Update Reporting 11/7/26
+**Participation:** All members but the following submitted their reports:
+* Designer
+
+
+***
