@@ -392,3 +392,12 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Go over QC pile up. 
 
 ***
+
+# Sprint Retrospective 11/8/26 Agenda
+* Sprint Review doc.
+* Go over missed tasks, if any.
+* Submit D3 assignment.
+* Possibly hold a Sprint Planning meeting thereafter to get a headstart on unmissed tasks.
+* Plan a meeting with the professor.
+
+***
