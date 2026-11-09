@@ -575,9 +575,82 @@ _Held asynchronously._<br>
 
 ***
 
+# Sprint Task Management Meeting Notes 11/6/26
+**Meeting time:** approx. 60mins.<br>
+**Attendance:** All members attended:<br>
+* Dev Lead was 44mins. late - no notice.
+* Dev was 5mins. late - no notice.
+
+**Meeting Topic:** **Reviewing Tasks**<br>
+**Meeting Objectives:**<br>
+* Reviewing tasks
+* Obstacles
+* QC pile up
+## Events:
+* The QC list was updated prior to the meeting.
+* The team is currently working off of a broken branch.
+* The professor made a surprise visit to check-in with the team to answer any questions.
+* The professor checked out the team’s current coding on GitHub.
+* The professor viewed the team’s UC diagrams.
+## Discussions:
+* Discussed QC-ing updates: PRs are ready to be merged, but work is held up by the Dev Lead’s work.
+* Informed the Dev to comment work performed on their requirement feedback comment.
+* See the Meeting Notes doc for the professor’s feedback.
+* The professor mentioned that the CollaborAITE code is almost prepared. 
+* The devs discussed being on the same node after the professor took their leave.
+* The devs discussed the need for updating build instructions due to possible issues.
+## Next Steps:
+* Dev Lead to merge their PR so the rest of the devs can implement their tasks.
+* Merge the rest of the PRs.
+* Finish implementing the functions for the app and interface.
+* The team deleted their unused branches => This will be added to policies.
+* Update the UC diagrams per the professor’s feedback during the meeting.
+* Finish the remaining items and feedback.
+
+***
+
 # Scrum Status Update Reporting 11/7/26
 **Participation:** All members but the following submitted their reports:
 * Designer
 
+***
+
+# Sprint Task Management Meeting Notes 11/8/26
+**Meeting time:** approx. 110mins. (50mins. Overtime, 15mins. spent troubleshooting)<br>
+**Attendance:** All members attended.<br>
+
+**Meeting Topic:** **Sprint Retrospective & Review**<br>
+**Meeting Objectives:**<br>
+* Sprint Review doc
+* Submission 
+* Sprint Planning
+* Plan for scope meeting
+## Events:
+* Vote meant to hold both the Sprint Retrospective and Sprint Planning meetings.
+* Reviewed and filled out the Sprint Review doc as a team based on prior examples for D1 revs. & D2. 
+* Went over D4 rubric.
+* Necessary D3 dev tasks were absorbed into D4.
+## Discussions:
+* Discussed the Scope Meeting with the professor being work to do and not needing to have work done to present.
+* Discussed app features for the DCD features to use: 
+1. Currently, the team has login and upload file features.
+2. Taking User Story (US) #19 out of the Product Backlog to address the sprint.
+3. PM suggested using the system features in SRS doc section #4 created from the app description/design proposal. Account creation & login were added to the SRS doc.
+* Per the rubric, DCD narrative and diagram would be done by the same person per each feature, but it was decided to have each feature assignee write the narrative with an object list for the designer(s).
+* It was realized that for the DCD tasks and new application version tasks will need to wait for the Scope Meeting.
+* Decided to fork off of WeFlect rather than a copy and use it as a starting point right now.
+* Decided to use US5 as the merge status of user-story-5.
+* Decided Dev Leads to work together to decide on dev tasks to do and try to break up US19 with WeFlect into the 5 features.
+* Went over merging current tasks where user-story-5 PR had an issue, but was solved.
+## Next Steps:
+* Invites sent out for WeFlect fork (see email).
+* Reach out to the professor on DCD clarification (see #b-general).
+* Create Sprint Review change/need task.
+* Submit D3.
+* Move US19 out of the Product Backlog.
+* Coordinate Scope Planning meeting with the professor.
+* Create what DCD tasks can be created and/or tasks to create tasks.
+* Finish D3 tests.
+* Designer to submit a file for commit history.
 
 ***
