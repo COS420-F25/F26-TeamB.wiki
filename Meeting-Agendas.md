@@ -401,3 +401,16 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Plan a meeting with the professor.
 
 ***
+
+# Scope Planning 11/13/26 Agenda
+* Re-review the D4 Rubric to be prepared for the Scope Planning meeting with the professor. Team DCD doc for ref.
+* With help from the professor, we will be coming up with features as a team and assign them out to each team member.
+* Proposed DCD features to use per the D4 Sprint Planning meeting:
+1. Currently, the team has login and upload file features.
+2. [US #19](https://github.com/COS420-F25/F26-TeamB/issues/193) was taken out of the Product Backlog to address the sprint - it was suggested to break this up into smaller features.
+3. SRS doc section #4: System Features created from the app description/design proposal: Account Creation & Login (already have above), Account History & Tracking Progress, Conversation Analysis & Reflection, Error-detection Testing, & User Points System.
+* For ease, the following were requested to be presented during the meeting per the rubric: Use Case Description + User Stories & Diagrams; and Mockups (Figma).
+* Team members add a comment to the [#247 Participate in Project Scope Meeting](https://github.com/COS420-F25/F26-TeamB/issues/247) task stating you “participated during the meeting” (no grace period for this meeting).
+* Get task creation tasks made immediately after the meeting, including New App tasks!
+
+***
