@@ -48,7 +48,7 @@ See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/P
 * All members are expected to have a verified student Figma teams account to limit issues with design QCs.
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
 * At T-48hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
-* Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during Sprint Review.
+* Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during the Sprint Review. Tasks not completed within two hours of the Sprint Retrospective will be dropped/closed out by the PM(s) **as-is** for the team to move on, or will be moved forward into the next sprint if they are deemed necessary for the app development. 
 * All requests for a QC review and QC review completions ("approvals") are communicated via the #qc-requests-approvals channel on CollaborAITE.
 * When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * Task owners will then inform their assigned QC team member via the ["Requesting a QC Review"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
