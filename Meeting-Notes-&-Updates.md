@@ -661,3 +661,33 @@ _Held asynchronously._<br>
 * Dev
 
 ***
+
+# Scope Planning Meeting Notes 11/13/26
+**Meeting time:** approx. 66mins. (6mins. overtime)<br>
+**Attendance:** All members attended.<br>
+* Dev Lead was a couple minutes late.
+* Co-Dev Lead had to step out for several minutes due to an emergency.<br>
+
+**Meeting Topic:** **Scope Planning**<br>
+**Meeting Objectives:**<br>
+* Meet with the professor
+* DCD features for D4 & D5
+## Events:
+* The professor informed the team that D3 feedback was near complete and currently in the mid-90s.
+* The team viewed the current UC diagrams on Miro and pasted sticky notes on certain UCs stating its completion status and participants.
+* The professor took general screenshots of the hi-fi mockups and added them to essential UCs. 
+* Approximately 6+ UCs were finalized as needed to be addressed.
+## Discussions:
+* It was realized that some vital UCs were missing.
+* The professor suggested the team build off of the existing codebase while reviewing the WeFlect UC Status doc. They added that the UC “Remove sensitive info” is already addressed by the WeFlect system.
+* The team decided on the features each member would prefer to work on for D4 and D5, with the professor approved of. The professor stated that nothing further would be addressed for the remainder of the scope. Don’t wait to get started on the feature work.
+* The professor explained that the current system architecture integrates external applications with CollaborAITE through a Docker container that proxies API requests to an A.I. agent/platform like OpenAI (or whatever the backend is). This would be migrated by either the professor or someone on the team for extra credit or by helping the professor as a side panel/window so people could chat with the agent inside of CollaborAITE.
+* It was discussed that whenever a team member is doing any dev work or designing something out to record it to add up to the 45 min. video requirement to compare and reflect on doing the work without AI. Though, it is alright if you are using AI, you can do pair programming in the next video.
+## Next Steps:
+* The Designer to organize/categorize the hi-fi mockups on Figma or give the professor permission.
+* Update UCs, if needed.
+* DCD tasks & Dev tasks to be created back on chosen features.
+* Review rev. tasks & follow up that Domain Model feedback is completed.
+* Do the next interactive assignment which would help with current tasks.
+
+***
