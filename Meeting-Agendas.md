@@ -423,3 +423,9 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * [WeFlect task](https://github.com/COS420-F25/F26-TeamB/issues/269).
 
 ***
+
+# DCD Document Collaboration & Scrum Stand-up 11/20/26 Agenda
+* [Collaboration on the DCD](https://github.com/COS420-F25/F26-TeamB/issues/270) (Detailed Technical Design Document) doc.
+* Scrum stand-up reporting (if there is time).
+
+***
