@@ -414,3 +414,12 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Get task creation tasks made immediately after the meeting, including New App tasks!
 
 ***
+
+# Scrum Stand-up & Task Management 11/15/26 Agenda
+* Scrum stand-up reporting.
+* See who has access to the team’s overall Feedback Form.
+* Go over tasks and any help needed - requesting extension from professor.
+* Importance of 11/20 meeting for DCD teamwork.
+* [WeFlect task](https://github.com/COS420-F25/F26-TeamB/issues/269).
+
+***
