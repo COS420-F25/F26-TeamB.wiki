@@ -1,5 +1,5 @@
-# Meeting Notes & Updates:
-_Here are Team BlackBox's Meeting Notes and Post-Meeting Updates. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
+# Meeting Notes:
+_Here are Team BlackBox's Meeting Notes. Some information is redacted for privacy reasons. Meeting notes for team members without redacted information are archived within Google Docs._
 
 ***
 
@@ -689,5 +689,40 @@ _Held asynchronously._<br>
 * DCD tasks & Dev tasks to be created back on chosen features.
 * Review rev. tasks & follow up that Domain Model feedback is completed.
 * Do the next interactive assignment which would help with current tasks.
+
+***
+
+# Scrum Stand-up & Task Management Meeting Notes 11/15/26
+**Meeting time:** approx. 23mins.<br>
+**Attendance:** All members attended except the following:<br>
+* Dev - gave notice.
+
+**Meeting Topic:** **Scrum Stand-up & Task Management**<br>
+**Meeting Objectives:**<br>
+* Scrum Stand-up
+* Feedback form
+* Task management
+* DCD meeting
+## Events:
+* Held Scrum stand-ups.
+* Checked access to the feedback form.
+## Discussions:
+* Discussed the WeFlect Usable Code Status that was brought up during the Scope Planning meeting was to show the code that was usable to the team.
+* Discovered that only the designer did not have access to the team’s Feedback Form, blocking finishing the [Domain Model ticket](https://github.com/COS420-F25/F26-TeamB/issues/279).
+* Discussed conflict with hardcoding two dev QCs for PR approvals.
+* Discussed waiting on the professor for the extension request, especially due to all of the entire team being front-loaded with work and exams. 
+* Discussed being proactive on getting work done and being responsive, even if you need to let the team know when something can be addressed.
+* Discussed the WeFlect migration being somewhat difficult and will need to be reviewed well. Co-PM will bring up anything that comes up per request so there is no running into one another.
+* Discussed having a class task branch for the class and addressing US’ that are only applicable to the current sprint.
+* Discussed finishing up tasks that were moved over from D3.
+* Discussed the importance of the upcoming meeting (11/20) for collaboration on the DCD (Detailed Technical Design Document) doc. There is conflict with the QC due date being a day prior to the day it's gone over in class, though it is two days before the DCD meeting in order to give enough time for QC. The PM suggested adjusting as needed on the 19th if it changes due to class.
+## Next Steps:
+* Add the WeFlect Usable Code Status to the links.
+* Follow up with the professor on extension request and access to the team’s Feedback Form, so [Domain Model rev](https://github.com/COS420-F25/F26-TeamB/issues/279) could be completed.
+* Dev Lead will look into distinguishing between tasks to have two dev QCs required only for dev PRs.
+* Co-Dev Lead will close out [Write tests for US5 implementation](https://github.com/COS420-F25/F26-TeamB/issues/206) ticket.
+* Dev Lead to do the final PR QC on [Connect main dashboard](https://github.com/COS420-F25/F26-TeamB/pull/283).
+* Dev Lead to look at SR need/change policy addition.
+* Co-PM to get QCs done.
 
 ***
