@@ -50,6 +50,7 @@ See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/P
 * At T-24hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
 * Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during the Sprint Review. Tasks not completed within **two hours** of the Sprint Retrospective will be dropped/closed out by the PM(s) **as-is** for the team to move on, or will be moved forward into the next sprint only if they are deemed necessary for the app's development. 
 * Members are expected to follow up on QC requests if there is no response within a timely manner. If an assigned QC team member fails to respond within 24hrs. or a task has failed to be QC reviewed within 48hrs., the assignee should move forward with the task as if QC was satisfied unless under special circumstances (see item above). 
+#### Typical QC Process:
 * All requests for a QC review and QC review completions ("approvals") are communicated via the #qc-requests-approvals channel on CollaborAITE.
 * When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
 * Task owners will then inform their assigned QC team member via the ["Requesting a QC Review"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
