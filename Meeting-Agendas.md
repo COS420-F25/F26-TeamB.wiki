@@ -426,6 +426,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 
 # DCD Document Collaboration & Scrum Stand-up 11/20/26 Agenda
 * [Collaboration on the DCD](https://github.com/COS420-F25/F26-TeamB/issues/270) (Detailed Technical Design Document) doc.
+* Come to an agreement on how to handle tasks still needing work past SR, if needed.
 * Scrum stand-up reporting (if there is time).
 
 ***
