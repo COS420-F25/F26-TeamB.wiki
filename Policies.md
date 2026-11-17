@@ -7,11 +7,11 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 * Members who provide a reasonable advance notice *may* receive up to a 24-hour grace period for Scrum status updates, starting from either the asynchronous deadline or the start of a synchronous Scrum Stand-up meeting.
 * Members should have a **CollaborAITE (.) net** shortcut on their mobile devices with notifications set up; all real-time & important information is communicated in the appropriate CollaborAITE team channels.
 * Members shall check CollaborAITE team channels at minimum twice per day and direct messages from the PM / Co-PM at minimum once per day. During encroaching deadlines, members are expected to respond more often / quickly.
-* Ping members as necessary and use "@TeamB" for important or urgent matters in the appropriate CollaborAITE team channels. Avoid unnecessary or excessive pings. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
+* Ping members as necessary and use "@TeamB" for important or urgent matters in the appropriate CollaborAITE team channels. _Note: On CollaborAITE, DMs are treated like channels, so pinging the member being direct messaged helps with visibility._
 * Members are expected to acknowledge "@TeamB" pings, such as announcements or other update by the leads and individual notice pings that request attention, with a ":thumbs up:" or similar reaction to confirm the message has been seen and read. 
 * Announcements / important post, or notice thereof, posted on CollaborAITE may be echoed in the Discord group chat. Likewise, members may use the Discord group chat as secondary notice to contact individuals when response is lacking or in case of an emergency, but further communication should be centralized to CollaboarAITE.
 * When members are not directly named / pinged in the group chat for posted questions, anyone is free to respond. Those who know the answer should respond first. Questions directed at a specific member or their area of expertise / responsibility should be the one to address it. 
-* Members should have the GitHub app installed on their mobile devices with notifications set up for receiving/being pinged on tickets (e.g., to QC, to let someone know QC is complete). 
+* Members should have the GitHub app installed on their mobile devices with notifications set up for receiving/being pinged on tickets (e.g., to QC, to let someone know QC is complete).
 
 ## Meeting Policies
 ### Meeting Documentation:
@@ -36,7 +36,7 @@ _Here are Team BlackBox's policies. Some information may be redacted for privacy
 * All tasks should be created and assigned by midnight the day after the Sprint Planning meeting. If any tasks are created after this point, ways of improving the task creation process so that doesn't happen again must be discussed during the Sprint Retrospective.
 * The shared "Team B" calendar will supplement deadline tracking. Entries are member color-coded (see [example](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#team-shared-calendar)), and invitations must be accepted.
 * As progress is made on a task, add a simple comment stating what work was done each day (see [Guidelines & Procedures](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#tasks--issue-ownership)).
-See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#quality-control-qc-policy) (below) for QC needs.
+See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#typical-qc-process) (below) for QC needs.
 * When available, members should proactively take open tasks or check with the team rather than wait for a task to be assigned.
 * Members should bring **any** task hold-ups (i.e. issue, obstacle, frustration, confusion) to the team or an appropriate team member to help address it by end of day of hold-up.
 * If tasks feel too large or the workload feels uneven, members should raise concern immediately.
@@ -44,12 +44,13 @@ See [Quality Control (QC) Policy](https://github.com/COS420-F25/F26-TeamB/wiki/P
 ### Quality Control (QC) Policy:
 * Tasks that need QC will be assigned to a minimum of one QC team member upon task creation, whereas merges and pull requests require a **minimum of two** (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below). Secondary QC team members will typically be a lead. _Note: To see which team member is assigned to QC a task, look at step #14 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues) or the [Quality checking tab](https://github.com/orgs/COS420-F25/projects/23/views/6) on the [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23))._
 * All software QCs are conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
-* Sprint Review "Change" and/or "Challenge" tables' tasks receive an "Accountability Partner (AP)" in its QC stead to access *solution* effectiveness at the midpoint and QC deadline. If unresolved, they carry into the subsequent Sprint Review tasks until resolved.
+* Sprint Review document "Change" table tasks receive an "Accountability Partner (AP)" in its QC stead to access *solution* effectiveness at the midpoint and QC deadline. If unresolved, they carry into the subsequent Sprint Review tasks until resolved.
 * All members are expected to have a verified student Figma teams account to limit issues with design QCs.
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
 * At T-24hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
 * Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during the Sprint Review. Tasks not completed within **two hours** of the Sprint Retrospective will be dropped/closed out by the PM(s) **as-is** for the team to move on, or will be moved forward into the next sprint only if they are deemed necessary for the app's development. 
 * Members are expected to follow up on QC requests if there is no response within a timely manner. If an assigned QC team member fails to respond within 24hrs. or a task has failed to be QC reviewed within 48hrs., the assignee should move forward with the task as if QC was satisfied unless under special circumstances (see item above). 
+
 #### Typical QC Process:
 * All requests for a QC review and QC review completions ("approvals") are communicated via the #qc-requests-approvals channel on CollaborAITE.
 * When a task is ready to be QC reviewed, the task owner will follow the ["Prepping for a QC Request"](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#prepping-for-a-qc-request) procedure.
