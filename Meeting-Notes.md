@@ -725,4 +725,14 @@ _Held asynchronously._<br>
 * Dev Lead to look at SR need/change policy addition.
 * Co-PM to get QCs done.
 
+## Scrum Stand-up 10/15/26
+_Held asynchronously._<br>
+**Participation:** All members but the following presented their stand-up reports:
+* Dev - gave notice
+
+***
+
+# Scrum Status Update Reporting 11/18/26
+**Participation:** All members submitted their reports.
+
 ***
