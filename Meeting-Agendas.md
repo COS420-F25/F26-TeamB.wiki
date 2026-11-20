@@ -430,3 +430,10 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Scrum stand-up reporting (if there is time).
 
 ***
+
+# Sprint Retrospective 11/22/26 Agenda
+* Sprint Review doc.
+* Go over missed tasks, if any.
+* Go over any other needs from the implementation tasks for the 11/22 QC deadline.
+
+***
