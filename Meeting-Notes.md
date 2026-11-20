@@ -725,7 +725,7 @@ _Held asynchronously._<br>
 * Dev Lead to look at SR need/change policy addition.
 * Co-PM to get QCs done.
 
-## Scrum Stand-up 10/15/26
+## Scrum Stand-up 11/15/26
 _Held asynchronously._<br>
 **Participation:** All members but the following presented their stand-up reports:
 * Dev - gave notice
@@ -734,5 +734,35 @@ _Held asynchronously._<br>
 
 # Scrum Status Update Reporting 11/18/26
 **Participation:** All members submitted their reports.
+
+***
+
+# DCD Document Collaboration 11/20/26
+**Meeting time:** approx. 63mins. (3mins. overtime)<br>
+* PMs stayed over to discuss documentation.
+**Attendance:** All members attended:<br>
+* Dev was 7 minutes late - no notice.
+* Dev Lead was 13 minutes late - late notice.
+
+**Meeting Topic:** **DCD Document Collaboration**<br>
+**Meeting Objectives:**<br>
+* Collaboration on the DCD
+* Implementation tasks
+## Events:
+* The team completed the team/grouped DCD.
+* The team created the Design Pattern.
+## Discussions:
+* Decided there was no time for a Scrum stand-up.
+* Realized there were missing parts from the team/grouped DCD from the [checklist](https://github.com/COS420-F25/F26-TeamB/issues/270), so we added those.
+* Discussed moving back the QC deadline for implementation to Sunday (22nd).
+* Decided to do the Design Pattern now and decided on the State type.
+* Decided that the Detailed Technical Design (DTD) Document would be broken down into each feature where each person would fill out their respective part after the meeting. 
+* Decided that both PMs will write the group sections while the Dev Lead will QC.
+## Next Steps:
+* PMs to discuss documentation and fill out the team sections of the DTD doc.
+* PM to update the implementation QC deadline tasks & calendar.
+* Team to fill out the narrative sections of the DTD doc.
+* Dev Lead to QC the DTD doc.
+* Team to finish up their implementation tasks for D4.
 
 ***
