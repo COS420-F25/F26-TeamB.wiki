@@ -766,3 +766,47 @@ _Held asynchronously._<br>
 * Team to finish up their implementation tasks for D4.
 
 ***
+
+# Scrum Status Update Reporting 11/21/26
+**Participation:** All members but the following submitted their reports:<br>
+* Dev Lead
+* Dev
+
+***
+
+# DCD Document Collaboration 11/20/26
+**Meeting time:** approx. 40mins.<br>
+* Recorded time reflects meeting time spent.
+**Attendance:** All members attended except the following:<br>
+* Dev AWOL.
+* Dev Lead AWOL.
+* Designer was 2 minutes late - no notice.
+* Co-Dev Lead was 3 minutes late - no notice.
+
+**Meeting Topic:** **Sprint Retrospective**<br>
+**Meeting Objectives:**<br>
+* Sprint Review doc
+* Implementation task needs
+## Events:
+* Went over the Sprint Review doc.
+* Reviewed implementation tasks.
+* Vote held to hold D5 Sprint Planning meeting Friday (11/27).
+## Discussions:
+* Discussed implementation continuation and QC hold-ups.
+* Decided that since Co-PM’s work is dependent on Dev’s that he could continue work the day after for final QC reviews.
+* Discussed QC needs.
+* Discussed the professor still needing to be reached out regarding the Domain Model to DCD discrepancies.
+* Discussed using the WeFlect API key using a local environment.
+* Decided to do D4 submission on Tuesday.
+* Decided to still hold Scrum on Wednesday.
+## Next Steps:
+* PM to reach out to the professor on the Domain Model to DCD discrepancies.
+* The Dev to add the missing Settings info on the DCD?
+* The Dev to add any missing info from the Error section on the DTD doc?
+* Dev Lead to add the missing section(s) on the DTD doc.
+* Review current QC requests in the QC channel.
+* Finish implementation tasks for QC deadline today.
+* Make an announcement for the new dev PR policy, following up on QC requests, & moving on where needed.
+* Update Design Planning diagram & narrative, if needed after Tuesday’s class.
+
+***
