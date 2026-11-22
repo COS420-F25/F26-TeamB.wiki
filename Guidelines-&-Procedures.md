@@ -1,8 +1,5 @@
 # Guidelines & Procedures
 _Here are Team BlackBox's guidelines and procedures. Information will be updated as necessary. Some images may appear compressed._
-## General Guidelines
-* PRs are to be taken over by a different developer if they’re past their QC deadline.
-* Otherwise, PRs require TWO developers to approve before merging unless agreed otherwise.
 
 ## Scrum Status Updates Guideline
 Submit the following for asynchronous Scrum status updates reporting to the #b-scrum channel on CollaborAITE:
