@@ -18,7 +18,6 @@ Remove ___**ALL**___ of the following PII before uploading assignment docs to th
 * Remove _**ALL**_ personal names 
 * Internal links such as Google docs, CollaborAITE, etc. 
 * Remove/delete _**ALL**_ comments
-Allow PRs to be taken over by a different dev if they’re past their QC deadline
 ## Task Management Procedures
 _The following are procedures on how to use the task management board, manage tasks, etc._
 ### Creating Tasks / Issues:
