@@ -66,3 +66,4 @@ See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#t
 * AI generated code blocks/snippets **must** be noted as such for further review by the team.
 * Defects must be resolved whenever a pull request with said fix/feature is merged. If the issue is not resolved within 24 hours, the issue will be escalated.
 * Delete unused branches after merging is complete.
+* PRs are to be taken over by a different developer if they’re past their QC deadline.
