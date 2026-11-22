@@ -437,3 +437,10 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Go over any other needs from the implementation tasks for the 11/22 QC deadline.
 
 ***
+
+# Sprint Planning 11/27/26 Agenda
+* Review D5 rubric.
+* Assign tasks, including team members’ applicable user stories from the backlog.
+* Continue with implementation.
+
+***
