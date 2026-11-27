@@ -439,6 +439,7 @@ Ask about changing Sprint Planning day. See three options below:<br>
 ***
 
 # Sprint Planning 11/27/26 Agenda
+* Adding [SR change for PRs post deadline](https://github.com/COS420-F25/F26-TeamB/issues/256) back due to its importance. Suggested 24hr. deadline to finish its QC.
 * Review D5 rubric.
 * Assign tasks, including team members’ applicable user stories from the backlog.
 * Continue with implementation.
