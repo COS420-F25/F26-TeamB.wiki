@@ -810,3 +810,40 @@ _Held asynchronously._<br>
 * Update Design Planning diagram & narrative, if needed after Tuesday’s class.
 
 ***
+
+# Sprint Planning Meeting Notes 11/29/26
+**Meeting time:** approx. 53mins.<br>
+**Attendance:** All members attended except the following:<br>
+* Dev AWOL.
+* Dev Lead AWOL.
+
+**Meeting Topic:** **Sprint Planning**<br>
+**Meeting Objectives:**<br>
+* D5 tasks
+* WeFlect Screens
+* [SR change for PRs post deadline](https://github.com/COS420-F25/F26-TeamB/issues/256)
+## Events:
+* The professor made an appearance to check-in with the team.
+* Co-Dev Lead acted as dev lead in conducting decisions.
+* Went over current and any needed tasks.
+* The professor went over the feature implementation tickets.
+## Discussions:
+* Discussed and decided to make a specific ticket for dragging the WeFlect screens that are working into the app's main flow.
+* User stories were re-attached to their relative tickets as parents.
+* The professor gave advice for how the Co-PM could move forward with their ticket, and gave input on how grading will be conducted for those who do not contribute to their features.
+* The professor decided on how the Dev Lead’s feature implementation ticket should be re-scoped.
+* Discussed the SR change for PRs post deadline and decided on a deadline of end-of-day Monday to complete before the PM and Co-Dev Lead take it over. Additionally, the professor created a relative task for the PM to reassign QCs post tasks’ QC deadlines.
+* Discussed since Co-Dev Lead was done with their feature, they’d be focusing on QC-ing and recording QCs for their hour of recording code to reflect on.
+* Discussed making sure App Contribution tables ticket is done before the deliverable video recording and that its voice over reflects what is in the tables.
+* Decided the official typical QC date as 12/4.
+* Confirmed we do not need to [make up] a user story for each feature.
+* The professor informed us that WeFlect integration was completed and will be ready for testing shortly, and the CollaborAITE integration will come thereafter.
+## Next Steps:
+* Create the [WeFlect screens ticket](https://github.com/COS420-F25/F26-TeamB/issues/317) and assign it to the designer.
+* Re-open the [SR change for PRs post deadline](https://github.com/COS420-F25/F26-TeamB/issues/256) and notify the Dev Lead of its deadline.
+* Create WeFlect reflection code ticket.
+* Close dev tasks and goal config tickets.
+* The professor will be emailing those behind.
+* Clarify if each feature needs new tests written for D5.
+
+***
