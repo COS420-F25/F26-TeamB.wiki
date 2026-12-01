@@ -62,8 +62,8 @@ See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#t
 * For secondary QC team members (under the "Dev QC" sub field - see step #15 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues)), the same process will apply until satisfaction is reached between the task owner and their secondary QC team member before the task can be closed out.
 
 ## Development Policy
-* All merges and pull requests must be reviewed by at least **two** developers before being completed (Copilot or any other AI does **not** count). Developer rank does not change the number of reviews required.
+* All merges and pull requests (PR) must be reviewed by at minimum **two** developers before being completed (Copilot or any other AI does **not** count).
 * AI generated code blocks/snippets **must** be noted as such for further review by the team.
-* Defects must be resolved whenever a pull request with said fix/feature is merged. If the issue is not resolved within 24 hours, the issue will be escalated.
-* Delete unused branches after merging is complete.
-* PRs are to be taken over by a different developer if they’re past their QC deadline.
+* Defects must be resolved whenever a PR with said fix/feature is merged. If the issue is not resolved within 24 hours, the issue will be escalated.
+* If a PR remains unreviewed for 12hrs., any other developer may take over. After 24hrs., a single approval is sufficient. Lead-level devs may override these timelines to clear blockers (e.g., conflict-free PRs holding up other work, time-limitations, etc.).
+* PRs are temporary and should be merged and its branch deleted as soon as merging is complete.
