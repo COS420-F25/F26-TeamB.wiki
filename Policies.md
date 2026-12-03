@@ -66,4 +66,4 @@ See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#t
 * AI generated code blocks/snippets **must** be noted as such for further review by the team.
 * Defects must be resolved whenever a PR with said fix/feature is merged. If the issue is not resolved within 24 hours, the issue will be escalated.
 * PRs unreviewed for 12hrs. after initial request, any other developer is permitted to review. After 24hrs., a single approval is sufficient. Lead-level devs may bypass these rules to expedite blockers (e.g., conflict-free PRs holding up other work, time-sensitive, etc.).
-* PRs are temporary and should be merged and its branch deleted as soon as merging is complete.
+* PRs and branches should be short-lived. Branches should be deleted after merging.
