@@ -49,7 +49,7 @@ See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#t
 * Task due dates reflect when tasks need to be ready for QC. Typical due dates are set for a minimum of T-96hrs. prior to the deliverable’s due date.
 * At T-24hrs. prior to the deliverable’s due date, the appropriate leads (e.g., PM, Dev Lead) will conduct a final QC to ensure consistent and cohesive look (i.e. formatting, flow between sections) for submission.
 * Any outstanding deliverable tasks past QC the T–96 hours deadline are flagged during the Sprint Review. Unless under special circumstance, tasks not completed within **two hours** of the Sprint Retrospective will be dropped/closed out by the PM(s) **as-is** for the team to move on, or will be moved forward into the next sprint if they are necessary for the app's development. 
-* Members are expected to follow up on QC requests if there is no response within a timely manner. If an assigned QC team member fails to respond within 12hrs. or a task has failed to be QC reviewed within 24hrs., the assignee should move forward with the task as if QC was satisfied unless under special circumstances (see item above). For Dev-specific tasks, also see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below.
+* Members are expected to follow up on QC requests if there is no response within a timely manner. If an assigned QC team member fails to respond within 12hrs. of request or a task has failed to be QC reviewed within 24hrs., the assignee should move forward with the task as if QC was satisfied unless under special circumstances (see item above). For Dev-specific tasks, also see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below.
 
 #### Typical QC Process:
 * All requests for a QC review and QC review completions ("approvals") are communicated via the #qc-requests-approvals channel on CollaborAITE.
@@ -65,5 +65,5 @@ See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#t
 * All merges and pull requests (PR) must be reviewed by at minimum **two** developers before being completed (Copilot or any other AI does **not** count).
 * AI generated code blocks/snippets **must** be noted as such for further review by the team.
 * Defects must be resolved whenever a PR with said fix/feature is merged. If the issue is not resolved within 24 hours, the issue will be escalated.
-* If a PR remains unreviewed for 12hrs., any other developer may take over. After 24hrs., a single approval is sufficient. Lead-level devs may override these timelines to clear blockers (e.g., conflict-free PRs holding up other work, time-limitations, etc.).
+* PRs unreviewed for 12hrs. after initial request, any other developer is permitted to review. After 24hrs., a single approval is sufficient. Lead-level devs may bypass these rules to expedite blockers (e.g., conflict-free PRs holding up other work, time-sensitive, etc.).
 * PRs are temporary and should be merged and its branch deleted as soon as merging is complete.
