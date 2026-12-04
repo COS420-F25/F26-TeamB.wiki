@@ -854,3 +854,31 @@ _Held asynchronously._<br>
 * Dev
 
 ***
+
+# Task Management & Scrum stand-up Meeting Notes 12/4/26
+**Meeting time:** approx. 22mins.<br>
+**Attendance:** All members attended except the following:<br>
+* Dev AWOL.
+* Dev Lead AWOL.
+
+**Meeting Topic:** **Task Management**<br>
+**Meeting Objectives:**<br>
+* Task management
+* PRs
+* Scrum stand-up
+## Events:
+* Conducted Scrum stand-up.
+* Went over remaining work and PRs. 
+* The team updated the New Application contribution tables doc based on their honest work contributions / confirmed what was written was correct.
+## Discussions:
+* Discussed the need for the omitting the two dev reviewers for PRs and leaving reviewers to “resolve” PR comments.
+* Decided on a deadline for 10pm today for feature videos to be completed in order to be included in the merged edited video.
+* Discussed the issue of Co-PM’s work being held up the Dev’s PR and how to show his work he did. The option was to leave as is and show the work from the branch or reach out to the professor. Co-PM decided to reach out to the professor.
+## Next Steps:
+* Put out an announcement for omitting two dev PR review policy.
+* Put out an announcement for the 10pm video deadline.
+* Reach out to the professor regarding work held up by another individual. 
+* Finish remaining feature work. 
+* Make videos and turn them in by today’s deadline.
+
+***
