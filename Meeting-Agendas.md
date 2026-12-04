@@ -453,3 +453,9 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Scrum stand-up?
 
 ***
+
+# Sprint Retrospective 12/6/26 Agenda
+* Sprint Review doc.
+* Check the New Application contribution table doc, if needed.
+
+***
