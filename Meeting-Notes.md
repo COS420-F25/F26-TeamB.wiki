@@ -847,3 +847,10 @@ _Held asynchronously._<br>
 * Clarify if each feature needs new tests written for D5.
 
 ***
+
+# Scrum Status Update Reporting 12/2/26
+**Participation:** All members but the following submitted their reports:<br>
+* Dev Lead
+* Dev
+
+***
