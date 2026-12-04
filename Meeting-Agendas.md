@@ -446,3 +446,10 @@ Ask about changing Sprint Planning day. See three options below:<br>
 * Go over the need for WeFlect screens.
 
 ***
+
+# Task Management 12/4/26 Agenda
+* Going over status of task work.
+* Getting PRs resolved with any conflicts due to pile up.
+* Scrum stand-up?
+
+***
