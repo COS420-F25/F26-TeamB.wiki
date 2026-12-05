@@ -42,7 +42,7 @@ See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#t
 * If tasks feel too large or the workload feels uneven, members should raise concern immediately.
 
 ### Quality Control (QC) Policy:
-* Tasks that need QC will be assigned to a minimum of one QC team member upon task creation, whereas merges and pull requests require a **minimum of two** (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below). Secondary QC team members will typically be a lead. _Note: To see which team member is assigned to QC a task, look at step #14 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues) or the [Quality checking tab](https://github.com/orgs/COS420-F25/projects/23/views/6) on the [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23))._
+* Tasks that need QC will be assigned to a minimum of one QC team member upon task creation. Any secondary QC team members needed will typically be a lead. _Note: To see which team member is assigned to QC a task, look at step #14 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues) or the [Quality checking tab](https://github.com/orgs/COS420-F25/projects/23/views/6) on the [Kanban Project Board](https://github.com/orgs/COS420-F25/projects/23))._
 * All software QCs are conducted by the dev leads (see [Development Policy](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#development-policy) below).
 * Sprint Review document "Change" table tasks receive an "Accountability Partner (AP)" in its QC stead to access *solution* effectiveness at the midpoint and QC deadline. If unresolved, they carry into the subsequent Sprint Review tasks until resolved.
 * All members are expected to have a verified student Figma teams account to limit issues with design QCs.
@@ -62,7 +62,6 @@ See [Typical QC Process](https://github.com/COS420-F25/F26-TeamB/wiki/Policies#t
 * For secondary QC team members (under the "Dev QC" sub field - see step #15 under [Creating Tasks / Issues](https://github.com/COS420-F25/F26-TeamB/wiki/Guidelines-&-Procedures#creating-tasks--issues)), the same process will apply until satisfaction is reached between the task owner and their secondary QC team member before the task can be closed out.
 
 ## Development Policy
-* All merges and pull requests (PR) must be reviewed by at minimum **one** developers before being completed (Copilot or any other AI does **not** count) (see exception below). 
+* All merges and pull requests (PR) must be reviewed by at minimum **one** developers before being completed (Copilot or any other AI does **not** count) (see exception below). Ping both your reviewers, whoever gets to it first will review. If there is no word from either within a few hours, ping the other devs or reach out to a PM in order to continue workflow.
 * Defects must be resolved whenever a PR with said fix/feature is merged. If the issue is not resolved within 24 hours, the issue will be escalated.
-* PRs unreviewed for 12hrs. after initial request, any other developer is permitted to review. After 24hrs., a single approval is sufficient. Lead-level devs may bypass these rules to expedite blockers (e.g., conflict-free PRs holding up other work, time-sensitive, etc.).
 * PRs and branches should be short-lived. Branches should be deleted after merging.
