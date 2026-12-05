@@ -881,4 +881,10 @@ _Held asynchronously._<br>
 * Finish remaining feature work. 
 * Make videos and turn them in by today’s deadline.
 
+## Scrum Stand-up 12/04/26
+_Held asynchronously._<br>
+**Participation:** All members but the following presented their stand-up reports:
+* Dev - AWOL
+* Dev Lead - AWOL 
+
 ***
