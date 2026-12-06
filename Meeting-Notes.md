@@ -888,3 +888,27 @@ _Held asynchronously._<br>
 * Dev Lead - AWOL 
 
 ***
+
+# Sprint Retrospective Meeting Notes 12/6/26
+**Meeting time:** approx. 35mins.<br>
+**Attendance:** All members attended except the following:<br>
+* Dev - AWOL.
+* Co-Dev Lead - AWOL.
+* PM was 8mins. late - gave notice.
+
+**Meeting Topic:** **Sprint Retrospective**<br>
+**Meeting Objectives:**<br>
+* Sprint Review doc
+* Final New Application contribution table doc
+## Events:
+* Went over the Sprint Review doc.
+* Reviewed the New Application contribution table doc.
+## Discussions:
+* Discussed D5 submission extended for the Dev Lead’s work to be completed. Waiting for their say up until at least an hour prior to the deadline Monday.
+## Next Steps:
+* Dev Lead to finish their implementation work and receive QC review.
+* Dev Lead to fill out the New Application contribution table doc in the D5 section.
+* Submit D5 sprint deliverables.
+* Close out unused branches.
+
+***
